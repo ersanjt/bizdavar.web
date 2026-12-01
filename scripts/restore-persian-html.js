@@ -4,7 +4,7 @@
  * keep current head/chrome (locale SEO, page-shell, GTM).
  * Also strip leftover </pa> / </pstrong> / </pp> garbage if any remain.
  */
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
@@ -35,7 +35,7 @@ const FILES = [
 ];
 
 function gitShow(ref, file) {
-  return execSync(`git show ${ref}:${file}`, { encoding: 'utf8', maxBuffer: 8e6, cwd: ROOT });
+  return execFileSync('git', ['show', `${ref}:${file}`], { encoding: 'utf8', maxBuffer: 8e6, cwd: ROOT });
 }
 
 function extractMain(html) {
