@@ -35,7 +35,7 @@ function fileExists(fromFile, href) {
     if (fs.existsSync(rootPath + '.html')) return true;
     // /media/catalog is intentionally outside Git and imported separately.
     // CI must verify these files on the real origin, never silently ignore them.
-    if (mediaOrigin && /^\/media\/catalog\/automoto\/assets\/[a-f0-9]{2}\/bdv-am-[a-f0-9]{20}\.(?:jpe?g|png|webp)$/.test(clean)) {
+    if (mediaOrigin && /^\/media\/catalog\/automoto\/assets\/[a-f0-9]{2}\/bdv-am-[a-f0-9]{20}\.(?:jpe?g|png|webp|gif)$/.test(clean)) {
       serverMedia.add(clean);
       return true;
     }
