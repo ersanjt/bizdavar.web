@@ -98,7 +98,6 @@ jobs:
           TRIVY_INCLUDE_DEV_DEPS: "true"
   quality:
     name: Source, tests and build
-    needs: security
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
