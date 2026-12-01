@@ -4,9 +4,15 @@
  */
 const fs = require('fs');
 const path = require('path');
+const https = require('https');
 
 const ROOT = path.join(__dirname, '..');
 const issues = [];
+const serverMedia = new Set();
+const mediaOrigin = process.env.BIZDAVAR_MEDIA_ORIGIN;
+if (mediaOrigin && mediaOrigin !== 'https://bizdavar.com') {
+  throw new Error('Only the project media origin is allowed');
+}
 
 function walkHtml(dir, list = []) {
   for (const name of fs.readdirSync(dir)) {
@@ -27,6 +33,12 @@ function fileExists(fromFile, href) {
     const rootPath = path.join(ROOT, clean.replace(/^\//, '').replace(/\//g, path.sep));
     if (fs.existsSync(rootPath)) return true;
     if (fs.existsSync(rootPath + '.html')) return true;
+    // /media/catalog is intentionally outside Git and imported separately.
+    // CI must verify these files on the real origin, never silently ignore them.
+    if (mediaOrigin && /^\/media\/catalog\/automoto\/assets\/[a-f0-9]{2}\/bdv-am-[a-f0-9]{20}\.(?:jpe?g|png|webp)$/.test(clean)) {
+      serverMedia.add(clean);
+      return true;
+    }
     return false;
   }
 
@@ -107,11 +119,46 @@ for (const file of htmlFiles) {
   }
 }
 
+function probeMedia(file) {
+  return new Promise(resolve => {
+    const req = https.request(mediaOrigin + file, { method: 'HEAD' }, res => {
+      res.resume();
+      resolve(res.statusCode === 200 && /^image\//i.test(res.headers['content-type'] || ''));
+    });
+    req.on('error', () => resolve(false));
+    req.setTimeout(10000, () => { req.destroy(); resolve(false); });
+    req.end();
+  });
+}
+
+async function finishAudit() {
+  const files = [...serverMedia];
+  let cursor = 0, checked = 0;
+  async function worker() {
+    while (cursor < files.length) {
+      const file = files[cursor++];
+      let ok = await probeMedia(file);
+      if (!ok) {
+        await new Promise(resolve => setTimeout(resolve, 500));
+        ok = await probeMedia(file);
+      }
+      if (!ok) issues.push({ level: 'error', file: 'server media', msg: 'Missing or invalid remote image: ' + file });
+      checked++;
+      if (checked % 500 === 0) console.log(`Verified server media: ${checked}/${files.length}`);
+      // Bound request rate as well as concurrency against the production CDN.
+      await new Promise(resolve => setTimeout(resolve, 200));
+    }
+  }
+  if (files.length) {
+    console.log(`Checking ${files.length} separately managed images over HTTPS (4 workers).`);
+    await Promise.all([worker(), worker(), worker(), worker()]);
+  }
+
 const errors = issues.filter(i => i.level === 'error');
 const warns = issues.filter(i => i.level === 'warn');
 
 console.log(`Audit: ${errors.length} errors, ${warns.length} warnings`);
-for (const i of issues.slice(0, 80)) {
+for (const i of [...errors, ...warns].slice(0, 80)) {
   console.log(`[${i.level.toUpperCase()}] ${i.file}: ${i.msg}`);
 }
 if (issues.length > 80) console.log(`... and ${issues.length - 80} more`);
@@ -122,3 +169,9 @@ fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'docs', 'SITE-AUDIT.md'), out.join('\n'), 'utf8');
 console.log('Wrote docs/SITE-AUDIT.md');
 process.exit(errors.length ? 1 : 0);
+}
+
+finishAudit().catch(() => {
+  console.error('Site audit could not complete; failing closed.');
+  process.exit(1);
+});

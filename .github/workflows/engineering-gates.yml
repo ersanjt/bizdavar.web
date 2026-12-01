@@ -167,7 +167,11 @@ jobs:
           print('PHP syntax validation passed; this is not a runtime integration test.')
           PY
       - name: Run existing site audits
-        run: npm run audit
+        run: |-
+          python3 .github/scripts/test-asset-audit.py
+          npm run audit
+        env:
+          BIZDAVAR_MEDIA_ORIGIN: https://bizdavar.com
       - name: Test static homepage and local asset references
         run: python3 .github/scripts/site-smoke.py
         env:
