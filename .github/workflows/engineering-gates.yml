@@ -1,0 +1,223 @@
+name: Engineering gates
+on:
+  pull_request: null
+  push:
+    branches:
+      - main
+  merge_group: null
+  workflow_dispatch: null
+  workflow_call:
+    inputs:
+      ref:
+        description: Exact commit to validate; defaults to the triggering revision
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: engineering-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  security:
+    name: Security scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Install checksum-verified Gitleaks
+        run: |-
+          set -euo pipefail
+          version=8.30.1
+          base="https://github.com/gitleaks/gitleaks/releases/download/v$version"
+          mkdir -p "$RUNNER_TEMP/gitleaks-tool"
+          cd "$RUNNER_TEMP/gitleaks-tool"
+          curl --fail --silent --show-error --location "$base/gitleaks_8.30.1_linux_x64.tar.gz" -o gitleaks.tar.gz
+          curl --fail --silent --show-error --location "$base/gitleaks_8.30.1_checksums.txt" -o checksums.txt
+          grep " gitleaks_8.30.1_linux_x64.tar.gz$" checksums.txt | sed 's/gitleaks_[^ ]*_linux_x64.tar.gz$/gitleaks.tar.gz/' | sha256sum --check --strict
+          tar -xzf gitleaks.tar.gz gitleaks
+          printf '%s\n' "$RUNNER_TEMP/gitleaks-tool" >> "$GITHUB_PATH"
+      - name: Scan tracked history for exposed secrets (fully redacted)
+        run: gitleaks git --redact=100 --no-banner --exit-code=1 --report-format json
+          --report-path "$RUNNER_TEMP/engineering-gitleaks.json" .
+      - name: Summarize potential secret locations without values
+        run: >-
+          python3 - <<'PY'
+
+          import json, os, pathlib
+
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'engineering-gitleaks.json'
+
+          if p.exists():
+              findings=json.loads(p.read_text())
+              for item in findings:
+                  print(f"Secret candidate: {item.get('File')}:{item.get('StartLine')} rule={item.get('RuleID')} commit={item.get('Commit')}")
+              print(f'Potential secret findings: {len(findings)}')
+          PY
+        if: ${{ !cancelled() }}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        if: ${{ !cancelled() }}
+        with:
+          python-version: "3.12"
+      - name: Install pinned Semgrep
+        run: python -m pip install --disable-pip-version-check semgrep==1.187.0
+        if: ${{ !cancelled() }}
+      - name: Scan application code for high-severity security findings
+        run: semgrep scan --config p/security-audit --metrics=off
+          --disable-version-check --strict --error --severity ERROR --exclude
+          venv --exclude .venv --exclude node_modules --exclude vendor --quiet
+          --json --output "$RUNNER_TEMP/engineering-semgrep.json" .
+        if: ${{ !cancelled() }}
+        env:
+          SEMGREP_SEND_METRICS: off
+      - name: Summarize SAST findings without uploading source
+        run: >-
+          python - <<'PY'
+
+          import json, os, pathlib
+
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'engineering-semgrep.json'
+
+          if p.exists():
+              report=json.loads(p.read_text())
+              for finding in report.get('results',[]):
+                  print(f"{finding['path']}:{finding['start']['line']}: {finding['check_id']}")
+              for error in report.get('errors',[]):
+                  print(f"SAST diagnostic: type={error.get('type')} path={error.get('path')} rule={error.get('rule_id')} level={error.get('level')}")
+              print(f"SAST findings: {len(report.get('results',[]))}; scanner errors: {len(report.get('errors',[]))}")
+          PY
+        if: ${{ !cancelled() }}
+      - name: Scan dependencies and infrastructure (HIGH / CRITICAL)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
+        if: ${{ !cancelled() }}
+        with:
+          version: v0.76.2
+          scan-type: fs
+          scan-ref: .
+          scanners: vuln,misconfig
+          severity: HIGH,CRITICAL
+          ignore-unfixed: false
+          exit-code: "1"
+          format: table
+          hide-progress: true
+          skip-dirs: node_modules,vendor,.git
+        env:
+          TRIVY_INCLUDE_DEV_DEPS: "true"
+  quality:
+    name: Source, tests and build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CI: "true"
+      NEXT_TELEMETRY_DISABLED: "1"
+      ASTRO_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: "8.2"
+          coverage: none
+          extensions: mbstring, dom, sqlite3, pdo_sqlite, soap, gd, intl, zip, bcmath
+          tools: composer:v2
+      - name: Validate source syntax and package manifests
+        run: >-
+          python3 - <<'PY'
+
+          import ast, json, pathlib, subprocess, sys
+
+          paths = subprocess.check_output(['git', 'ls-files',
+          '-z']).decode().split('\0')
+
+          excluded = {'node_modules', 'vendor', '.git', '.local', 'backups',
+          'backup', 'archives', 'documentation', 'fixtures', '__fixtures__',
+          'venv', '.venv', 'site-packages'}
+
+          count = 0
+
+          for name in paths:
+              p = pathlib.Path(name)
+              if not name or not p.is_file() or p.is_symlink() or excluded.intersection(p.parts):
+                  continue
+              try:
+                  if p.name in ('package.json', 'composer.json', 'tsconfig.json') and p.name != 'tsconfig.json':
+                      json.loads(p.read_text(encoding='utf-8-sig')); count += 1
+                  elif p.suffix == '.py':
+                      ast.parse(p.read_text(encoding='utf-8-sig'), filename=name); count += 1
+                  elif p.suffix in ('.mjs', '.cjs'):
+                      subprocess.run(['node', '--check', name], check=True, stdout=subprocess.DEVNULL); count += 1
+              except Exception:
+                  print('::error file=' + name + '::Source syntax or manifest validation failed')
+                  sys.exit(1)
+          print(f'Validated {count} source/manifest files. This is static
+          validation, not behavioral test coverage.')
+
+          PY
+      - name: Install locked dependencies (.)
+        run: |-
+          if [ -f package-lock.json ] || [ -f npm-shrinkwrap.json ]; then
+            npm ci --no-audit --no-fund
+          elif node -e 'const p=require("./package.json");process.exit(Object.keys(p.dependencies||{}).length+Object.keys(p.devDependencies||{}).length ? 0 : 1)'; then
+            echo '::error::Commit a reviewed package-lock.json before CI can install reproducible dependencies.'
+            exit 1
+          else
+            echo 'No external Node dependencies declared.'
+          fi
+        working-directory: .
+      - name: Check first-party PHP syntax
+        run: >-
+          python3 - <<'PY'
+
+          import pathlib, subprocess, sys
+
+          paths =
+          subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
+
+          for name in paths:
+              p=pathlib.Path(name)
+              if p.suffix != '.php' or not p.is_file() or p.is_symlink() or {'vendor','backups','documentation','wp-admin','wp-includes'}.intersection(p.parts): continue
+              result=subprocess.run(['php','-l',name],capture_output=True,text=True)
+              if result.returncode:
+                  print('::error file='+name+'::PHP syntax validation failed'); sys.exit(1)
+          print('PHP syntax validation passed; this is not a runtime integration
+          test.')
+
+          PY
+      - name: Run existing site audits
+        run: |-
+          python3 .github/scripts/test-asset-audit.py
+          python3 .github/scripts/test-verified-media.py
+          npm run audit
+        env:
+          BIZDAVAR_MEDIA_ORIGIN: https://bizdavar.com
+          BIZDAVAR_MEDIA_REPORT: ${{ runner.temp }}/bizdavar-media-verified.json
+      - name: Test static homepage and local asset references
+        run: python3 .github/scripts/site-smoke.py
+        env:
+          SITE_ROOT: .
+          BIZDAVAR_MEDIA_REPORT: ${{ runner.temp }}/bizdavar-media-verified.json
+  gate:
+    name: Engineering gate
+    if: ${{ always() }}
+    needs:
+      - security
+      - quality
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Require every check to succeed
+        run: |-
+          test "$SECURITY_RESULT" = success
+          test "$QUALITY_RESULT" = success
+        env:
+          SECURITY_RESULT: ${{ needs.security.result }}
+          QUALITY_RESULT: ${{ needs.quality.result }}
