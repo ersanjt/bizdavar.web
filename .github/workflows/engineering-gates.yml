@@ -114,7 +114,6 @@ jobs:
       CI: "true"
       NEXT_TELEMETRY_DISABLED: "1"
       ASTRO_TELEMETRY_DISABLED: "1"
-      BIZDAVAR_MEDIA_REPORT: ${{ runner.temp }}/bizdavar-media-verified.json
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
         with:
@@ -200,10 +199,12 @@ jobs:
           npm run audit
         env:
           BIZDAVAR_MEDIA_ORIGIN: https://bizdavar.com
+          BIZDAVAR_MEDIA_REPORT: ${{ runner.temp }}/bizdavar-media-verified.json
       - name: Test static homepage and local asset references
         run: python3 .github/scripts/site-smoke.py
         env:
           SITE_ROOT: .
+          BIZDAVAR_MEDIA_REPORT: ${{ runner.temp }}/bizdavar-media-verified.json
   gate:
     name: Engineering gate
     if: ${{ always() }}

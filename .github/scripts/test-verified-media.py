@@ -1,7 +1,10 @@
 """The static smoke test must not silently skip server-managed images."""
+import os
 import importlib.util
 import pathlib
 import unittest
+
+os.environ.pop('BIZDAVAR_MEDIA_REPORT', None)
 
 path = pathlib.Path(__file__).with_name('site-smoke.py')
 spec = importlib.util.spec_from_file_location('site_smoke', path)
