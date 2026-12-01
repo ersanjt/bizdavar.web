@@ -168,6 +168,9 @@ for (const i of issues) out.push(`- **${i.level}** \`${i.file}\`: ${i.msg}`);
 fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'docs', 'SITE-AUDIT.md'), out.join('\n'), 'utf8');
 console.log('Wrote docs/SITE-AUDIT.md');
+if (!errors.length && process.env.BIZDAVAR_MEDIA_REPORT) {
+  fs.writeFileSync(process.env.BIZDAVAR_MEDIA_REPORT, JSON.stringify({origin: mediaOrigin, files}));
+}
 process.exit(errors.length ? 1 : 0);
 }
 

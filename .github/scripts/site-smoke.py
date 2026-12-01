@@ -1,4 +1,6 @@
 """Offline smoke tests for the deployed static entry pages, with no live requests."""
+import json
+import re
 import os
 from html.parser import HTMLParser
 from pathlib import Path
@@ -6,6 +8,17 @@ from urllib.parse import unquote, urlsplit
 import unittest
 
 ROOT = Path(os.environ.get('SITE_ROOT', '.')).resolve()
+VERIFIED_MEDIA = set()
+if os.environ.get('BIZDAVAR_MEDIA_REPORT'):
+    report = json.loads(Path(os.environ['BIZDAVAR_MEDIA_REPORT']).read_text())
+    if report.get('origin') != 'https://bizdavar.com':
+        raise ValueError('Unexpected media origin')
+    VERIFIED_MEDIA = set(report['files'])
+
+
+def verified_server_media(asset_path):
+    return (bool(re.fullmatch(r'/media/catalog/automoto/assets/[a-f0-9]{2}/bdv-am-[a-f0-9]{20}\.(?:jpe?g|png|webp|gif)', asset_path))
+            and asset_path in VERIFIED_MEDIA)
 
 
 class Page(HTMLParser):
@@ -55,6 +68,10 @@ class StaticSiteSmokeTests(unittest.TestCase):
                 target = (ROOT / asset_path.lstrip('/') if asset_path.startswith('/') else file.parent / asset_path).resolve()
                 # Extensionless paths may be handled dynamically by the server.
                 if not Path(asset_path).suffix:
+                    continue
+                # Only accept catalog images actually verified by the preceding
+                # HTTPS audit in this same job; missing files still fail closed.
+                if verified_server_media(asset_path):
                     continue
                 if not target.is_relative_to(ROOT) or not target.is_file():
                     missing.append(f'{file.relative_to(ROOT)} -> {asset_path}')

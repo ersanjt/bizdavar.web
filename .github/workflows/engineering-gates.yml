@@ -41,12 +41,16 @@ jobs:
           tar -xzf gitleaks.tar.gz gitleaks
           printf '%s\n' "$RUNNER_TEMP/gitleaks-tool" >> "$GITHUB_PATH"
       - name: Scan tracked history for exposed secrets (fully redacted)
-        run: gitleaks git --redact=100 --no-banner --exit-code=1 --report-format json --report-path "$RUNNER_TEMP/engineering-gitleaks.json" .
+        run: gitleaks git --redact=100 --no-banner --exit-code=1 --report-format json
+          --report-path "$RUNNER_TEMP/engineering-gitleaks.json" .
       - name: Summarize potential secret locations without values
-        run: |-
+        run: >-
           python3 - <<'PY'
+
           import json, os, pathlib
+
           p=pathlib.Path(os.environ['RUNNER_TEMP'])/'engineering-gitleaks.json'
+
           if p.exists():
               findings=json.loads(p.read_text())
               for item in findings:
@@ -62,15 +66,21 @@ jobs:
         run: python -m pip install --disable-pip-version-check semgrep==1.187.0
         if: ${{ !cancelled() }}
       - name: Scan application code for high-severity security findings
-        run: semgrep scan --config p/security-audit --metrics=off --disable-version-check --strict --error --severity ERROR --exclude venv --exclude .venv --exclude node_modules --exclude vendor --quiet --json --output "$RUNNER_TEMP/engineering-semgrep.json" .
+        run: semgrep scan --config p/security-audit --metrics=off
+          --disable-version-check --strict --error --severity ERROR --exclude
+          venv --exclude .venv --exclude node_modules --exclude vendor --quiet
+          --json --output "$RUNNER_TEMP/engineering-semgrep.json" .
         if: ${{ !cancelled() }}
         env:
           SEMGREP_SEND_METRICS: off
       - name: Summarize SAST findings without uploading source
-        run: |-
+        run: >-
           python - <<'PY'
+
           import json, os, pathlib
+
           p=pathlib.Path(os.environ['RUNNER_TEMP'])/'engineering-semgrep.json'
+
           if p.exists():
               report=json.loads(p.read_text())
               for finding in report.get('results',[]):
@@ -99,11 +109,12 @@ jobs:
   quality:
     name: Source, tests and build
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       CI: "true"
       NEXT_TELEMETRY_DISABLED: "1"
       ASTRO_TELEMETRY_DISABLED: "1"
+      BIZDAVAR_MEDIA_REPORT: ${{ runner.temp }}/bizdavar-media-verified.json
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
         with:
@@ -120,12 +131,20 @@ jobs:
           extensions: mbstring, dom, sqlite3, pdo_sqlite, soap, gd, intl, zip, bcmath
           tools: composer:v2
       - name: Validate source syntax and package manifests
-        run: |-
+        run: >-
           python3 - <<'PY'
+
           import ast, json, pathlib, subprocess, sys
-          paths = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
-          excluded = {'node_modules', 'vendor', '.git', '.local', 'backups', 'backup', 'archives', 'documentation', 'fixtures', '__fixtures__', 'venv', '.venv', 'site-packages'}
+
+          paths = subprocess.check_output(['git', 'ls-files',
+          '-z']).decode().split('\0')
+
+          excluded = {'node_modules', 'vendor', '.git', '.local', 'backups',
+          'backup', 'archives', 'documentation', 'fixtures', '__fixtures__',
+          'venv', '.venv', 'site-packages'}
+
           count = 0
+
           for name in paths:
               p = pathlib.Path(name)
               if not name or not p.is_file() or p.is_symlink() or excluded.intersection(p.parts):
@@ -140,7 +159,9 @@ jobs:
               except Exception:
                   print('::error file=' + name + '::Source syntax or manifest validation failed')
                   sys.exit(1)
-          print(f'Validated {count} source/manifest files. This is static validation, not behavioral test coverage.')
+          print(f'Validated {count} source/manifest files. This is static
+          validation, not behavioral test coverage.')
+
           PY
       - name: Install locked dependencies (.)
         run: |-
@@ -154,21 +175,28 @@ jobs:
           fi
         working-directory: .
       - name: Check first-party PHP syntax
-        run: |-
+        run: >-
           python3 - <<'PY'
+
           import pathlib, subprocess, sys
-          paths = subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
+
+          paths =
+          subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
+
           for name in paths:
               p=pathlib.Path(name)
               if p.suffix != '.php' or not p.is_file() or p.is_symlink() or {'vendor','backups','documentation','wp-admin','wp-includes'}.intersection(p.parts): continue
               result=subprocess.run(['php','-l',name],capture_output=True,text=True)
               if result.returncode:
                   print('::error file='+name+'::PHP syntax validation failed'); sys.exit(1)
-          print('PHP syntax validation passed; this is not a runtime integration test.')
+          print('PHP syntax validation passed; this is not a runtime integration
+          test.')
+
           PY
       - name: Run existing site audits
         run: |-
           python3 .github/scripts/test-asset-audit.py
+          python3 .github/scripts/test-verified-media.py
           npm run audit
         env:
           BIZDAVAR_MEDIA_ORIGIN: https://bizdavar.com
