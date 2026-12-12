@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Bizdavar//Digital Card//EN
+N:;Arsham;;;
+FN:Arsham
+NICKNAME;CHARSET=UTF-8:ارشام
+ORG:Bizdavar Group
+TITLE;CHARSET=UTF-8:خدمات فنی
+TEL;TYPE=CELL,VOICE:+989364115151
+EMAIL;TYPE=INTERNET:arsham@bizdavar.com
+URL:https://bizdavar.com
+ADR;CHARSET=UTF-8:;;;تبریز;;;ایران
+REV:2026-12-12T00:00:00Z
+END:VCARD
