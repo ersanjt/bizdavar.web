@@ -29,17 +29,16 @@
     return done;
   }
 
-  function copyUrl(url) {
-    function ok() { setLabel("لینک کپی شد"); }
+  function startCopy(url) {
+    var synced = legacyCopy(url);
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(ok).catch(function () {
-        if (legacyCopy(url)) ok();
-        else setLabel("کپی نشد");
+      return navigator.clipboard.writeText(url).then(function () {
+        return true;
+      }).catch(function () {
+        return synced;
       });
-      return;
     }
-    if (legacyCopy(url)) ok();
-    else setLabel("کپی نشد");
+    return Promise.resolve(synced);
   }
 
   if (shareBtn && !navigator.share) {
@@ -55,16 +54,20 @@
         text: shareBtn.getAttribute("data-share-text") || "",
         url: url
       };
-      if (navigator.share) {
-        event.preventDefault();
-        navigator.share(payload).catch(function (err) {
-          if (err && err.name === "AbortError") return;
-          copyUrl(url);
+      event.preventDefault();
+      var pendingCopy = startCopy(url);
+      if (!navigator.share) {
+        pendingCopy.then(function (ok) {
+          setLabel(ok ? "لینک کپی شد" : "کپی نشد");
         });
         return;
       }
-      event.preventDefault();
-      copyUrl(url);
+      navigator.share(payload).catch(function (err) {
+        if (err && err.name === "AbortError") return;
+        pendingCopy.then(function (ok) {
+          setLabel(ok ? "لینک کپی شد" : "کپی نشد");
+        });
+      });
     });
   }
 
