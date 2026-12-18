@@ -119,6 +119,7 @@
         { href: `${pagePath(R.services)}#web-design`, label: t('footer.webDesign', 'طراحی وب') },
         { href: pagePath(R.fast), label: t('footer.webFast') },
         { href: pagePath(R.customWebApp || 'pages/custom-web-app.html'), label: t('footer.customWebApp', 'وب و اپ اختصاصی') },
+        { href: pagePath(R.enterpriseAi || 'pages/enterprise-ai.html'), label: t('footer.enterpriseAi', 'هوش مصنوعی سازمانی') },
         { href: `${pagePath(R.services)}#software-apps`, label: t('footer.softwareApps', 'اپ و سامانه') },
         { href: `${pagePath(R.services)}#server-ops`, label: t('footer.serverOps', 'مدیریت سرور') },
         { href: `${pagePath(R.services)}#smm`, label: t('footer.smm') },
@@ -396,7 +397,7 @@
   }
 
   function isServicesActive() {
-    return currentPage === 'services' || currentPage === 'field-tech';
+    return currentPage === 'services' || currentPage === 'field-tech' || currentPage === 'enterprise-ai';
   }
 
   function resolveServiceTabId(cfg) {

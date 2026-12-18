@@ -125,8 +125,19 @@
 
   function getServices() {
     const localized = window.BIZDAVAR_I18N?.getServicesPageCards?.();
-    if (!Array.isArray(localized)) return SERVICES;
-    return SERVICES.map((service, i) => ({ ...service, ...(localized[i] || {}) }));
+    const list = !Array.isArray(localized)
+      ? SERVICES.slice()
+      : SERVICES.map((service, i) => ({ ...service, ...(localized[i] || {}) }));
+    list.push({
+      id: 'enterprise-ai',
+      num: '07',
+      title: t('nav.enterpriseAi', 'هوش مصنوعی سازمانی'),
+      desc: t('nav.enterpriseAiDesc', 'انتخاب، راه‌اندازی، آموزش و پشتیبانی'),
+      icon: 'robot',
+      accent: 'blue',
+      href: path('pages/enterprise-ai.html')
+    });
+    return list;
   }
 
   // Turkish visitors are mostly local businesses — US/EU offer goes after the core services.

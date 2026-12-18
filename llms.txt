@@ -86,6 +86,14 @@
 - [Russian](https://bizdavar.com/ru/pages/custom-web-app)
 - [Arabic](https://bizdavar.com/ar/pages/custom-web-app)
 
+### /pages/enterprise-ai
+راه‌اندازی، آموزش و یکپارچه‌سازی ChatGPT یا Claude فقط روی حساب تأییدشده‌ای که خود سازمان از قبل دارد. بیزدوار حساب یا اشتراک تأمین نمی‌کند و ایران و روسیه را محل تأمین این ابزارها معرفی نمی‌کند. SSO و اتصال سامانه فقط پس از نیازسنجی قابل بررسی است.
+- [Persian](https://bizdavar.com/pages/enterprise-ai)
+- [Turkish](https://bizdavar.com/tr/pages/enterprise-ai)
+- [English](https://bizdavar.com/en/pages/enterprise-ai)
+- [Russian](https://bizdavar.com/ru/pages/enterprise-ai)
+- [Arabic](https://bizdavar.com/ar/pages/enterprise-ai)
+
 ### /pages/fast
 - [Persian](https://bizdavar.com/pages/fast)
 - [Turkish](https://bizdavar.com/tr/pages/fast)
