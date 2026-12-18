@@ -169,6 +169,12 @@ AddType 'text/html; charset=UTF-8' .html
   RewriteRule ^my-?ip/?$ /pages/what-is-my-ip [R=301,L,NC]
   RewriteRule ^utm/?$ /pages/utm-builder [R=301,L,NC]
 
+  # Digital business cards (/card, /card/ersan, /card/arsham)
+  RewriteRule ^card/?$ card.html [END]
+  RewriteRule ^card/ersan/?$ card-ersan.html [END]
+  RewriteRule ^card/arsham/?$ card-arsham.html [END]
+  RewriteRule ^card/(bizdavar|ersan|arsham)\.vcf$ assets/cards/$1.vcf [END]
+
   # Locale homes — prefer baked locale HTML (correct OG/title for crawlers & WhatsApp)
   RewriteCond %{REQUEST_URI} ^/(tr|en|ru|ar)/?$ [NC]
   RewriteCond %{DOCUMENT_ROOT}/%1/index.html -f
@@ -240,4 +246,12 @@ AddType 'text/html; charset=UTF-8' .html
   ExpiresByType image/webp "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
   ExpiresByType font/woff2 "access plus 30 days"
+</IfModule>
+
+AddType text/vcard;charset=utf-8 .vcf
+<IfModule mod_headers.c>
+  <FilesMatch "\.vcf$">
+    Header set Content-Type "text/vcard; charset=utf-8"
+    Header set Content-Disposition "inline"
+  </FilesMatch>
 </IfModule>

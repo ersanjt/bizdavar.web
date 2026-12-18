@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Bizdavar//Digital Card//EN
+N:Tabrizi;Ersan;J.;;
+FN:Ersan J. Tabrizi
+NICKNAME;CHARSET=UTF-8:ارسان جاهد تبریزی
+ORG:Bizdavar Group
+TITLE;CHARSET=UTF-8:مدیرعامل
+TEL;TYPE=CELL,VOICE:+905010676486
+TEL;TYPE=CELL,VOICE:+989305880135
+EMAIL;TYPE=INTERNET;TYPE=WORK:info@bizdavar.com
+URL:https://bizdavar.com
+URL:https://www.linkedin.com/in/ersanjt
+NOTE;CHARSET=UTF-8:مدیرعامل Bizdavar Group
+REV:2026-12-12T00:00:00Z
+END:VCARD
