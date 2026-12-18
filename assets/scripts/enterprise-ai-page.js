@@ -12,6 +12,25 @@
     return option ? option.textContent.trim() : '';
   }
 
+  function asciiDigits(value) {
+    return String(value || '')
+      .replace(/[\u06F0-\u06F9]/g, function (digit) { return String(digit.charCodeAt(0) - 0x06F0); })
+      .replace(/[\u0660-\u0669]/g, function (digit) { return String(digit.charCodeAt(0) - 0x0660); });
+  }
+
+  function contactFrom(raw) {
+    const value = asciiDigits(String(raw || '').trim());
+    if (!value || /\s{2,}/.test(value)) return null;
+    if (value.indexOf('@') !== -1) {
+      if (!/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(value)) return null;
+      return { email: value, phone: '' };
+    }
+    const digits = value.replace(/\D/g, '');
+    if (digits.length < 8 || digits.length > 15) return null;
+    if (!/^\+?[0-9][0-9\s().-]{7,}$/.test(value)) return null;
+    return { email: '', phone: value };
+  }
+
   function splitName(full) {
     const parts = full.trim().split(/\s+/).filter(Boolean);
     if (!parts.length) return { first: '', last: '' };
@@ -38,12 +57,8 @@
         {
           '@type': 'Service',
           name: document.querySelector('h1') ? document.querySelector('h1').textContent.trim() : 'Enterprise AI',
-          serviceType: 'Enterprise AI setup and support',
+          serviceType: 'AI setup, training and integration on the customer account',
           provider: { '@type': 'Organization', name: 'Bizdavar Group', url: 'https://bizdavar.com/' },
-          areaServed: [
-            { '@type': 'Country', name: 'Iran' },
-            { '@type': 'Country', name: 'Russia' }
-          ],
           description: (document.querySelector('.eai-answer') || {}).textContent || ''
         },
         {
@@ -71,33 +86,30 @@
 
     document.querySelectorAll('[data-eai-intent]').forEach(function (link) {
       link.addEventListener('click', function () {
-        form.elements.intent.value = link.getAttribute('data-eai-intent') || 'consult';
+        if (form.elements.intent) form.elements.intent.value = 'consult';
       });
     });
-
-    const params = new URLSearchParams(window.location.search);
-    if (params.get('intent') === 'supply') form.elements.intent.value = 'supply';
+    if (form.elements.intent) form.elements.intent.value = 'consult';
 
     form.addEventListener('submit', async function (event) {
       event.preventDefault();
-      const intent = (event.submitter && event.submitter.getAttribute('data-intent')) || form.elements.intent.value || 'consult';
-      form.elements.intent.value = intent;
+      if (form.elements.intent) form.elements.intent.value = 'consult';
       if (!form.checkValidity()) {
         form.reportValidity();
         return;
       }
       const name = splitName(form.elements.name.value);
-      const channel = form.elements.channel.value.trim();
-      const email = channel.indexOf('@') !== -1 ? channel : '';
-      const phone = email ? '' : channel;
-      if (!name.first || (!email && !phone) || !form.elements.country.value || !form.elements.tool.value || !form.elements.range.value) {
+      const contact = contactFrom(form.elements.channel.value);
+      if (!name.first || !form.elements.country.value || !form.elements.tool.value || !form.elements.range.value) {
         showStatus(form, t('enterpriseAiPage.form.invalid', 'نام، راه ارتباطی، کشور، ابزار و بازهٔ کاربران لازم است.'), 'error');
         return;
       }
-      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        showStatus(form, t('enterpriseAiPage.form.invalid', 'نام، راه ارتباطی، کشور، ابزار و بازهٔ کاربران لازم است.'), 'error');
+      if (!contact) {
+        showStatus(form, t('enterpriseAiPage.form.invalidContact', 'ایمیل باید کامل باشد، یا شمارهٔ تماس دست‌کم ۸ رقم داشته باشد.'), 'error');
         return;
       }
+      const email = contact.email;
+      const phone = contact.phone;
 
       const note = form.elements.note.value.trim();
       const message = [
@@ -128,7 +140,7 @@
             lastName: name.last,
             email: email,
             phone: phone,
-            service: intent === 'supply' ? 'enterprise-ai-supply' : 'enterprise-ai-consult',
+            service: 'enterprise-ai-consult',
             message: message,
             locale: (window.BIZDAVAR_I18N && window.BIZDAVAR_I18N.locale) || 'fa',
             pageUrl: window.location.href,
@@ -140,7 +152,7 @@
         if (!res.ok || !json.ok) throw new Error(json.error || 'submit failed');
         showStatus(form, t('enterpriseAiPage.form.success', 'درخواست ثبت شد. برای همین موضوع با شما تماس می‌گیریم.'), null);
         form.reset();
-        form.elements.intent.value = 'consult';
+        if (form.elements.intent) form.elements.intent.value = 'consult';
       } catch (err) {
         showStatus(form, t('enterpriseAiPage.form.error', 'ارسال انجام نشد. دوباره تلاش کنید یا به info@bizdavar.com بنویسید.'), 'error');
       } finally {

@@ -87,7 +87,7 @@
 - [Arabic](https://bizdavar.com/ar/pages/custom-web-app)
 
 ### /pages/enterprise-ai
-راه‌اندازی و پشتیبانی هوش مصنوعی سازمانی برای شرکت‌های ایران و روسیه: انتخاب ChatGPT یا Claude، فضای کاری متعلق به سازمان، آموزش و پشتیبانی کاربران. اشتراک، قیمت و فروشنده جداگانه است و فقط در پیشنهاد مکتوب می‌آید. نمایندگی OpenAI یا Anthropic اعلام نشده است. SSO و اتصال سامانه فقط پس از نیازسنجی قابل بررسی است.
+راه‌اندازی، آموزش و یکپارچه‌سازی ChatGPT یا Claude فقط روی حساب تأییدشده‌ای که خود سازمان از قبل دارد. بیزدوار حساب یا اشتراک تأمین نمی‌کند و ایران و روسیه را محل تأمین این ابزارها معرفی نمی‌کند. SSO و اتصال سامانه فقط پس از نیازسنجی قابل بررسی است.
 - [Persian](https://bizdavar.com/pages/enterprise-ai)
 - [Turkish](https://bizdavar.com/tr/pages/enterprise-ai)
 - [English](https://bizdavar.com/en/pages/enterprise-ai)
