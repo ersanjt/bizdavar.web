@@ -1439,6 +1439,72 @@ html[dir="rtl"] .fast-path::before {
   margin-top: 8px;
 }
 
+.fast-steps--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.eai-answer,
+.eai-note {
+  max-width: 46rem;
+  line-height: 1.75;
+}
+
+.eai-note {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.eai-review {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.eai-review li {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+}
+
+.eai-faq details {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 0;
+}
+
+.eai-faq summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.eai-faq p {
+  margin: 8px 0 0;
+  line-height: 1.7;
+}
+
+.eai-form-grid {
+  display: grid;
+  gap: 0;
+}
+
+@media (min-width: 720px) {
+  .eai-form-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+
+.eai-form select,
+.eai-form textarea,
+.eai-form input[type="text"] {
+  width: 100%;
+}
+
 .fast-step {
   background: #fff;
   border: 1px solid #dbeafe;
@@ -1962,4 +2028,12 @@ html[dir="rtl"] .fast-path::before {
     bottom: calc(78px + env(safe-area-inset-bottom, 0px)) !important;
     right: 10px !important;
   }
+}
+
+@media (max-width: 1100px) {
+  .fast-steps--4 { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 600px) {
+  .fast-steps--4 { grid-template-columns: 1fr; }
 }

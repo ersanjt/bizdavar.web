@@ -38,6 +38,7 @@ const PAGES = [
   { path: '/pages/portfolio', changefreq: 'monthly', priority: 0.8, lastmod: SITE_UPDATE },
   { path: '/pages/blog', changefreq: 'weekly', priority: 0.75, lastmod: SITE_UPDATE },
   { path: '/pages/custom-web-app', changefreq: 'monthly', priority: 0.9, lastmod: '2026-08-13' },
+  { path: '/pages/enterprise-ai', changefreq: 'monthly', priority: 0.9, lastmod: '2026-12-18' },
   { path: '/pages/fast', changefreq: 'monthly', priority: 0.85, lastmod: SITE_UPDATE },
   { path: '/pages/speed-test', changefreq: 'monthly', priority: 0.85, lastmod: '2026-10-20', languageOnlyHreflang: true },
   { path: '/pages/tools', changefreq: 'monthly', priority: 0.8, lastmod: '2026-10-20', languageOnlyHreflang: true },

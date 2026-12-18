@@ -19,6 +19,7 @@ window.BIZDAVAR_CONFIG = {
     portfolio: 'pages/portfolio.html',
     fast: 'pages/fast.html',
     customWebApp: 'pages/custom-web-app.html',
+    enterpriseAi: 'pages/enterprise-ai.html',
     blog: 'pages/blog.html',
     contact: 'pages/contact.html',
     privacy: 'pages/privacy.html',
@@ -210,6 +211,7 @@ window.BIZDAVAR_CONFIG = {
               { route: 'services', hash: 'web-design', page: 'services', labelKey: 'nav.serviceWeb', descKey: 'nav.serviceWebDesc' },
               { route: 'fast', page: 'fast', labelKey: 'nav.webDesign', descKey: 'nav.fastDesc' },
               { route: 'customWebApp', page: 'custom-web-app', labelKey: 'nav.customWebApp', descKey: 'nav.customWebAppDesc' },
+              { route: 'enterpriseAi', page: 'enterprise-ai', labelKey: 'nav.enterpriseAi', descKey: 'nav.enterpriseAiDesc' },
               { route: 'services', hash: 'software-apps', page: 'services', labelKey: 'nav.serviceApps', descKey: 'nav.serviceAppsDesc' },
               { route: 'services', hash: 'server-ops', page: 'services', labelKey: 'nav.serviceServer', descKey: 'nav.serviceServerDesc' }
             ]
@@ -240,6 +242,7 @@ window.BIZDAVAR_CONFIG = {
       { route: 'services', page: 'services', labelKey: 'nav.servicesAll' },
       { route: 'fast', page: 'fast', labelKey: 'nav.webDesign' },
       { route: 'customWebApp', page: 'custom-web-app', labelKey: 'nav.customWebApp' },
+      { route: 'enterpriseAi', page: 'enterprise-ai', labelKey: 'nav.enterpriseAi' },
       { route: 'contact', page: 'contact', labelKey: 'nav.servicesConsult' }
     ]
   },

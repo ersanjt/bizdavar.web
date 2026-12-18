@@ -115,7 +115,7 @@
   if (!el) return;
 
   var BASE = '/assets/scripts/';
-  var ASSET_VER = '20261127a';
+  var ASSET_VER = '20261218a';
 
   // Inline page boots run before deferred chain scripts; queue until bootstrap.js.
   window.bizdavarPageInit = window.bizdavarPageInit || function (fn) {
@@ -162,6 +162,7 @@
     'i18n/locales-pages.js',
     'i18n/locale-seo.js',
     'i18n/locales-ru-ar.js',
+    'i18n/enterprise-ai-i18n.js',
     'i18n/blue-print-i18n.js'
   ];
   if (isArticle) {

@@ -640,6 +640,7 @@
           industrial: p.optIndustrial,
           'auto-moto': p.optAutoMoto,
           consulting: p.optConsult,
+          'enterprise-ai': p.optEnterpriseAi,
           other: p.optOther
         };
         Object.entries(opts).forEach(([val, label]) => {
