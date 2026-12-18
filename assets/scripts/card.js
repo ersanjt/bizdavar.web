@@ -66,6 +66,7 @@
         local: "Arsham",
         role: "مدیر اجرایی",
         places: "تبریز",
+        photoAlt: "پرتره آرشام",
         shareTitle: "آرشام",
         shareText: "کارت ویزیت آرشام، مدیر اجرایی Bizdavar Group"
       },
@@ -136,6 +137,7 @@
         local: "آرشام",
         role: "İcra Müdürü",
         places: "Tebriz",
+        photoAlt: "Arsham portresi",
         shareTitle: "Arsham",
         shareText: "Bizdavar Group icra müdürü Arsham’ın kartviziti"
       },
@@ -206,6 +208,7 @@
         local: "آرشام",
         role: "Executive Manager",
         places: "Tabriz",
+        photoAlt: "Portrait of Arsham",
         shareTitle: "Arsham",
         shareText: "Digital card for Arsham, executive manager at Bizdavar Group"
       },
@@ -276,6 +279,7 @@
         local: "Arsham",
         role: "Исполнительный директор",
         places: "Тебриз",
+        photoAlt: "Портрет Аршама",
         shareTitle: "Аршам",
         shareText: "Визитка Аршама, исполнительного директора Bizdavar Group"
       },
@@ -346,6 +350,7 @@
         local: "Arsham",
         role: "المدير التنفيذي",
         places: "تبريز",
+        photoAlt: "صورة أرشام",
         shareTitle: "أرشام",
         shareText: "بطاقة أرشام، المدير التنفيذي في Bizdavar Group"
       },

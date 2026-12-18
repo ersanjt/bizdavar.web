@@ -114,6 +114,10 @@ a { color: inherit; }
   object-position: center 18%;
 }
 
+.vc--arsham.vc--photo .vc__hero { aspect-ratio: 1 / 1; }
+
+.vc--arsham .vc__photo { object-position: center center; }
+
 .vc--photo .vc__hero::after {
   content: "";
   position: absolute;
