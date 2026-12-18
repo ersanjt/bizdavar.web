@@ -5,10 +5,11 @@ N:;Arsham;;;
 FN:Arsham
 NICKNAME;CHARSET=UTF-8:ارشام
 ORG:Bizdavar Group
-TITLE;CHARSET=UTF-8:خدمات فنی
+TITLE;CHARSET=UTF-8:مدیر اجرایی
 TEL;TYPE=CELL,VOICE:+989364115151
 EMAIL;TYPE=INTERNET:arsham@bizdavar.com
 URL:https://bizdavar.com
 ADR;CHARSET=UTF-8:;;;تبریز;;;ایران
-REV:2026-12-12T00:00:00Z
+NOTE;CHARSET=UTF-8:مدیر اجرایی Bizdavar Group
+REV:2026-12-18T00:00:00Z
 END:VCARD
