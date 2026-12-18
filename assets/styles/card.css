@@ -200,7 +200,11 @@ a { color: inherit; }
   padding: 4px 20px 20px;
 }
 
-.vc--photo .vc__body { margin-top: -18px; }
+.vc--photo .vc__body {
+  position: relative;
+  z-index: 1;
+  margin-top: -18px;
+}
 
 .vc__eyebrow {
   margin: 0;
