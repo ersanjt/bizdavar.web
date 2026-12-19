@@ -208,8 +208,9 @@ function discoverPublicPages() {
 
 discoverPublicPages();
 
-const allNodes = PAGES.map(urlNodes).join('\n');
-const totalUrls = PAGES.length * LOCALES.length;
+const spyGameNodes = "  <url>\n    <loc>https://bizdavar.com/games/spy/</loc>\n    <lastmod>2026-12-20</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://bizdavar.com/games/spy/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"fa\" href=\"https://bizdavar.com/games/spy/fa\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"tr\" href=\"https://bizdavar.com/games/spy/tr\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ru\" href=\"https://bizdavar.com/games/spy/ru\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://bizdavar.com/games/spy/\"/>\n  </url>\n  <url>\n    <loc>https://bizdavar.com/games/spy/fa</loc>\n    <lastmod>2026-12-20</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://bizdavar.com/games/spy/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"fa\" href=\"https://bizdavar.com/games/spy/fa\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"tr\" href=\"https://bizdavar.com/games/spy/tr\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ru\" href=\"https://bizdavar.com/games/spy/ru\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://bizdavar.com/games/spy/\"/>\n  </url>\n  <url>\n    <loc>https://bizdavar.com/games/spy/tr</loc>\n    <lastmod>2026-12-20</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://bizdavar.com/games/spy/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"fa\" href=\"https://bizdavar.com/games/spy/fa\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"tr\" href=\"https://bizdavar.com/games/spy/tr\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ru\" href=\"https://bizdavar.com/games/spy/ru\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://bizdavar.com/games/spy/\"/>\n  </url>\n  <url>\n    <loc>https://bizdavar.com/games/spy/ru</loc>\n    <lastmod>2026-12-20</lastmod>\n    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://bizdavar.com/games/spy/\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"fa\" href=\"https://bizdavar.com/games/spy/fa\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"tr\" href=\"https://bizdavar.com/games/spy/tr\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"ru\" href=\"https://bizdavar.com/games/spy/ru\"/>\n    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://bizdavar.com/games/spy/\"/>\n  </url>";
+const allNodes = PAGES.map(urlNodes).concat(spyGameNodes).join('\n');
+const totalUrls = PAGES.length * LOCALES.length + 4;
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -255,6 +256,7 @@ for (const entry of PAGES) {
   }
 }
 
+llmsLines.push("## Free multiplayer party games\n\n- [Spy Game (English)](https://bizdavar.com/games/spy/) — free pass-the-phone social deduction game for 3–30 players; 179 secret words in English, Persian, Turkish and Russian; adjustable spy count and timer. No signup required. In-person play, not remote rooms.\n- [Persian](https://bizdavar.com/games/spy/fa)\n- [Turkish](https://bizdavar.com/games/spy/tr)\n- [Russian](https://bizdavar.com/games/spy/ru)");
 const llmsOut = path.join(__dirname, '..', 'llms.txt');
 fs.writeFileSync(llmsOut, llmsLines.join('\n') + '\n', 'utf8');
 console.log(`Wrote llms.txt with ${PAGES.length} page groups`);
