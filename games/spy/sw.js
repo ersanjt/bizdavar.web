@@ -1,8 +1,8 @@
 "use strict";
 const scope=new URL(self.registration.scope);
-const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v14";
+const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v15";
 const htmlPaths=["","fa","tr","ru"];
-const core=["style.css?v=14","words.js?v=14","game.js?v=14","pwa.js?v=14","online.js?v=14","icon-180.png","icon-192.png","icon-512.png","manifest-en.json","manifest-fa.json","manifest-tr.json","manifest-ru.json"];
+const core=["style.css?v=15","words.js?v=15","game.js?v=15","pwa.js?v=15","online.js?v=15","icon-180.png","icon-192.png","icon-512.png","manifest-en.json","manifest-fa.json","manifest-tr.json","manifest-ru.json"];
 const url=(path)=>new URL(path,scope).href;
 function cleanHeaders(response){const h=new Headers(response.headers);for(const k of ["content-encoding","content-length","transfer-encoding"])h.delete(k);return h}
 function htmlKey(path){if(path===""||path==="index.html"||path==="index")return "";const m=path.match(/^(fa|tr|ru)(?:\.html)?\/?$/);return m?m[1]:null}

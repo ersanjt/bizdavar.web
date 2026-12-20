@@ -36,3 +36,6 @@ After all public locale URLs return 200 and pass smoke tests, submit https://biz
 
 ## v14 identity isolation
 Pending joins are scoped to invitation plus nickname. A mismatched nickname with an existing retry token is rejected by the server; use the original nickname to recover a pending membership. Separate players should use separate browser profiles/devices.
+
+## v15 nickname normalization
+Browser normalizes nicknames (control characters, trim, NFC) once before generating pending retry keys and sending the same normalized name to the server. Direct API callers should use the identical name when retrying.
