@@ -6,3 +6,5 @@ Free four-language social deduction game by Iranian creator Ersan Jahed Tabrizi.
 - fa: https://bizdavar.com/games/spy/fa
 - tr: https://bizdavar.com/games/spy/tr
 - ru: https://bizdavar.com/games/spy/ru
+
+Support: game@bizdavar.com

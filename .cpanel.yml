@@ -12,3 +12,4 @@ deployment:
     - /bin/cp -a api $DEPLOYPATH/
     - /bin/cp -a admin $DEPLOYPATH/
     - /bin/cp -a storage $DEPLOYPATH/
+    - /bin/cp -a games $DEPLOYPATH/
