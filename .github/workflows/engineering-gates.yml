@@ -192,6 +192,8 @@ jobs:
           test.')
 
           PY
+      - name: Test PageSpeed request validation, quota and cache
+        run: php scripts/pagespeed-test.php
       - name: Run existing site audits
         run: |-
           python3 .github/scripts/test-asset-audit.py

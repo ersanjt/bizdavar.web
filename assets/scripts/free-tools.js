@@ -267,7 +267,7 @@
 
   /* ───────────────────────── Website speed test (PageSpeed Insights) ───────────────────────── */
 
-  const PSI_API = 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed';
+  const PSI_API = '/api/pagespeed.php';
   const PSI_TIMEOUT_MS = 90000;
   const LAB_AUDITS = [
     ['fcp', 'first-contentful-paint'],
@@ -410,11 +410,11 @@
       $('psResult').hidden = true;
       setStatus('statusRunning');
 
-      const params = new URLSearchParams({ url, strategy, category: 'performance', locale: lang() });
+      const params = { url, strategy, locale: lang() };
       const ctrl = new AbortController();
       const timer = setTimeout(() => ctrl.abort(), PSI_TIMEOUT_MS);
       try {
-        const res = await fetch(`${PSI_API}?${params}`, { signal: ctrl.signal });
+        const res = await fetch(PSI_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(params), signal: ctrl.signal, cache: 'no-store' });
         const data = await res.json().catch(() => ({}));
         if (!res.ok || data.error) {
           const quota = res.status === 429 || /quota|rate/i.test((data.error && data.error.message) || '');
