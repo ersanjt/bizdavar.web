@@ -20,3 +20,6 @@ Require **Engineering gate** from GitHub Actions for the default branch, keeping
 ## Review findings
 
 Do not use `continue-on-error`, broad scanner exclusions, automatic dependency force-upgrades or bulk baselines to turn failures green. Triage findings, rotate exposed credentials, add narrowly justified false-positive suppressions only after review, and rerun the workflow. Never paste actual secrets into logs, issues or PRs.
+
+## Credential remediation (pending provider verification)
+The frontend PageSpeed API key has been removed; the existing keyless API flow remains. Historical findings remain blocking until provider-side revocation or documented false-positive verification. No scanner exclusions have been added. Repleo widget token remains untouched pending provider verification.

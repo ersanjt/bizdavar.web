@@ -411,8 +411,6 @@
       setStatus('statusRunning');
 
       const params = new URLSearchParams({ url, strategy, category: 'performance', locale: lang() });
-      const key = window.BIZDAVAR_CONFIG && window.BIZDAVAR_CONFIG.pagespeedApiKey;
-      if (key) params.set('key', key);
       const ctrl = new AbortController();
       const timer = setTimeout(() => ctrl.abort(), PSI_TIMEOUT_MS);
       try {
