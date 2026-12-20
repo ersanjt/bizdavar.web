@@ -1,0 +1,31 @@
+{
+  "id": "/games/spy/",
+  "name": "SPY — Casus Oyunu — Ücretsiz Online Parti Oyunu",
+  "short_name": "SPY",
+  "description": "Tek telefonda 3–30 kişiyle ücretsiz casus oyunu oyna. Casus sayısını seç, gizli kelimeyi öğren ve casusları bul. Kolay, orta veya zor seviyeyi ve yemek, hayvanlar veya karışık kelimeleri seçin.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./tr",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1117",
+  "theme_color": "#15232b",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

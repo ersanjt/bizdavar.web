@@ -1,0 +1,31 @@
+{
+  "id": "/games/spy/",
+  "name": "SPY — بازی جاسوس آنلاین رایگان | بازی گروهی",
+  "short_name": "SPY",
+  "description": "بازی جاسوس رایگان برای ۳ تا ۳۰ نفر روی یک گوشی؛ تعداد جاسوس‌ها را انتخاب کنید، کلمه مخفی را ببینید و جاسوس‌ها را پیدا کنید. سطح سختی و دسته کلمات مانند غذا، حیوانات، مکان‌ها یا درهم را انتخاب کنید.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./fa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1117",
+  "theme_color": "#15232b",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

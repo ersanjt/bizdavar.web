@@ -1,0 +1,31 @@
+{
+  "id": "/games/spy/",
+  "name": "SPY — Spy Game — Free Online Party Game",
+  "short_name": "SPY",
+  "description": "Play a free spy word game with 3–30 players on one phone. Choose the number of spies, reveal secret words privately and find the impostors. Choose difficulty and food, animals, places or mixed words.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1117",
+  "theme_color": "#15232b",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
