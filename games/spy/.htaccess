@@ -2,6 +2,10 @@ Options -Indexes
 DirectoryIndex index.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteCond %{HTTP_HOST} !^bizdavar\.com$ [NC]
+RewriteRule ^ https://bizdavar.com%{REQUEST_URI} [R=308,L,NE]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://bizdavar.com%{REQUEST_URI} [R=308,L,NE]
 RewriteRule ^(fa|tr|ru)/?$ $1.html [L]
 </IfModule>
 <IfModule mod_headers.c>

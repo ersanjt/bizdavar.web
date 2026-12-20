@@ -11,6 +11,6 @@ if(is_link($dir)||is_link($dir.'/rooms.sqlite3')||is_link($dir.'/rate.key'))thro
 chmod($dir,0700);
 if(!file_exists($dir.'/rate.key')){file_put_contents($dir.'/rate.key',random_bytes(32),LOCK_EX);chmod($dir.'/rate.key',0600);}
 $db=new PDO('sqlite:'.$dir.'/rooms.sqlite3',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
-$db->exec('PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000; CREATE TABLE IF NOT EXISTS rooms(code TEXT PRIMARY KEY,data TEXT NOT NULL,expires INTEGER NOT NULL); CREATE INDEX IF NOT EXISTS rooms_expires ON rooms(expires); CREATE TABLE IF NOT EXISTS limits(bucket TEXT NOT NULL,window INTEGER NOT NULL,hits INTEGER NOT NULL,PRIMARY KEY(bucket,window)); CREATE INDEX IF NOT EXISTS limits_window ON limits(window);');
+$db->exec('PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000; CREATE TABLE IF NOT EXISTS rooms(code TEXT PRIMARY KEY,data TEXT NOT NULL,expires INTEGER NOT NULL); CREATE INDEX IF NOT EXISTS rooms_expires ON rooms(expires); CREATE TABLE IF NOT EXISTS limits(bucket TEXT NOT NULL,window INTEGER NOT NULL,hits INTEGER NOT NULL,PRIMARY KEY(bucket,window)); CREATE INDEX IF NOT EXISTS limits_window ON limits(window); CREATE TABLE IF NOT EXISTS create_requests(auth TEXT PRIMARY KEY,code TEXT NOT NULL); CREATE INDEX IF NOT EXISTS create_requests_code ON create_requests(code);');
 chmod($dir.'/rooms.sqlite3',0600);
 echo "RAZ SQLite ready (outside public_html)\n";

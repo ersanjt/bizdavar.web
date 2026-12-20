@@ -1,13 +1,14 @@
 "use strict";
 const scope=new URL(self.registration.scope);
-const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v9";
+const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v10";
 const htmlPaths=["","fa","tr","ru"];
-const core=["style.css?v=9","words.js?v=9","game.js?v=9","pwa.js?v=9","online.js?v=9","icon-180.png","icon-192.png","icon-512.png","manifest-en.json","manifest-fa.json","manifest-tr.json","manifest-ru.json"];
+const core=["style.css?v=10","words.js?v=10","game.js?v=10","pwa.js?v=10","online.js?v=10","icon-180.png","icon-192.png","icon-512.png","manifest-en.json","manifest-fa.json","manifest-tr.json","manifest-ru.json"];
 const url=(path)=>new URL(path,scope).href;
+function cleanHeaders(response){const h=new Headers(response.headers);for(const k of ["content-encoding","content-length","transfer-encoding"])h.delete(k);return h}
 function htmlKey(path){if(path===""||path==="index.html"||path==="index")return "";const m=path.match(/^(fa|tr|ru)(?:\.html)?\/?$/);return m?m[1]:null}
-self.addEventListener("install",e=>{e.waitUntil((async()=>{const cache=await caches.open(cacheName);for(const path of [...htmlPaths,...core]){const response=await fetch(new Request(url(path),{cache:"reload"}));if(!response.ok)throw new Error("Precache failed");await cache.put(url(path),new Response(await response.blob(),{status:response.status,statusText:response.statusText,headers:response.headers}));};await self.skipWaiting()})())});
+self.addEventListener("install",e=>{e.waitUntil((async()=>{const cache=await caches.open(cacheName);for(const path of [...htmlPaths,...core]){const response=await fetch(new Request(url(path),{cache:"reload"}));if(!response.ok)throw new Error("Precache failed");await cache.put(url(path),new Response(await response.blob(),{status:response.status,statusText:response.statusText,headers:cleanHeaders(response)}));};await self.skipWaiting()})())});
 self.addEventListener("activate",e=>{e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==cacheName)await caches.delete(key);await self.clients.claim()})())});
 self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;const u=new URL(e.request.url);if(u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;const path=u.pathname.slice(scope.pathname.length),page=htmlKey(path);
- if(e.request.mode==="navigate"&&page!==null){e.respondWith((async()=>{const cache=await caches.open(cacheName);try{const response=await fetch(e.request);if(response.ok&&(response.headers.get("content-type")||"").includes("text/html")){const clone=response.clone();await cache.put(url(page),new Response(await clone.blob(),{status:clone.status,statusText:clone.statusText,headers:clone.headers}));return response}if(response.status<500)return response}catch{}return await cache.match(url(page))||Response.error()})());return}
+ if(e.request.mode==="navigate"&&page!==null){e.respondWith((async()=>{const cache=await caches.open(cacheName);try{const response=await fetch(e.request);if(response.ok&&(response.headers.get("content-type")||"").includes("text/html")){const clone=response.clone();await cache.put(url(page),new Response(await clone.blob(),{status:clone.status,statusText:clone.statusText,headers:cleanHeaders(clone)}));return response}if(response.status<500)return response}catch{}return await cache.match(url(page))||Response.error()})());return}
  const asset=path+u.search;if(core.includes(asset)){e.respondWith((async()=>{const cache=await caches.open(cacheName);return await cache.match(url(asset))||fetch(e.request)})())}
 });

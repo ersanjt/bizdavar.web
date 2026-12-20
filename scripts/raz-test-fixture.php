@@ -1,0 +1,7 @@
+<?php
+// Creates isolated CI fixture, never runs on production.
+if(PHP_SAPI!=='cli')exit(1);
+$dir=$argv[1]??'';if(!$dir||!str_starts_with($dir,sys_get_temp_dir().DIRECTORY_SEPARATOR))exit(1);
+umask(0077);mkdir($dir,0700,true);file_put_contents($dir.'/rate.key',random_bytes(32));
+$db=new PDO('sqlite:'.$dir.'/rooms.sqlite3',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
+$db->exec('PRAGMA journal_mode=WAL; CREATE TABLE rooms(code TEXT PRIMARY KEY,data TEXT NOT NULL,expires INTEGER NOT NULL); CREATE INDEX rooms_expires ON rooms(expires); CREATE TABLE limits(bucket TEXT NOT NULL,window INTEGER NOT NULL,hits INTEGER NOT NULL,PRIMARY KEY(bucket,window)); CREATE TABLE create_requests(auth TEXT PRIMARY KEY,code TEXT NOT NULL); CREATE INDEX create_requests_code ON create_requests(code);');

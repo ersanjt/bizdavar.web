@@ -1,15 +1,17 @@
 import assert from "node:assert/strict";
+import {randomBytes} from "node:crypto";
+const tok=()=>randomBytes(32).toString("hex");
 const base=new URL(process.argv[2]||"https://bizdavar.com/games/spy/");
 async function call(b,status=200){
  const r=await fetch(new URL("rooms.php",base),{method:"POST",headers:{"content-type":"application/json","origin":base.origin},body:JSON.stringify(b)});
  assert.equal(r.status,status);assert.match(r.headers.get("cache-control")||"",/no-store/);return r.json();
 }
-for(const path of ["","fa","tr","ru","sw.js","manifest-fa.json","online.js?v=9"]){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);}
-const host=await call({action:"create",name:"RAZ Test Host",spies:2});assert.match(host.code,/^[A-Z2-9]{8}$/);
+for(const path of ["","fa","tr","ru","sw.js","manifest-fa.json","online.js?v=10"]){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);}
+const requestToken=tok();const create={action:"create",name:"RAZ Test Host",spies:2,requestToken};const host=await call(create);const retry=await call(create);assert.equal(retry.code,host.code);assert.equal(retry.you,host.you);assert.match(host.code,/^[A-Z2-9]{8}$/);
 const code=host.code;
-const guests=await Promise.all(["A","B","C","D","E"].map(name=>call({action:"join",code,name:"RAZ Test "+name})));
+const joins=["A","B","C","D","E"].map(name=>({action:"join",code,name:"RAZ Test "+name,requestToken:tok()}));const guests=await Promise.all(joins.map(callOne=>call(callOne)));const again=await call(joins[0]);assert.equal(again.you,guests[0].you);assert.equal(again.players.length,6);await call({action:"join",code,name:"RAZ Test A",requestToken:tok()},409);
 const players=[host,...guests];const as=(p,action,extra={},status=200)=>call({action,code,token:p.token,...extra},status);
-await as(host,"state");await as(guests[0],"start",{},403);await call({action:"state",code,token:"0".repeat(64)},401);
+await as(host,"state");await as(host,"config",{spies:999,minutes:5},400);await as(guests[0],"start",{},403);await call({action:"state",code,token:"0".repeat(64)},401);
 const used=new Set();
 for(let i=0;i<5;i++){
  await as(host,"start");const views=await Promise.all(players.map(p=>as(p,"state")));const spies=views.filter(v=>v.role==="spy");assert.equal(spies.length,2);assert(spies.every(v=>v.word===null&&v.spyIds.length===0));const others=views.filter(v=>v.role==="civilian");assert(others.every(v=>v.word.en===others[0].word.en));assert(!used.has(others[0].word.en));used.add(others[0].word.en);await as(host,"open_vote");

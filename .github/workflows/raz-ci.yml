@@ -1,0 +1,34 @@
+name: RAZ multiplayer checks
+on:
+  pull_request:
+    paths:
+      - "games/spy/**"
+      - "scripts/raz-*"
+      - ".github/workflows/raz-ci.yml"
+permissions:
+  contents: read
+jobs:
+  php-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check PHP SQLite
+        run: php -v && php -m | grep -i pdo_sqlite
+      - name: Validate syntax
+        run: |
+          php -l games/spy/rooms.php
+          php -l scripts/raz-install.php
+          php -l scripts/raz-test-router.php
+          php -l scripts/raz-test-fixture.php
+          node --check games/spy/online.js
+          node --check games/spy/sw.js
+      - name: Run isolated integration test
+        run: |
+          export RAZ_DATA_DIR="$(mktemp -d)/data"
+          php scripts/raz-test-fixture.php "$RAZ_DATA_DIR"
+          php -S 127.0.0.1:8079 scripts/raz-test-router.php > /tmp/raz-test.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; rm -rf "$RAZ_DATA_DIR"' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8079/ >/dev/null && break; sleep 1; done
+          node scripts/raz-smoke.mjs http://127.0.0.1:8079/

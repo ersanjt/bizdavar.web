@@ -19,3 +19,10 @@ The game directory is isolated from BizHub CRM. **Do not deploy this candidate b
 4. Deploy via the existing approved cPanel routine. Verify /games/spy/, /fa, /tr and /ru, manifest scope, API POST-only/no-cache, no public access to the DB. Do not restart unrelated services solely for this game.
 5. Run `node scripts/raz-smoke.mjs https://bizdavar.com/games/spy/` from a trusted machine (creates one short-lived test room, no real user data). Test three different real phones, language switching, offline reload, installation and reconnect. Load-test on staging before marketing.
 6. After validation, use canonical URL, sitemap and Tools page links on Bizdavar; submit sitemap in Search Console. D1 app can remain as fallback until verified.
+
+## Review fixes (v10)
+- State authentication before acquiring a write lock; 15-second heartbeat, host recovery after 90 seconds and automatic 120-second voting timeout.
+- Create/join retry tokens are hashed server-side, duplicate nicknames are rejected, and word pool resets avoid an immediate repeat.
+- HTTPS and canonical hostname are enforced in the game directory; service worker removes transfer/content encoding and length from decoded cached assets.
+- CI fixture/router are loopback-only and kept under scripts; runtime test is required before merge.
+- Confirm Apache mod_remoteip trusts only actual proxy CIDRs and restores real client addresses; the application never trusts arbitrary forwarded headers. If this cannot be verified, configure a WAF and do not open anonymous online play to the public.
