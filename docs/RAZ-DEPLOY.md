@@ -1,0 +1,21 @@
+# RĀZ / راز – Bizdavar self-host candidate
+
+Target: https://bizdavar.com/games/spy/ (English), /fa, /tr, /ru.
+Apache/cPanel + PHP 8.1+ with PDO SQLite. No cloud database, no Node process, no API key.
+The game directory is isolated from BizHub CRM. **Do not deploy this candidate before CI, review and PHP/host smoke tests pass.**
+
+## Database design
+- /home/bizdavar/.raz-data/rooms.sqlite3 — outside public_html; directory 0700, file 0600. WAL mode; atomic write transactions; 12-hour room expiry.
+- /home/bizdavar/.raz-data/rate.key — generated on the server, never checked into Git. Used to hash anonymized rate-limit buckets, not player authentication.
+- Room invites are random 8-character codes; high-entropy per-player tokens are hashed on disk. Only the requesting player's role and (if civilian) word are returned before reveal.
+- Expired records are cleaned when a room is created/joined; for guaranteed physical removal during inactivity, schedule a daily DELETE by expiry as the account owner. Do not put backups or DB inside public_html.
+- Do not copy the live D1 rooms into this deployment; they are short-lived sessions. Existing public version stays separate until cutover.
+- Rate limiting uses REMOTE_ADDR; if a trusted proxy is configured to restore original client IP, verify it before exposing public multiplayer. Add edge rate-limits/WAF for rooms.php and verify capacity.
+
+## Safe deployment gate (WHM root, after review)
+1. Check the actual PHP web handler and CLI: PHP >=8.1, PDO SQLite available, cPanel web PHP runs as bizdavar. Verify actual document root. Do not make any changes if they differ.
+2. Make a backup of existing website/app and ensure the PR is approved and merged through the required Engineering gate.
+3. Run the CLI initializer as the cPanel account: `sudo -u bizdavar -- php /home/bizdavar/repositories/bizdavar.web/scripts/raz-install.php /home/bizdavar/.raz-data`. If sudo isn't available, use the server's documented account-switch mechanism. Check ownership and restrictive modes; do not set 777.
+4. Deploy via the existing approved cPanel routine. Verify /games/spy/, /fa, /tr and /ru, manifest scope, API POST-only/no-cache, no public access to the DB. Do not restart unrelated services solely for this game.
+5. Run `node scripts/raz-smoke.mjs https://bizdavar.com/games/spy/` from a trusted machine (creates one short-lived test room, no real user data). Test three different real phones, language switching, offline reload, installation and reconnect. Load-test on staging before marketing.
+6. After validation, use canonical URL, sitemap and Tools page links on Bizdavar; submit sitemap in Search Console. D1 app can remain as fallback until verified.

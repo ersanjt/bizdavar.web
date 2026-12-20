@@ -27,10 +27,10 @@ if(state==="end"){stage.innerHTML=mark("◉",true)+h(S.result.replace("{n}",spie
 }
 function start(){clearInterval(timer);p=0;spies=chooseSpies();word=chooseWord();round++;votes=new Set();voted=false;paused=false;state="pass";render();el("game").scrollIntoView?.({block:"start"})}
 function tick(){let n=Math.max(0,Math.ceil((paused?remaining:deadline-Date.now())/1000));const clock=el("clock");if(clock)clock.textContent=String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0");el("clock-label").textContent=n===0?S.timeUp:S.time;if(n===0){clearInterval(timer);aux.hidden=true}}
-next.onclick=()=>{switch(state){case"pass":state="role";break;case"role":p++;state=p<cfg.players?"pass":"ready";break;case"ready":state="play";deadline=Date.now()+cfg.minutes*60000;paused=false;render();timer=setInterval(tick,250);return;case"play":clearInterval(timer);state="vote";break;case"vote":if(votes.size!==cfg.spies)return;voted=true;state="end";break;case"end":start();return}render()};
+let revealedAt=0;next.onclick=()=>{if(state==="role"&&Date.now()-revealedAt<550)return;switch(state){case"pass":state="role";revealedAt=Date.now();break;case"role":p++;state=p<cfg.players?"pass":"ready";break;case"ready":state="play";deadline=Date.now()+cfg.minutes*60000;paused=false;render();timer=setInterval(tick,250);return;case"play":clearInterval(timer);state="vote";break;case"vote":if(votes.size!==cfg.spies)return;voted=true;state="end";break;case"end":start();return}render()};
 aux.onclick=()=>{if(state==="vote"){voted=false;state="end";render();return}if(state==="play"){if(paused){deadline=Date.now()+remaining;paused=false;timer=setInterval(tick,250)}else{remaining=Math.max(0,deadline-Date.now());paused=true;clearInterval(timer)}render()}};
 secondary.onclick=()=>{if(state==="end"||confirm(S.confirm)){clearInterval(timer);state="home";p=0;spies=[];word=null;render()}};
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&state==="role"){state="pass";render()}});
 el("share").onclick=async()=>{const url=location.href.split("#")[0];try{if(navigator.share){await navigator.share({title:S.title,url});return}await navigator.clipboard.writeText(url);el("share").textContent=S.copied;setTimeout(()=>el("share").textContent=S.share,2000)}catch{if(!navigator.share)prompt(S.share,url)}};
-controls();
+render();
 })();

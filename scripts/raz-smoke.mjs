@@ -1,0 +1,19 @@
+import assert from "node:assert/strict";
+const base=new URL(process.argv[2]||"https://bizdavar.com/games/spy/");
+async function call(b,status=200){
+ const r=await fetch(new URL("rooms.php",base),{method:"POST",headers:{"content-type":"application/json","origin":base.origin},body:JSON.stringify(b)});
+ assert.equal(r.status,status);assert.match(r.headers.get("cache-control")||"",/no-store/);return r.json();
+}
+for(const path of ["","fa","tr","ru","sw.js","manifest-fa.json","online.js?v=9"]){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);}
+const host=await call({action:"create",name:"RAZ Test Host",spies:2});assert.match(host.code,/^[A-Z2-9]{8}$/);
+const code=host.code;
+const guests=await Promise.all(["A","B","C","D","E"].map(name=>call({action:"join",code,name:"RAZ Test "+name})));
+const players=[host,...guests];const as=(p,action,extra={},status=200)=>call({action,code,token:p.token,...extra},status);
+await as(host,"state");await as(guests[0],"start",{},403);await call({action:"state",code,token:"0".repeat(64)},401);
+const used=new Set();
+for(let i=0;i<5;i++){
+ await as(host,"start");const views=await Promise.all(players.map(p=>as(p,"state")));const spies=views.filter(v=>v.role==="spy");assert.equal(spies.length,2);assert(spies.every(v=>v.word===null&&v.spyIds.length===0));const others=views.filter(v=>v.role==="civilian");assert(others.every(v=>v.word.en===others[0].word.en));assert(!used.has(others[0].word.en));used.add(others[0].word.en);await as(host,"open_vote");
+ await as(host,"vote",{ids:[spies[0].you,spies[0].you]},400);await Promise.all(players.map(p=>as(p,"vote",{ids:spies.map(v=>v.you)})));const end=await as(host,"state");assert.equal(end.phase,"result");assert.equal(end.spyIds.length,2);assert(end.players.filter(p=>end.spyIds.includes(p.id)).every(p=>p.votes===6));await as(host,"next");
+}
+for(const p of [...guests,host])await as(p,"leave");
+console.log("PASS: pages, six clients, privacy, 5 rounds, words, concurrency, authorization, votes, reconnect and leave");

@@ -1,0 +1,16 @@
+Options -Indexes
+DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(fa|tr|ru)/?$ $1.html [L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Referrer-Policy "no-referrer"
+<Files "rooms.php">
+Header always set Cache-Control "private, no-store, max-age=0"
+Header always set X-Robots-Tag "noindex, nofollow"
+</Files>
+<Files "sw.js">
+Header always set Cache-Control "no-cache, must-revalidate"
+</Files>
+</IfModule>
