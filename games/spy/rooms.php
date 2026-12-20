@@ -150,7 +150,7 @@ try{
     if(!$row||(int)$row['expires']<$now)fail('not_found',404);
     $s=json_decode($row['data'],true,64,JSON_THROW_ON_ERROR);$token=null;
     if($action==='join'){
-        [$p,$token]=[$newPlayer,$newToken];foreach($s['players'] as $q)if(hash_equals($q['auth'],$p['auth'])){$db->exec('COMMIT');$inTx=false;reply(view($s,$q,$code,$words)+['token'=>$token]);}
+        [$p,$token]=[$newPlayer,$newToken];foreach($s['players'] as $q)if(hash_equals($q['auth'],$p['auth'])){if($q['name']!==$p['name'])fail('name_taken',409);$db->exec('COMMIT');$inTx=false;reply(view($s,$q,$code,$words)+['token'=>$token]);}
         if($s['phase']!=='lobby')fail('already_started',409);if(count($s['players'])>=30)fail('room_full',409);
         foreach($s['players'] as $q)if($q['name']===$p['name'])fail('name_taken',409);$s['players'][]=$p;if(!$s['host'])$s['host']=$p['id'];
     }else{

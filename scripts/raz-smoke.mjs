@@ -6,10 +6,10 @@ async function call(b,status=200){
  const r=await fetch(new URL("rooms.php",base),{method:"POST",headers:{"content-type":"application/json","origin":base.origin},body:JSON.stringify(b)});
  assert.equal(r.status,status);assert.match(r.headers.get("cache-control")||"",/no-store/);return r.json();
 }
-for(const path of ["","fa","tr","ru","sw.js","manifest-fa.json","online.js?v=13"]){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);}
+for(const path of ["","fa","tr","ru","sw.js","manifest-fa.json","online.js?v=14"]){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);}
 const requestToken=tok();const create={action:"create",name:"RAZ Test Host",spies:2,requestToken};const host=await call(create);const retry=await call(create);assert.equal(retry.code,host.code);assert.equal(retry.you,host.you);assert.match(host.code,/^[A-Z2-9]{8}$/);
 const code=host.code;
-const joins=["A","B","C","D","E"].map(name=>({action:"join",code,name:"RAZ Test "+name,requestToken:tok()}));const guests=await Promise.all(joins.map(callOne=>call(callOne)));const again=await call(joins[0]);assert.equal(again.you,guests[0].you);assert.equal(again.players.length,6);await call({action:"join",code,name:"RAZ Test A",requestToken:tok()},409);
+const joins=["A","B","C","D","E"].map(name=>({action:"join",code,name:"RAZ Test "+name,requestToken:tok()}));const guests=await Promise.all(joins.map(callOne=>call(callOne)));const again=await call(joins[0]);assert.equal(again.you,guests[0].you);assert.equal(again.players.length,6);await call({...joins[0],name:"Different player"},409);await call({action:"join",code,name:"RAZ Test A",requestToken:tok()},409);
 const players=[host,...guests];const as=(p,action,extra={},status=200)=>call({action,code,token:p.token,...extra},status);
 await as(host,"state");await as(host,"config",{spies:999,minutes:5},400);await as(guests[0],"start",{},403);await call({action:"state",code,token:"0".repeat(64)},401);
 const used=new Set();

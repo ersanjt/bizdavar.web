@@ -33,3 +33,6 @@ The game directory is isolated from BizHub CRM. **Do not deploy this candidate b
 
 ## Search discovery
 After all public locale URLs return 200 and pass smoke tests, submit https://bizdavar.com/sitemap.xml in the verified Bizdavar Search Console property. Use URL Inspection and request indexing for each of the four canonical game URLs; monitor indexing and Search performance. Do not submit invitation URLs. No index or ranking guarantee.
+
+## v14 identity isolation
+Pending joins are scoped to invitation plus nickname. A mismatched nickname with an existing retry token is rejected by the server; use the original nickname to recover a pending membership. Separate players should use separate browser profiles/devices.
