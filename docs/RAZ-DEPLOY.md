@@ -30,3 +30,6 @@ The game directory is isolated from BizHub CRM. **Do not deploy this candidate b
 ## Review fixes (v11)
 - Invalid or expired join codes now consume the anonymous join limit before lookup.
 - Pending join retries persist across tab closure for up to 12 hours, scoped to the invitation code; local rendering no longer hides online help.
+
+## Search discovery
+After all public locale URLs return 200 and pass smoke tests, submit https://bizdavar.com/sitemap.xml in the verified Bizdavar Search Console property. Use URL Inspection and request indexing for each of the four canonical game URLs; monitor indexing and Search performance. Do not submit invitation URLs. No index or ranking guarantee.

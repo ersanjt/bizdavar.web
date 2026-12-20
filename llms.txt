@@ -989,3 +989,11 @@
 - [English](https://bizdavar.com/en/pages/blue-print/specialist-tools)
 - [Russian](https://bizdavar.com/ru/pages/blue-print/specialist-tools)
 - [Arabic](https://bizdavar.com/ar/pages/blue-print/specialist-tools)
+
+## Free multiplayer party games
+
+- [RĀZ — Spy Game (English)](https://bizdavar.com/games/spy/) — free social deduction game for 3–30 players, on one device or in private online rooms. 333 four-language words, adjustable spies, timer, difficulty and categories. No registration. Developer: Ersan J.Tabrizi — Bizdavar. Support: game@bizdavar.com.
+- [Persian](https://bizdavar.com/games/spy/fa)
+- [Turkish](https://bizdavar.com/games/spy/tr)
+- [Russian](https://bizdavar.com/games/spy/ru)
+- [Game reference and rules](https://bizdavar.com/games/spy/llms.txt)

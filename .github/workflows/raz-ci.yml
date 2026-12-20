@@ -23,6 +23,8 @@ jobs:
           php -l scripts/raz-test-fixture.php
           node --check games/spy/online.js
           node --check games/spy/sw.js
+      - name: Verify SEO and discovery
+        run: node scripts/raz-seo-check.mjs
       - name: Run isolated integration test
         run: |
           export RAZ_DATA_DIR="$(mktemp -d)/data"

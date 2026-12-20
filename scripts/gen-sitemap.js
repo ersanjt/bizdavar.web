@@ -256,7 +256,7 @@ for (const entry of PAGES) {
   }
 }
 
-llmsLines.push("## Free multiplayer party games\n\n- [Spy Game (English)](https://bizdavar.com/games/spy/) — free pass-the-phone social deduction game for 3–30 players; 333 secret words in English, Persian, Turkish and Russian; easy, medium and hard difficulty, eight categories, adjustable spy count and timer. No signup required. In-person play, not remote rooms.\n- [Persian](https://bizdavar.com/games/spy/fa)\n- [Turkish](https://bizdavar.com/games/spy/tr)\n- [Russian](https://bizdavar.com/games/spy/ru)");
+llmsLines.push("## Free multiplayer party games\n\n- [RĀZ — Spy Game (English)](https://bizdavar.com/games/spy/) — free social deduction game for 3–30 players, on one device or in private online rooms. 333 four-language words, adjustable spies, timer, difficulty and categories. No registration. Developer: Ersan J.Tabrizi — Bizdavar. Support: game@bizdavar.com.\n- [Persian](https://bizdavar.com/games/spy/fa)\n- [Turkish](https://bizdavar.com/games/spy/tr)\n- [Russian](https://bizdavar.com/games/spy/ru)\n- [Game reference and rules](https://bizdavar.com/games/spy/llms.txt)");
 const llmsOut = path.join(__dirname, '..', 'llms.txt');
 fs.writeFileSync(llmsOut, llmsLines.join('\n') + '\n', 'utf8');
 console.log(`Wrote llms.txt with ${PAGES.length} page groups`);
