@@ -202,14 +202,6 @@
     return '<script defer src="' + BASE + p + '?v=' + ASSET_VER + '"><\/script>';
   }).join('\n'));
 
-  // Repleo chat widget — public pages only. Token is the public embed key.
-  var path = '';
-  try { path = String(location.pathname || ''); } catch (_) {}
-  if (path.indexOf('/admin') !== 0 && !document.querySelector('script[data-repleo-widget]')) {
-    var rplSc = document.createElement('script');
-    rplSc.src = 'https://repleo.app/widget/repleo-widget-v4.js?v=' + new Date().getTime();
-    rplSc.setAttribute('data-token', 'e6352f14c5c1cae29d61fcf3dadc620f');
-    rplSc.setAttribute('data-repleo-widget', '1');
-    document.head.appendChild(rplSc);
-  }
+  // Web chat integration disabled pending provider-side token revocation.
+
 })();

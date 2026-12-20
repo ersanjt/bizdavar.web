@@ -42,14 +42,14 @@ AddType 'text/html; charset=UTF-8' .html
   # Page boots live in /assets/scripts/page-boot/. style-src still allows inline CSS.
   Header set Content-Security-Policy "\
     default-src 'self'; \
-    script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com https://repleo.app https://cdn.socket.io; \
+    script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com https://cdn.socket.io; \
     style-src 'self' 'unsafe-inline'; \
     font-src 'self' data:; \
     img-src 'self' data: https:; \
     media-src 'self' https://assets.mixkit.co; \
     object-src 'none'; \
     frame-src 'self' https://www.googletagmanager.com; \
-    connect-src 'self' https://speed.cloudflare.com https://ipapi.co https://ipwho.is https://api.ipify.org https://api6.ipify.org https://www.googleapis.com https://formspree.io https://*.formspree.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://repleo.app https://socket.repleo.app wss://socket.repleo.app; \
+    connect-src 'self' https://speed.cloudflare.com https://ipapi.co https://ipwho.is https://api.ipify.org https://api6.ipify.org https://www.googleapis.com https://formspree.io https://*.formspree.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://analytics.google.com https://cloudflareinsights.com https://*.cloudflareinsights.com; \
     frame-ancestors 'self'; \
     base-uri 'self'; \
     form-action 'self' mailto: https://formspree.io https://*.formspree.io; \
