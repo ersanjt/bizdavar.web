@@ -118,10 +118,6 @@ try{
         $pending=strvalue($b['requestToken']??null);
         if($pending!==''&&!preg_match('/^[a-f0-9]{64}$/D',$pending))fail('invalid');
         [$newPlayer,$newToken]=player($b['name']??null,$pending!==''?$pending:null);
-        if($action==='join'){
-            $pre=readRoom($db,$code,$now);
-            foreach($pre['players'] as $q)if(hash_equals($q['auth'],$newPlayer['auth']))reply(view($pre,$q,$code,$words)+['token'=>$newToken]);
-        }
     }
     // Rate limit only anonymous room creation and joining. IPs are keyed hashes, not stored verbatim.
     if(in_array($action,['create','join'],true)){

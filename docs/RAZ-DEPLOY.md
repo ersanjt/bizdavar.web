@@ -26,3 +26,7 @@ The game directory is isolated from BizHub CRM. **Do not deploy this candidate b
 - HTTPS and canonical hostname are enforced in the game directory; service worker removes transfer/content encoding and length from decoded cached assets.
 - CI fixture/router are loopback-only and kept under scripts; runtime test is required before merge.
 - Confirm Apache mod_remoteip trusts only actual proxy CIDRs and restores real client addresses; the application never trusts arbitrary forwarded headers. If this cannot be verified, configure a WAF and do not open anonymous online play to the public.
+
+## Review fixes (v11)
+- Invalid or expired join codes now consume the anonymous join limit before lookup.
+- Pending join retries persist across tab closure for up to 12 hours, scoped to the invitation code; local rendering no longer hides online help.
