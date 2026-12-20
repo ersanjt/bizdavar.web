@@ -1,2 +1,5 @@
 # Reviewed false positive: historical UTM preset labels; no credential on this line.
 d22bb68f07163eebea157b8f27c4c93edfd02bc8:scripts/gen-tool-pages.js:linkedin-client-id:209
+
+# Revoked Google PageSpeed key: verified removal from provider's active key list on 2026-12-21.
+b2a847757efe111a5450e8527e090c8f610f75e1:assets/scripts/config/site-config.js:gcp-api-key:12
