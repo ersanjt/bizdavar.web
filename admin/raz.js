@@ -1,0 +1,14 @@
+(()=>{"use strict";
+const $=id=>document.getElementById(id),n=x=>Number(x||0),fmt=x=>n(x).toLocaleString("fa-IR"),sum=(rows,fn)=>rows.reduce((a,r)=>a+fn(r),0),event=(rows,e,m)=>sum(rows,r=>r.event===e&&(!m||r.mode===m)?n(r.total):0),seats=rows=>sum(rows,r=>r.event==="started"?n(r.player_seats):0);
+function card(parent,label,value){const c=document.createElement("div");c.className="card";const a=document.createElement("span"),b=document.createElement("strong");a.textContent=label;b.textContent=fmt(value);c.append(a,b);parent.append(c)}
+let sequence=0;
+async function refresh(){const seq=++sequence;$("status").textContent="در حال دریافت آمار…";$("report").hidden=true;try{const r=await fetch("/api/raz/stats?days="+$("days").value,{credentials:"same-origin",cache:"no-store"});if(seq!==sequence)return;if(r.status===401||r.status===403){$("status").textContent="ابتدا با حساب مدیر BizHub و تأیید دومرحله‌ای وارد شوید.";return}if(!r.ok)throw Error();const data=await r.json();if(seq!==sequence)return;const rows=data.rows;
+for(const id of ["cards","winners","daily","breakdown"])$(id).replaceChildren();
+for(const [label,val] of [["بازدید صفحه",event(rows,"view")],["اتاق‌های آنلاین",event(rows,"room_created")],["ورود به اتاق",event(rows,"joined")],["دور آنلاین آغازشده",event(rows,"started","online")],["دور حضوری گزارش‌شده",event(rows,"started","local")],["دور پایان‌یافته",event(rows,"finished")],["مشارکت بازیکنان",seats(rows)]])card($("cards"),label,val);
+for(const [win,label] of [["civilians","برد شهروندان"],["spies","برد جاسوس‌ها"],["undecided","بدون نتیجه"]])card($("winners"),label,sum(rows,r=>r.event==="finished"&&r.winner===win?n(r.total):0));
+for(const day of [...new Set(rows.map(r=>r.day))]){const a=rows.filter(r=>r.day===day),tr=document.createElement("tr");for(const value of [day,...[event(a,"view"),event(a,"room_created"),event(a,"joined"),event(a,"started"),event(a,"finished"),seats(a)].map(fmt)]){const td=document.createElement("td");td.textContent=value;tr.append(td)}$("daily").append(tr)}
+for(const l of ["fa","en","tr","ru"])card($("breakdown"),"بازدید "+l.toUpperCase(),event(rows.filter(r=>r.lang===l),"view"));for(const cat of ["food","animals","places","objects","nature","science","sports","culture","all"]){const val=event(rows.filter(r=>r.category===cat),"started");if(val)card($("breakdown"),"موضوع: "+cat,val)}
+$("status").textContent=rows.length?"گزارش "+data.days+" روز اخیر":"هنوز رویدادی ثبت نشده است.";$("report").hidden=false;
+}catch{if(seq===sequence)$("status").textContent="دریافت آمار ممکن نیست؛ تنظیمات نصب را بررسی کنید."}}
+$("days").onchange=refresh;refresh();
+})();

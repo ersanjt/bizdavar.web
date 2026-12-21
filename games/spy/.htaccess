@@ -1,4 +1,7 @@
 Options -Indexes
+<Files "metrics-lib.php">
+Require all denied
+</Files>
 DirectoryIndex index.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
@@ -10,11 +13,14 @@ RewriteRule ^(fa|tr|ru)/?$ $1.html [L]
 </IfModule>
 <IfModule mod_headers.c>
 Header always set Referrer-Policy "no-referrer"
-<Files "rooms.php">
+<FilesMatch "^(rooms|metrics)\.php$">
 Header always set Cache-Control "private, no-store, max-age=0"
 Header always set X-Robots-Tag "noindex, nofollow"
-</Files>
+</FilesMatch>
 <Files "sw.js">
+Header unset Cache-Control
+Header unset Expires
+Header always unset Expires
 Header always set Cache-Control "no-cache, must-revalidate"
 </Files>
 </IfModule>

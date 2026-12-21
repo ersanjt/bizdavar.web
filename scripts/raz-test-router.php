@@ -3,11 +3,13 @@
 if (PHP_SAPI !== 'cli-server' || !in_array($_SERVER['REMOTE_ADDR']??'', ['127.0.0.1','::1'],true)) { http_response_code(404); exit; }
 $root=realpath(__DIR__.'/../games/spy');
 $path=parse_url($_SERVER['REQUEST_URI'],PHP_URL_PATH);
+if($path==='/metrics.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/metrics.php';return true;}
 if($path==='/rooms.php'){
     $_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;
     unset($_SERVER['HTTP_ORIGIN']); // test transport is loopback only; production origin checks tested separately.
     require $root.'/rooms.php';return true;
 }
+if(str_ends_with($path,'.php')){http_response_code(404);return true;}
 if($path==='/')$path='/index.html';
 if(in_array($path,['/fa','/ru','/tr'],true))$path.='.html';
 $file=realpath($root.$path);

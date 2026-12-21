@@ -4,6 +4,8 @@ on:
     paths:
       - "games/spy/**"
       - "scripts/raz-*"
+      - "admin/raz*"
+      - "api/index.php"
       - ".github/workflows/raz-ci.yml"
 permissions:
   contents: read
@@ -18,6 +20,12 @@ jobs:
       - name: Validate syntax
         run: |
           php -l games/spy/rooms.php
+          php -l games/spy/metrics.php
+          php -l games/spy/metrics-lib.php
+          php -l api/index.php
+          node --check games/spy/game.js
+          node --check games/spy/metrics.js
+          node --check admin/raz.js
           php -l scripts/raz-install.php
           php -l scripts/raz-test-router.php
           php -l scripts/raz-test-fixture.php
@@ -34,3 +42,4 @@ jobs:
           trap 'kill "$pid" 2>/dev/null || true; rm -rf "$RAZ_DATA_DIR"' EXIT
           for i in {1..30}; do curl -fsS http://127.0.0.1:8079/ >/dev/null && break; sleep 1; done
           node scripts/raz-smoke.mjs http://127.0.0.1:8079/
+          php scripts/raz-stats-test.php "$RAZ_DATA_DIR"

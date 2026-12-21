@@ -6,6 +6,7 @@ header('Cache-Control: private, no-store, max-age=0');
 header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors', '0');
+require_once __DIR__.'/metrics-lib.php';
 function reply(array $v, int $status=200): void {
     http_response_code($status);
     echo json_encode($v, JSON_UNESCAPED_UNICODE|JSON_INVALID_UTF8_SUBSTITUTE|JSON_THROW_ON_ERROR);
@@ -43,7 +44,7 @@ function view(array $s,array $p,string $code,array $words): array {
         $players[]=$entry;
     }
     return ['code'=>$code,'phase'=>$s['phase'],'round'=>$s['round'],'cfg'=>$s['cfg'],'deadline'=>$s['deadline'],'serverTime'=>ms(),'you'=>$p['id'],'host'=>$p['id']===$s['host'],'role'=>$role,
-      'word'=>$result||$role==='civilian'?($words[$s['word']]??null):null,'spyIds'=>$result?$s['spyIds']:[],'players'=>$players,'ownVote'=>$s['votes'][$p['id']]??[],'voteCount'=>count($s['votes'])];
+      'word'=>$result||$role==='civilian'?($words[$s['word']]??null):null,'spyIds'=>$result?$s['spyIds']:[],'result'=>$result?($s['result']??raz_result($s)):null,'nextAt'=>$result?($s['resultAt']??0)+12000:0,'players'=>$players,'ownVote'=>$s['votes'][$p['id']]??[],'voteCount'=>count($s['votes'])];
 }
 function readRoom(PDO $db,string $code,int $now): array {
     $st=$db->prepare('SELECT data,expires FROM rooms WHERE code=?');$st->execute([$code]);$row=$st->fetch(PDO::FETCH_ASSOC);
@@ -64,7 +65,7 @@ function advance(array &$s,string $id,int $now): bool {
     }unset($q);
     if($s['host']!==$id && $now-$hostSeen>90000){$s['host']=$id;$changed=true;}
     if($s['phase']==='play' && $now>=$s['deadline']){$s['phase']='vote';$s['deadline']=$now+120000;$changed=true;}
-    if($s['phase']==='vote' && $s['deadline']!==null && $now>=$s['deadline']){$s['phase']='result';$changed=true;}
+    if($s['phase']==='vote' && $s['deadline']!==null && $now>=$s['deadline']){raz_finish($s,$now);$changed=true;}
     return $changed;
 }
 function persist(PDO $db,array $s,string $code): void {
@@ -109,7 +110,7 @@ try{
                 if(!advance($probe,$p['id'],$now))reply(view($s,$p,$code,$words));
                 $db->exec('BEGIN IMMEDIATE');$inTx=true;
                 $s=readRoom($db,$code,$now);$p=authPlayer($s,$requestedToken);
-                if(advance($s,$p['id'],$now))persist($db,$s,$code);
+                $before=$s['phase'];if(advance($s,$p['id'],$now)){if($before!=='result'&&$s['phase']==='result')raz_record_finish($db,$s);persist($db,$s,$code);}
                 $db->exec('COMMIT');$inTx=false;reply(view($s,$p,$code,$words));
             }
         }
@@ -138,11 +139,11 @@ try{
     if($action==='create'){
         [$p,$token]=[$newPlayer,$newToken];
         if($pending!==''){$q=$db->prepare("SELECT r.code,r.data FROM create_requests c JOIN rooms r ON r.code=c.code WHERE r.expires>? AND c.auth=?");$q->execute([$now,$p['auth']]);$old=$q->fetch(PDO::FETCH_ASSOC);if($old){$prior=json_decode($old['data'],true,64,JSON_THROW_ON_ERROR);$member=authPlayer($prior,$token);$db->exec('COMMIT');$inTx=false;reply(view($prior,$member,$old['code'],$words)+['token'=>$token]);}}
-        $s=['createAuth'=>$p['auth'],'host'=>$p['id'],'players'=>[$p],'phase'=>'lobby','round'=>0,'cfg'=>cfg($b),'deadline'=>null,'word'=>null,'lastWord'=>null,'spyIds'=>[],'votes'=>[],'used'=>[]];
+        $s=['createAuth'=>$p['auth'],'host'=>$p['id'],'language'=>raz_language($b['language']??null),'players'=>[$p],'phase'=>'lobby','round'=>0,'cfg'=>cfg($b),'deadline'=>null,'word'=>null,'lastWord'=>null,'spyIds'=>[],'votes'=>[],'used'=>[]];
         for($i=0;$i<8;$i++){
             $code=roomcode();$st=$db->prepare('INSERT OR IGNORE INTO rooms(code,data,expires) VALUES(?,?,?)');
             $st->execute([$code,json_encode($s,JSON_THROW_ON_ERROR),$now+$ttl]);
-            if($st->rowCount()){if($pending!==''){$q=$db->prepare('INSERT INTO create_requests(auth,code) VALUES(?,?)');$q->execute([$p['auth'],$code]);}$db->exec('COMMIT');$inTx=false;reply(view($s,$p,$code,$words)+['token'=>$token]);}
+            if($st->rowCount()){raz_metric($db,'online','room_created',$s['language']);raz_metric($db,'online','joined',$s['language'],[],'none',1);if($pending!==''){$q=$db->prepare('INSERT INTO create_requests(auth,code) VALUES(?,?)');$q->execute([$p['auth'],$code]);}$db->exec('COMMIT');$inTx=false;reply(view($s,$p,$code,$words)+['token'=>$token]);}
         }fail('retry',503);
     }
     $code=strtoupper(trim(strvalue($b['code']??null)));if(!preg_match('/^[A-Z2-9]{8}$/D',$code))fail('bad_code');
@@ -152,7 +153,7 @@ try{
     if($action==='join'){
         [$p,$token]=[$newPlayer,$newToken];foreach($s['players'] as $q)if(hash_equals($q['auth'],$p['auth'])){if($q['name']!==$p['name'])fail('name_taken',409);$db->exec('COMMIT');$inTx=false;reply(view($s,$q,$code,$words)+['token'=>$token]);}
         if($s['phase']!=='lobby')fail('already_started',409);if(count($s['players'])>=30)fail('room_full',409);
-        foreach($s['players'] as $q)if($q['name']===$p['name'])fail('name_taken',409);$s['players'][]=$p;if(!$s['host'])$s['host']=$p['id'];
+        foreach($s['players'] as $q)if($q['name']===$p['name'])fail('name_taken',409);$s['players'][]=$p;raz_metric($db,'online','joined',raz_language($b['language']??null),[],'none',1);if(!$s['host'])$s['host']=$p['id'];
     }else{
         $rawToken=strvalue($b['token']??null);if(strlen($rawToken)!==64)fail('unauthorized',401);$auth=hash('sha256',$rawToken);$p=null;
         foreach($s['players'] as $q)if(hash_equals($q['auth'],$auth)){$p=$q;break;}
@@ -168,7 +169,7 @@ try{
             if(count($opts)>1)$opts=array_values(array_diff($opts,[$s['lastWord']??null]));$s['word']=$opts[random_int(0,count($opts)-1)];$s['lastWord']=$s['word'];$s['used'][]=$s['word'];
             $ids=array_column($s['players'],'id');
             for($j=count($ids)-1;$j>0;$j--){$k=random_int(0,$j);[$ids[$j],$ids[$k]]=[$ids[$k],$ids[$j]];}
-            $s['spyIds']=array_slice($ids,0,$s['cfg']['spies']);$s['phase']='play';$s['deadline']=$now+$s['cfg']['minutes']*60000;$s['round']++;$s['votes']=[];break;
+            $s['spyIds']=array_slice($ids,0,$s['cfg']['spies']);$s['phase']='play';$s['deadline']=$now+$s['cfg']['minutes']*60000;$s['round']++;$s['votes']=[];unset($s['result'],$s['resultAt']);$s['language']=raz_language($b['language']??null);raz_metric($db,'online','started',$s['language'],$s['cfg'],'none',count($s['players']));break;
         case 'open_vote':
             if($s['phase']!=='play'||(!$host&&$now<$s['deadline']))fail('not_allowed',403);$s['phase']='vote';$s['deadline']=$now+120000;break;
         case 'vote':
@@ -176,9 +177,9 @@ try{
             $ids=$b['ids']??null;if(!is_array($ids)||count($ids)!==$s['cfg']['spies'])fail('invalid_vote');
             $allowedIds=array_column($s['players'],'id');foreach($ids as $id)if(!is_string($id)||!in_array($id,$allowedIds,true))fail('invalid_vote');
             if(count(array_unique($ids))!==count($ids))fail('invalid_vote');$s['votes'][$p['id']]=array_values($ids);
-            if(count($s['votes'])===count($s['players']))$s['phase']='result';break;
-        case 'reveal': if(!$host||!in_array($s['phase'],['play','vote'],true))fail('not_allowed',403);$s['phase']='result';break;
-        case 'next': if(!$host||$s['phase']!=='result')fail('not_allowed',403);$s['phase']='lobby';$s['word']=null;$s['spyIds']=[];$s['votes']=[];$s['deadline']=null;break;
+            if(count($s['votes'])===count($s['players'])){raz_finish($s,$now);raz_record_finish($db,$s);}break;
+        case 'reveal': if(!$host||!in_array($s['phase'],['play','vote'],true))fail('not_allowed',403);raz_finish($s,$now);raz_record_finish($db,$s);break;
+        case 'next': if(!$host||$s['phase']!=='result')fail('not_allowed',403);if($now<($s['resultAt']??0)+12000)fail('result_wait',409);$s['phase']='lobby';$s['word']=null;$s['spyIds']=[];$s['votes']=[];$s['deadline']=null;break;
         case 'leave': if($s['phase']!=='lobby')fail('not_allowed',403);$s['players']=array_values(array_filter($s['players'],static function($q)use($p){return $q['id']!==$p['id'];}));if($host)$s['host']=$s['players'][0]['id']??null;break;
         default: fail('invalid');
         }

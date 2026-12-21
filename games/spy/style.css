@@ -46,3 +46,12 @@ header{margin:0 0 25px;border-bottom:1px solid #293741;padding-bottom:15px}
 .privacy-note{font-size:12px!important;color:var(--muted);border-top:1px solid var(--edge);padding-top:12px;margin-top:22px}
 :focus-visible{outline:2px solid #e9b76b;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* Result summary */
+.winner-card{margin:16px 0 20px;padding:24px 16px;border:1px solid #d6b178;border-radius:20px;background:linear-gradient(135deg,#34281b,#1b222b);color:#fff;text-align:center}
+.winner-civilians{border-color:#48bc9b;background:linear-gradient(135deg,#123b32,#18282c)}
+.winner-spies{border-color:#f07880;background:linear-gradient(135deg,#4d222e,#231e2c)}
+.winner-undecided{border-color:#9aabc0;background:#29313c}
+.winner-card h1,.winner-card h2{margin:8px 0;color:inherit}.winner-card p{color:#e6e9ee;margin:8px 0}
+.reveal-players{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 20px}
+.reveal-player{padding:10px 16px;border:1px solid #d16f76;border-radius:14px;background:#3a2530;color:#fff;overflow-wrap:anywhere}
