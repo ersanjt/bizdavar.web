@@ -76,6 +76,30 @@ function advance(array &$s,string $id,int $now): bool {
     if($s['phase']==='vote' && $s['deadline']!==null && $now>=$s['deadline']){raz_finish($s,$now);$changed=true;}
     return $changed;
 }
+// Authenticated writes are admitted through an independent, short-lived limiter
+// before taking a write lock on the shared room database. Read-only polls are unaffected.
+function mutationLimit(string $dir,string $code,string $auth): void {
+    $key=file_get_contents($dir.'/rate.key');
+    if($key===false||strlen($key)<32)fail('unavailable',503);
+    $path=$dir.'/mutation-limits.sqlite3';
+    if(is_link($path))fail('unavailable',503);
+    $bucket=hash_hmac('sha256','mutation|'.$code.'|'.$auth,$key);
+    $now=time();$rate=null;$tx=false;
+    try{
+        $rate=new PDO('sqlite:'.$path,null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
+        $rate->exec('PRAGMA busy_timeout=50');
+        $rate->exec('CREATE TABLE IF NOT EXISTS mutation_limits(bucket TEXT PRIMARY KEY,started INTEGER NOT NULL,hits INTEGER NOT NULL)');
+        $rate->exec('BEGIN IMMEDIATE');$tx=true;
+        $q=$rate->prepare('SELECT started,hits FROM mutation_limits WHERE bucket=?');$q->execute([$bucket]);$row=$q->fetch(PDO::FETCH_ASSOC);
+        if($row&&(int)$row['started']>$now-60&&(int)$row['hits']>=60){$rate->exec('ROLLBACK');$tx=false;fail('rate_limit',429);}
+        $active=$row&&(int)$row['started']>$now-60;
+        $started=$active?(int)$row['started']:$now;
+        $hits=$active?(int)$row['hits']+1:1;
+        $q=$rate->prepare('INSERT INTO mutation_limits VALUES(?,?,?) ON CONFLICT(bucket) DO UPDATE SET started=excluded.started,hits=excluded.hits');$q->execute([$bucket,$started,$hits]);
+        $q=$rate->prepare('DELETE FROM mutation_limits WHERE started<=?');$q->execute([$now-120]);
+        $rate->exec('COMMIT');$tx=false;
+    }catch(PDOException $e){if($tx&&$rate){try{$rate->exec('ROLLBACK');}catch(Throwable $ignored){}}if(in_array((int)($e->errorInfo[1]??0),[5,6],true))fail('rate_limit',429);throw $e;}
+}
 function persist(PDO $db,array $s,string $code): void {
     $st=$db->prepare('UPDATE rooms SET data=? WHERE code=?');$st->execute([json_encode($s,JSON_THROW_ON_ERROR),$code]);
 }
@@ -116,11 +140,13 @@ try{
             if($action==='state'){
                 $probe=$s;
                 if(!advance($probe,$p['id'],$now))reply(view($s,$p,$code,$words));
+                mutationLimit($real,$code,$p['auth']);
                 $db->exec('BEGIN IMMEDIATE');$inTx=true;
                 $s=readRoom($db,$code,$now);$p=authPlayer($s,$requestedToken);
                 $before=$s['phase'];if(advance($s,$p['id'],$now)){if($before!=='result'&&$s['phase']==='result')raz_record_finish($db,$s);persist($db,$s,$code);}
                 $db->exec('COMMIT');$inTx=false;reply(view($s,$p,$code,$words));
             }
+            mutationLimit($real,$code,$p['auth']);
         }
     }
     if(in_array($action,['create','join'],true)){
