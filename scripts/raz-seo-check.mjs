@@ -9,6 +9,10 @@ for(const [lang,[file,url]] of Object.entries(langs)){
  assert(html.includes('<link rel="canonical" href="'+url+'">'));
  assert(html.includes('<meta name="robots" content="index,follow">'));
  assert(html.includes('mailto:game@bizdavar.com'));
+ for(const id of ["local-room-name","local-room-summary","audio-controls"])assert(html.includes('id="'+id+'"'));
+ assert(html.includes("experience.js?v=17"));
+ const strings=JSON.parse(html.match(/<script[^>]*id="strings"[^>]*>([\s\S]*?)<\/script>/)[1]);
+ assert.equal(strings.prompts.length,8);for(const key of ["roomName","soundOn","soundOff","music_midnight","music_bazaar","music_pulse","youWon","youLost","phase_result"])assert(strings[key]);
  const json=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
  assert.equal(json.creator.name,"Ersan J.Tabrizi");
  assert.equal(json.publisher.name,"Bizdavar");
@@ -19,3 +23,6 @@ for(const [lang,[file,url]] of Object.entries(langs)){
  assert(llms.includes(url));
 }
 console.log("PASS: four canonical URLs, hreflang, creator, support, indexability, sitemap and llms");
+
+for(const f of ["Vazirmatn-Regular.woff2","Vazirmatn-Bold.woff2","Estedad-ExtraBold.woff2","Inter-Regular.woff2","Inter-Bold.woff2","Manrope.ttf"])assert(readFileSync("games/spy/fonts/"+f).length>10000);
+console.log("PASS: localized room HUD, sound controls, prompt cards and six self-hosted fonts");

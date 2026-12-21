@@ -1,0 +1,15 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import vm from "node:vm";
+const code=readFileSync("games/spy/experience.js","utf8"),html=readFileSync("games/spy/fa.html","utf8"),strings=html.match(/<script[^>]*id="strings"[^>]*>([\s\S]*?)<\/script>/)[1];
+const listeners={}, storage={}, sounds=[];
+class Element {constructor(){this.children=[];this.attrs={};this.textContent="";this.value="";}append(...a){this.children.push(...a)}setAttribute(k,v){this.attrs[k]=v}querySelector(){return null}remove(){}}
+const controls=new Element();
+const param={value:0,setValueAtTime(){},exponentialRampToValueAtTime(){},cancelScheduledValues(){},setTargetAtTime(){}};
+class Audio {constructor(){this.state="running";this.currentTime=0;this.destination={}}createGain(){return {gain:{...param},connect(){}}}createOscillator(){return {frequency:{value:0},connect(){},start(){sounds.push(this.frequency.value)},stop(){}}}resume(){return Promise.resolve()}}
+const context={document:{documentElement:{lang:"fa"},getElementById:id=>id==="strings"?{textContent:strings}:controls,createElement:()=>new Element(),addEventListener:(e,f)=>listeners[e]=f,hidden:false},localStorage:{getItem:k=>storage[k]||null,setItem:(k,v)=>storage[k]=v},setInterval:()=>1,clearInterval(){},setTimeout:()=>1,window:{AudioContext:Audio,matchMedia:()=>({matches:true})}};
+vm.runInNewContext(code,context);
+const api=context.window;assert.match(api.razRoomSummary({roomName:"<img src=x>",players:6,spies:2,minutes:5,round:1,difficulty:"hard",category:"food",phase:"play"}),/&lt;img src=x&gt;/);
+assert.equal(controls.children.length,2);assert.equal(controls.children[0].attrs["aria-pressed"],"true");const prompt=new Element();api.razPrompt(prompt);const card=prompt.children[0];const old=card.children[1].textContent;card.children[2].onclick();assert.notEqual(card.children[1].textContent,old);
+listeners.pointerdown();await Promise.resolve();api.razAudio.result("win");assert.equal(sounds.length,5);sounds.length=0;api.razAudio.result("lose");assert.equal(sounds.length,4);assert.ok(sounds[0]>sounds[3]);controls.children[0].onclick();sounds.length=0;api.razAudio.result("win");assert.equal(sounds.length,0);assert.equal(controls.children[0].attrs["aria-pressed"],"false");
+console.log("PASS: room summary escaping, prompt cycling, distinct win/lose cues and mute");

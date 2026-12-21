@@ -24,6 +24,13 @@ function cfg(array $b): array {
     'category'=>in_array($b['category']??null,['all','food','animals','places','objects','nature','science','sports','culture'],true)?$b['category']:'all',
     'difficulty'=>in_array($b['difficulty']??null,['mixed','easy','medium','hard'],true)?$b['difficulty']:'mixed'];
 }
+function roomName($name): string {
+    if($name===null||$name==='')return '';
+    if(!is_string($name))fail('invalid_settings');
+    $name=trim(preg_replace('/[\x00-\x1F\x7F]/u','',$name)??'');
+    if($name!==''&&preg_match('/^.{1,48}$/us',$name)!==1)fail('invalid_settings');
+    return $name;
+}
 function player($name,?string $provided=null): array {
     $name=trim(preg_replace('/[\x00-\x1F\x7F]/u','',strvalue($name))??'');
     if($name===''||preg_match('/^.{1,32}$/us',$name)!==1)fail('name_required');
@@ -43,7 +50,7 @@ function view(array $s,array $p,string $code,array $words): array {
         if($result)$entry['votes']=count(array_filter($s['votes'],static function($ids)use($q){return in_array($q['id'],$ids,true);}));
         $players[]=$entry;
     }
-    return ['code'=>$code,'phase'=>$s['phase'],'round'=>$s['round'],'cfg'=>$s['cfg'],'deadline'=>$s['deadline'],'serverTime'=>ms(),'you'=>$p['id'],'host'=>$p['id']===$s['host'],'role'=>$role,
+    return ['code'=>$code,'roomName'=>$s['roomName']??'','phase'=>$s['phase'],'round'=>$s['round'],'cfg'=>$s['cfg'],'deadline'=>$s['deadline'],'serverTime'=>ms(),'you'=>$p['id'],'host'=>$p['id']===$s['host'],'role'=>$role,
       'word'=>$result||$role==='civilian'?($words[$s['word']]??null):null,'spyIds'=>$result?$s['spyIds']:[],'result'=>$result?($s['result']??raz_result($s)):null,'nextAt'=>$result?($s['resultAt']??0)+12000:0,'players'=>$players,'ownVote'=>$s['votes'][$p['id']]??[],'voteCount'=>count($s['votes'])];
 }
 function readRoom(PDO $db,string $code,int $now): array {
@@ -139,7 +146,7 @@ try{
     if($action==='create'){
         [$p,$token]=[$newPlayer,$newToken];
         if($pending!==''){$q=$db->prepare("SELECT r.code,r.data FROM create_requests c JOIN rooms r ON r.code=c.code WHERE r.expires>? AND c.auth=?");$q->execute([$now,$p['auth']]);$old=$q->fetch(PDO::FETCH_ASSOC);if($old){$prior=json_decode($old['data'],true,64,JSON_THROW_ON_ERROR);$member=authPlayer($prior,$token);$db->exec('COMMIT');$inTx=false;reply(view($prior,$member,$old['code'],$words)+['token'=>$token]);}}
-        $s=['createAuth'=>$p['auth'],'host'=>$p['id'],'language'=>raz_language($b['language']??null),'players'=>[$p],'phase'=>'lobby','round'=>0,'cfg'=>cfg($b),'deadline'=>null,'word'=>null,'lastWord'=>null,'spyIds'=>[],'votes'=>[],'used'=>[]];
+        $s=['createAuth'=>$p['auth'],'host'=>$p['id'],'roomName'=>roomName($b['roomName']??null),'language'=>raz_language($b['language']??null),'players'=>[$p],'phase'=>'lobby','round'=>0,'cfg'=>cfg($b),'deadline'=>null,'word'=>null,'lastWord'=>null,'spyIds'=>[],'votes'=>[],'used'=>[]];
         for($i=0;$i<8;$i++){
             $code=roomcode();$st=$db->prepare('INSERT OR IGNORE INTO rooms(code,data,expires) VALUES(?,?,?)');
             $st->execute([$code,json_encode($s,JSON_THROW_ON_ERROR),$now+$ttl]);
@@ -159,7 +166,7 @@ try{
         foreach($s['players'] as $q)if(hash_equals($q['auth'],$auth)){$p=$q;break;}
         if(!$p)fail('unauthorized',401);foreach($s['players'] as &$member)if($member['id']===$p['id'])$member['seen']=$now;unset($member);$host=$p['id']===$s['host'];
         switch($action){
-        case 'config': if(!$host||$s['phase']!=='lobby')fail('not_allowed',403);$s['cfg']=cfg($b);break;
+        case 'config': if(!$host||$s['phase']!=='lobby')fail('not_allowed',403);$s['cfg']=cfg($b);if(array_key_exists('roomName',$b))$s['roomName']=roomName($b['roomName']);break;
         case 'start':
             if(!$host||$s['phase']!=='lobby')fail('not_allowed',403);
             if(count($s['players'])<3)fail('need_players');if($s['cfg']['spies']>=count($s['players']))fail('too_many_spies');

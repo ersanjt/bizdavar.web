@@ -1,8 +1,8 @@
 "use strict";
 const scope=new URL(self.registration.scope);
-const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v16";
+const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v17";
 const htmlPaths=["","fa","tr","ru"];
-const core=["style.css?v=16","words.js?v=16","metrics.js?v=16","game.js?v=16","pwa.js?v=16","online.js?v=16","icon-180.png","icon-192.png","icon-512.png","manifest-en.json","manifest-fa.json","manifest-tr.json","manifest-ru.json"];
+const core=["style.css?v=16","words.js?v=16","metrics.js?v=16","game.js?v=16","pwa.js?v=16","online.js?v=16","icon-180.png","icon-192.png","icon-512.png","manifest-en.json","manifest-fa.json","manifest-tr.json","manifest-ru.json","fonts/Vazirmatn-Regular.woff2","fonts/Vazirmatn-Bold.woff2","fonts/Estedad-ExtraBold.woff2","fonts/Inter-Regular.woff2","fonts/Inter-Bold.woff2","fonts/Manrope.ttf"];
 const url=(path)=>new URL(path,scope).href;
 function cleanHeaders(response){const h=new Headers(response.headers);for(const k of ["content-encoding","content-length","transfer-encoding"])h.delete(k);return h}
 function htmlKey(path){if(path===""||path==="index.html"||path==="index")return "";const m=path.match(/^(fa|tr|ru)(?:\.html)?\/?$/);return m?m[1]:null}

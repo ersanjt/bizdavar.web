@@ -25,6 +25,8 @@ jobs:
           php -l api/index.php
           node --check games/spy/game.js
           node --check games/spy/metrics.js
+          node --check games/spy/experience.js
+          node scripts/raz-experience-test.mjs
           node --check admin/raz.js
           php -l scripts/raz-install.php
           php -l scripts/raz-test-router.php
