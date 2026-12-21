@@ -16,6 +16,8 @@ jobs:
       - name: Validate game logic and discovery
         run: |
           node --check games/play/app.js
+          node --check games/play/studio.js
+          node scripts/play-studio-test.cjs
           node --check games/play/data.js
           node --check games/play/engine.js
           node scripts/play-rules-test.cjs

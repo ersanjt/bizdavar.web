@@ -8,6 +8,7 @@ for(const g of ['','mafia/','mime/','quiz/','truth/'])for(const lang of langs){
  for(const l of langs)assert(page.includes('hreflang="'+l+'" href="'+base+g+(l==='en'?'':l+'/')+'"'));
  assert(page.includes('index,follow'));assert(page.includes('mailto:game@bizdavar.com'));
  const schema=JSON.parse(page.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);assert.equal(schema.url,url);assert.equal(schema.isAccessibleForFree,true);
- assert(page.includes('poster-'+lang+'-v21.webp'));if(g)for(const f of ['app','engine','data'])assert(page.includes(f+'.js?v=21'));
+ assert(page.includes('poster-'+lang+'-v21.webp'));if(g){for(const f of ['engine'])assert(page.includes(f+'.js?v=21'));for(const f of ['app','studio','data'])assert(page.includes(f+'.js?v=22'));}
 }
 console.log('PASS: 20 canonical pages, language alternates, structured data, local assets and support');
+
