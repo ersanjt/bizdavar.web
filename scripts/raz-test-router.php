@@ -5,6 +5,7 @@ $root=realpath(__DIR__.'/../games/spy');
 $path=parse_url($_SERVER['REQUEST_URI'],PHP_URL_PATH);
 if($path==='/google-login.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/google-login.php';return true;}
 if($path==='/locale.php'){require $root.'/locale.php';return true;}
+if($path==='/arena.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/arena.php';return true;}
 if($path==='/social.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/social.php';return true;}
 if($path==='/account.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/account.php';return true;}
 if($path==='/metrics.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/metrics.php';return true;}

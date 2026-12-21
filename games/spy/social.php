@@ -84,12 +84,12 @@ try{
    $inv=str($b['id']??null);if(!preg_match('/^[a-f0-9]{32}$/D',$inv))deny('invalid');
    $i=social_q($db,'SELECT * FROM social_invites WHERE id=? AND recipient=? AND expires>?',[$inv,$id,$now])->fetch(PDO::FETCH_ASSOC);if(!$i||social_blocked($db,$id,$i['sender']))deny('unavailable',404);
    if($action==='accept_invite'){
-     if($i['kind']==='room'){if(!social_room($db,$i['object'],$i['sender']))deny('room',409);$result['room']=$i['object'];}
+     if($i['kind']==='room'){$room=social_room($db,$i['object'],$i['sender']);if(!$room)deny('room',409);$result['room']=$i['object'];$result['game']=$room['game'];}
      else{$p=social_q($db,'SELECT id FROM social_parties WHERE id=? AND owner=?',[$i['object'],$i['sender']])->fetchColumn();if(!$p||social_party($db,$id)||(int)social_q($db,'SELECT COUNT(*) FROM social_members WHERE party_id=?',[$p])->fetchColumn()>=8)deny('party',409);social_q($db,'INSERT INTO social_members VALUES(?,?,?)',[$id,$p,$now]);}
    }
    social_q($db,'DELETE FROM social_invites WHERE id=? AND recipient=?',[$inv,$id]);
  }elseif($action==='room_open'){
-   $code=strtoupper(str($b['code']??null));if(!social_person($db,$id)['discover']||!social_room($db,$code,$id))deny('room',409);
+   $code=strtoupper(str($b['code']??null));$room=social_room($db,$code,$id);if(!social_person($db,$id)['discover']||!$room||$room['game']!=='spy')deny('room',409);
    social_q($db,'DELETE FROM social_open_rooms WHERE owner=?',[$id]);social_q($db,'INSERT INTO social_open_rooms VALUES(?,?,?)',[$code,$id,$now]);
  }elseif($action==='room_close'){social_q($db,'DELETE FROM social_open_rooms WHERE owner=?',[$id]);}
  if($action!=='status'){$db->exec('COMMIT');$tx=false;out($result);}
@@ -102,9 +102,13 @@ try{
  $blocked=[];foreach(social_q($db,'SELECT target FROM social_blocks WHERE owner=? LIMIT 200',[$id])->fetchAll(PDO::FETCH_COLUMN) as $other){if($p=social_person($db,$other))$blocked[]=['handle'=>$p['handle'],'nickname'=>$p['nickname']];}
  $party=social_party($db,$id);$team=null;if($party){$members=[];foreach(social_q($db,'SELECT user_id FROM social_members WHERE party_id=? LIMIT 8',[$party['id']])->fetchAll(PDO::FETCH_COLUMN) as $member){if(!social_blocked($db,$id,$member)&&($p=social_person($db,$member)))$members[]=$p;}$team=['name'=>$party['name'],'owner'=>$party['owner']===$id,'members'=>$members];}
  $rooms=[];foreach(social_q($db,'SELECT code,owner FROM social_open_rooms ORDER BY created DESC LIMIT 50')->fetchAll(PDO::FETCH_ASSOC) as $r){if(social_blocked($db,$id,$r['owner']))continue;$p=social_person($db,$r['owner']);if($p&&$p['online']&&($room=social_room($db,$r['code'],$r['owner'])))$rooms[]=$room;if(count($rooms)>=20)break;}
+ foreach(social_q($db,'SELECT code,owner,data FROM arena_rooms WHERE expires>? ORDER BY expires DESC LIMIT 80',[$now])->fetchAll(PDO::FETCH_ASSOC) as $r){if(social_blocked($db,$id,$r['owner']))continue;$s=json_decode($r['data'],true,64,JSON_THROW_ON_ERROR);if($s['public']&&$s['phase']==='lobby'&&count($s['players'])<16)$rooms[]=['code'=>$r['code'],'name'=>$s['name'],'count'=>count($s['players']),'language'=>$s['language'],'game'=>$s['game']];if(count($rooms)>=30)break;}
+ 
  $q=social_q($db,'SELECT COUNT(*) AS rounds,COALESCE(SUM(points),0) AS points FROM play_results WHERE user_id=?',[$id]);$stats=$q->fetch(PDO::FETCH_ASSOC);
+ $games=social_q($db,'SELECT game,COUNT(*) AS rounds,COALESCE(SUM(points),0) AS points FROM play_results WHERE user_id=? GROUP BY game',[$id])->fetchAll(PDO::FETCH_ASSOC);
+ $week=strtotime('monday this week UTC');$weekly=social_q($db,'SELECT u.handle,SUM(r.points) AS points,COUNT(*) AS rounds FROM play_users u JOIN play_results r ON r.user_id=u.id WHERE u.public_rank=1 AND r.played>=? GROUP BY u.id HAVING SUM(r.points)>0 ORDER BY points DESC,u.handle ASC LIMIT 30',[$week])->fetchAll(PDO::FETCH_ASSOC);
  $leaders=social_q($db,'SELECT u.handle,SUM(r.points) AS points FROM play_users u JOIN play_results r ON r.user_id=u.id WHERE u.public_rank=1 GROUP BY u.id HAVING SUM(r.points)>0 ORDER BY points DESC,u.handle ASC LIMIT 30')->fetchAll(PDO::FETCH_ASSOC);
- out(['self'=>$self,'stats'=>$stats,'online'=>$online,'friends'=>$friends,'requests'=>$requests,'invites'=>$invites,'blocked'=>$blocked,'party'=>$team,'rooms'=>$rooms,'leaders'=>$leaders]);
+ out(['self'=>$self,'stats'=>$stats,'online'=>$online,'friends'=>$friends,'requests'=>$requests,'invites'=>$invites,'blocked'=>$blocked,'party'=>$team,'rooms'=>$rooms,'leaders'=>$leaders,'weekly'=>$weekly,'week'=>$week,'games'=>$games]);
 }catch(SocialError $e){if($tx&&$db)$db->exec('ROLLBACK');out(['error'=>$e->getMessage()],$e->status);}
 catch(JsonException $e){if($tx&&$db)$db->exec('ROLLBACK');out(['error'=>'invalid'],400);}
 catch(Throwable $e){if($tx&&$db){try{$db->exec('ROLLBACK');}catch(Throwable $ignored){}}error_log('Play social: '.get_class($e));out(['error'=>'unavailable'],503);}

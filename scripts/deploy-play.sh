@@ -68,9 +68,11 @@ check_page() {
     echo "Verification failed: $path" >&2; return 1
   fi
 }
-for lang in '' fa tr ru; do check_page "/games/spy/$lang" 'account.js?v=21'; done
+for lang in '' fa tr ru; do check_page "/games/spy/$lang" 'account.js?v=24'; done
 for game in '' mafia/ mime/ quiz/ truth/; do
-  for lang in '' fa/ tr/ ru/; do check_page "/games/play/$game$lang" 'play.css?v=21'; done
+  for lang in '' fa/ tr/ ru/; do
+    if [[ -n "$game" ]]; then check_page "/games/play/$game$lang" 'arena-ui.js?v=24'; else check_page "/games/play/$game$lang" 'social.js?v=24'; fi
+  done
 done
 curl -fsS --max-time 25 -H 'Origin: https://bizdavar.com' -H 'Content-Type: application/json' --data '{"action":"me"}' "https://bizdavar.com/games/spy/account.php?release=$SHA" >"$STAGE/account.json"
 "$PHP" -r '$r=json_decode(file_get_contents($argv[1]),true);if(!is_array($r)||!array_key_exists("user",$r)||$r["user"]!==null)exit(1);echo "ACCOUNT API PASS\n";' "$STAGE/account.json"
@@ -98,5 +100,5 @@ PY
   mv -f "$STAGE/sitemap.xml" "$WEB/sitemap.xml"
 fi
 trap - EXIT
-echo "BIZDAVAR PLAY V21 DEPLOYED: $SHA"
+echo "BIZDAVAR PLAY V24 DEPLOYED: $SHA"
 echo "Private backup: $BACKUP"

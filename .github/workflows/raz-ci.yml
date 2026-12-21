@@ -12,7 +12,7 @@ permissions:
 jobs:
   php-smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Check PHP SQLite
@@ -25,6 +25,11 @@ jobs:
           php -l games/spy/play-lib.php
           php -l games/spy/social-lib.php
           php -l games/spy/social.php
+          php -l games/spy/arena.php
+          php -l games/spy/arena-lib.php
+          php -l games/spy/arena-bank.php
+          php scripts/raz-arena-test.php
+          node --check games/play/arena-ui.js
           node --check games/spy/social.js
           php -l games/spy/google-lib.php
           php -l games/spy/google-login.php
@@ -58,3 +63,4 @@ jobs:
           php scripts/raz-stats-test.php "$RAZ_DATA_DIR"
           node scripts/raz-account-test.mjs http://127.0.0.1:8079/
           node scripts/raz-social-test.mjs http://127.0.0.1:8079/
+          node scripts/raz-arena-test.mjs http://127.0.0.1:8079/

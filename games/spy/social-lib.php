@@ -36,8 +36,13 @@ function social_target(PDO $db,string $handle): ?string {if(!preg_match('/^[a-z0
 function social_name($value,int $max): ?string {if(!is_string($value))return null;$value=trim($value);return preg_match('/^[\p{L}\p{N}][\p{L}\p{M}\p{N} _.-]{0,'.($max-1).'}$/uD',$value)===1?$value:null;}
 function social_room(PDO $db,string $code,string $owner): ?array {
     if(!preg_match('/^[A-Z2-9]{8}$/D',$code))return null;
-    $raw=social_q($db,'SELECT data FROM rooms WHERE code=? AND expires>?',[$code,(int)(microtime(true)*1000)])->fetchColumn();if(!is_string($raw))return null;
+    $raw=social_q($db,'SELECT data FROM rooms WHERE code=? AND expires>?',[$code,(int)(microtime(true)*1000)])->fetchColumn();if(!is_string($raw)){
+      $raw=social_q($db,'SELECT data FROM arena_rooms WHERE code=? AND owner=? AND expires>?',[$code,$owner,time()])->fetchColumn();
+      if(!is_string($raw))return null;$s=json_decode($raw,true,64,JSON_THROW_ON_ERROR);
+      if($s['phase']!=='lobby'||count($s['players'])>=16)return null;
+      return ['code'=>$code,'name'=>$s['name'],'count'=>count($s['players']),'language'=>$s['language'],'game'=>$s['game']];
+    }
     $s=json_decode($raw,true,64,JSON_THROW_ON_ERROR);if(($s['phase']??'')!=='lobby'||count($s['players']??[])>=30)return null;
-    foreach($s['players'] as $p)if(($p['account']??'')===$owner&&$p['id']===$s['host'])return ['code'=>$code,'name'=>$s['roomName']??'','count'=>count($s['players']),'language'=>$s['language']??'en'];return null;
+    foreach($s['players'] as $p)if(($p['account']??'')===$owner&&$p['id']===$s['host'])return ['code'=>$code,'name'=>$s['roomName']??'','count'=>count($s['players']),'language'=>$s['language']??'en','game'=>'spy'];return null;
 }
 function social_party(PDO $db,string $id): ?array {return social_q($db,'SELECT p.* FROM social_members m JOIN social_parties p ON p.id=m.party_id WHERE m.user_id=?',[$id])->fetch(PDO::FETCH_ASSOC)?:null;}
