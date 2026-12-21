@@ -8,8 +8,7 @@ window.BIZDAVAR_CONFIG = {
   baseUrl: 'https://bizdavar.com',
   locale: 'fa_IR',
   language: 'fa',
-  // Google PageSpeed Insights API key for the website speed test; restrict it to bizdavar.com referrers in Google Cloud.
-  pagespeedApiKey: 'AIzaSyAWunG7OaqOrAKoddLmO1p1kHp5westm7w',
+  // Public speed tests use the keyless PageSpeed endpoint; do not put credentials in the client.
 
   routes: {
     home: 'index.html',

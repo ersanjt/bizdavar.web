@@ -115,7 +115,7 @@
   if (!el) return;
 
   var BASE = '/assets/scripts/';
-  var ASSET_VER = '20261127a';
+  var ASSET_VER = '20261220psi';
 
   // Inline page boots run before deferred chain scripts; queue until bootstrap.js.
   window.bizdavarPageInit = window.bizdavarPageInit || function (fn) {
@@ -201,5 +201,7 @@
   document.write(chain.map(function (p) {
     return '<script defer src="' + BASE + p + '?v=' + ASSET_VER + '"><\/script>';
   }).join('\n'));
+
+  // Web chat integration disabled pending provider-side token revocation.
 
 })();

@@ -14,6 +14,7 @@ jobs:
     name: Publish public_html
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    needs: [engineering-preflight]
     steps:
       - name: Run the server deploy script
         env:
@@ -44,3 +45,12 @@ jobs:
             -o IdentitiesOnly=yes \
             "${user}@${DEPLOY_HOST}" \
             "$remote"
+
+  engineering-preflight:
+    name: Pre-deployment engineering checks
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/engineering-gates.yml
+    with:
+      ref: ${{ github.sha }}
