@@ -6,7 +6,7 @@ async function call(b,status=200){
  const r=await fetch(new URL("rooms.php",base),{method:"POST",headers:{"content-type":"application/json","origin":base.origin},body:JSON.stringify(b)});
  assert.equal(r.status,status);assert.match(r.headers.get("cache-control")||"",/no-store/);return r.json();
 }
-for(const path of ["","fa","tr","ru","sw.js","manifest-fa.json?v=18","icon-192-v18.png","icon-512-v18.png","online.js?v=18","experience.js?v=18","fonts/Manrope.ttf","fonts/Vazirmatn-Regular.woff2"]){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);}
+for(const path of ["","fa","tr","ru","sw.js","manifest-fa.json?v=19","icon-192-v18.png","icon-512-v18.png","online.js?v=19","experience.js?v=19","fonts/Manrope.ttf","fonts/Vazirmatn-Regular.woff2"]){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);}
 const requestToken=tok();const create={action:"create",name:"RAZ Test Host",roomName:"راز / Friday Night",spies:2,requestToken};const host=await call(create);const retry=await call(create);assert.equal(retry.code,host.code);assert.equal(host.roomName,"راز / Friday Night");assert.equal(retry.roomName,host.roomName);assert.equal(retry.you,host.you);assert.match(host.code,/^[A-Z2-9]{8}$/);
 const code=host.code;
 const joins=["A","B","C","D","E"].map(name=>({action:"join",code,name:"RAZ Test "+name,requestToken:tok()}));const guests=await Promise.all(joins.map(callOne=>call(callOne)));const again=await call(joins[0]);assert.equal(again.you,guests[0].you);assert.equal(again.players.length,6);assert.equal(again.roomName,host.roomName);await call({...joins[0],name:"Different player"},409);await call({action:"join",code,name:"RAZ Test A",requestToken:tok()},409);

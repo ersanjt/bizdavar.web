@@ -7,6 +7,7 @@ header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors', '0');
 require_once __DIR__.'/metrics-lib.php';
+require_once __DIR__.'/play-lib.php';
 function reply(array $v, int $status=200): void {
     http_response_code($status);
     echo json_encode($v, JSON_UNESCAPED_UNICODE|JSON_INVALID_UTF8_SUBSTITUTE|JSON_THROW_ON_ERROR);
@@ -126,6 +127,7 @@ try{
         $pending=strvalue($b['requestToken']??null);
         if($pending!==''&&!preg_match('/^[a-f0-9]{64}$/D',$pending))fail('invalid');
         [$newPlayer,$newToken]=player($b['name']??null,$pending!==''?$pending:null);
+        $account=play_user($db);if($account)$newPlayer['account']=$account['id'];
     }
     // Rate limit only anonymous room creation and joining. IPs are keyed hashes, not stored verbatim.
     if(in_array($action,['create','join'],true)){
@@ -160,7 +162,7 @@ try{
     if($action==='join'){
         [$p,$token]=[$newPlayer,$newToken];foreach($s['players'] as $q)if(hash_equals($q['auth'],$p['auth'])){if($q['name']!==$p['name'])fail('name_taken',409);$db->exec('COMMIT');$inTx=false;reply(view($s,$q,$code,$words)+['token'=>$token]);}
         if($s['phase']!=='lobby')fail('already_started',409);if(count($s['players'])>=30)fail('room_full',409);
-        foreach($s['players'] as $q)if($q['name']===$p['name'])fail('name_taken',409);$s['players'][]=$p;raz_metric($db,'online','joined',raz_language($b['language']??null),[],'none',1);if(!$s['host'])$s['host']=$p['id'];
+        foreach($s['players'] as $q){if($q['name']===$p['name'])fail('name_taken',409);if(isset($p['account'],$q['account'])&&$p['account']===$q['account'])fail('account_in_room',409);}$s['players'][]=$p;raz_metric($db,'online','joined',raz_language($b['language']??null),[],'none',1);if(!$s['host'])$s['host']=$p['id'];
     }else{
         $rawToken=strvalue($b['token']??null);if(strlen($rawToken)!==64)fail('unauthorized',401);$auth=hash('sha256',$rawToken);$p=null;
         foreach($s['players'] as $q)if(hash_equals($q['auth'],$auth)){$p=$q;break;}
@@ -176,7 +178,7 @@ try{
             if(count($opts)>1)$opts=array_values(array_diff($opts,[$s['lastWord']??null]));$s['word']=$opts[random_int(0,count($opts)-1)];$s['lastWord']=$s['word'];$s['used'][]=$s['word'];
             $ids=array_column($s['players'],'id');
             for($j=count($ids)-1;$j>0;$j--){$k=random_int(0,$j);[$ids[$j],$ids[$k]]=[$ids[$k],$ids[$j]];}
-            $s['spyIds']=array_slice($ids,0,$s['cfg']['spies']);$s['phase']='play';$s['deadline']=$now+$s['cfg']['minutes']*60000;$s['round']++;$s['votes']=[];unset($s['result'],$s['resultAt']);$s['language']=raz_language($b['language']??null);raz_metric($db,'online','started',$s['language'],$s['cfg'],'none',count($s['players']));break;
+            $s['spyIds']=array_slice($ids,0,$s['cfg']['spies']);$s['phase']='play';$s['deadline']=$now+$s['cfg']['minutes']*60000;$s['round']++;$s['matchId']=bin2hex(random_bytes(16));$s['votes']=[];unset($s['result'],$s['resultAt']);$s['language']=raz_language($b['language']??null);raz_metric($db,'online','started',$s['language'],$s['cfg'],'none',count($s['players']));break;
         case 'open_vote':
             if($s['phase']!=='play'||(!$host&&$now<$s['deadline']))fail('not_allowed',403);$s['phase']='vote';$s['deadline']=$now+120000;break;
         case 'vote':

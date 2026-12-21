@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__."/play-lib.php";
 function raz_language($v): string {return in_array($v,['fa','en','tr','ru'],true)?$v:'unknown';}
 function raz_metric(PDO $db,string $mode,string $event,string $lang,array $cfg=[],string $winner='none',int $players=0): void {
     $q=$db->prepare("INSERT INTO raz_daily(day,mode,event,lang,difficulty,category,winner,total,player_seats) VALUES(?,?,?,?,?,?,?,1,?) ON CONFLICT(day,mode,event,lang,difficulty,category,winner) DO UPDATE SET total=total+1,player_seats=player_seats+excluded.player_seats");
@@ -18,5 +19,6 @@ function raz_finish(array &$s,int $now): void {
     $s['phase']='result';$s['result']=raz_result($s);$s['resultAt']=$now;$s['deadline']=null;
 }
 function raz_record_finish(PDO $db,array $s): void {
+    play_record($db,$s);
     raz_metric($db,'online','finished',$s['language']??'unknown',$s['cfg'],$s['result']['winner'],$s['result']['players']);
 }

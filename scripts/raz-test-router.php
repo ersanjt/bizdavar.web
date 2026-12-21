@@ -3,6 +3,7 @@
 if (PHP_SAPI !== 'cli-server' || !in_array($_SERVER['REMOTE_ADDR']??'', ['127.0.0.1','::1'],true)) { http_response_code(404); exit; }
 $root=realpath(__DIR__.'/../games/spy');
 $path=parse_url($_SERVER['REQUEST_URI'],PHP_URL_PATH);
+if($path==='/account.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/account.php';return true;}
 if($path==='/metrics.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/metrics.php';return true;}
 if($path==='/rooms.php'){
     $_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;
