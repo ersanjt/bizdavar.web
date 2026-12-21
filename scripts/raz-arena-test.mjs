@@ -18,7 +18,7 @@ await soc('invite',{handle:handles[1],kind:'room',code},cookies[0]);const inv=(a
 r=await a('quiz','start',{code},cookies[0]);assert.equal(r.phase,'question');assert.ok(!('correct' in r));assert.ok(!JSON.stringify(r).includes('matchId'));
 await a('quiz','join',{code},cookies[2],409);await a('quiz','move',{code,rev:r.rev,value:1,points:9999},cookies[0]);await a('quiz','move',{code,rev:r.rev,value:2},cookies[0],409);
 r=await a('quiz','move',{code,rev:r.rev,value:2},cookies[1]);assert.equal(r.phase,'reveal');assert.equal(typeof r.correct,'number');
-await a('quiz','move',{code,rev:r.rev-1,value:1},cookies[0],409);await a('quiz','leave',{code},cookies[0]);assert.equal((await a('quiz','state',{code},cookies[1])).winner,'draw');
+await a('quiz','move',{code,rev:r.rev-1,value:1},cookies[0],409);await a('quiz','leave',{code},cookies[0]);assert.equal((await a('quiz','state',{code},cookies[1])).winner,'draw');await a('quiz','rematch',{code},cookies[1],409);const rematch=await a('quiz','rematch',{code},cookies[0]);assert.equal(rematch.phase,'lobby');assert.equal(rematch.players.length,2);await a('quiz','leave',{code},cookies[0]);
 for(const [game,n] of [['mafia',5],['mime',4],['truth',2]]){
  r=await a(game,'create',{name:'Arena QA',public:false},cookies[0]);code=r.code;
  await a(game,'start',{code},cookies[0],409);

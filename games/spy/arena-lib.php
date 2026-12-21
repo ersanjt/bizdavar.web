@@ -4,6 +4,7 @@ declare(strict_types=1);
 function arena_schema(PDO $db): void {
  $db->exec("CREATE TABLE IF NOT EXISTS arena_rooms(code TEXT PRIMARY KEY, game TEXT NOT NULL, owner TEXT NOT NULL, data TEXT NOT NULL, expires INTEGER NOT NULL);
  CREATE INDEX IF NOT EXISTS arena_expiry ON arena_rooms(expires);
+ CREATE INDEX IF NOT EXISTS arena_owner ON arena_rooms(owner);
  CREATE TABLE IF NOT EXISTS arena_rate(user_id TEXT NOT NULL, window INTEGER NOT NULL, hits INTEGER NOT NULL, PRIMARY KEY(user_id,window));
  CREATE TRIGGER IF NOT EXISTS arena_delete_user AFTER DELETE ON play_users BEGIN
  DELETE FROM arena_rooms WHERE owner=OLD.id; DELETE FROM arena_rate WHERE user_id=OLD.id;

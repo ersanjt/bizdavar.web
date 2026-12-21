@@ -18,7 +18,7 @@ try{
  $raw=file_get_contents('php://input',false,null,0,4097);if(!is_string($raw)||strlen($raw)>4096)ae('invalid',413);
  $b=json_decode($raw,true,12,JSON_THROW_ON_ERROR);if(!is_array($b))ae('invalid');
  $action=astr($b['action']??null);$g=astr($b['game']??null);$lang=astr($b['language']??null);
- if(!in_array($g,['mafia','quiz','mime','truth'],true)||!in_array($lang,['en','fa','tr','ru'],true)||!in_array($action,['list','create','join','state','start','move','leave','visibility'],true))ae('invalid');
+ if(!in_array($g,['mafia','quiz','mime','truth'],true)||!in_array($lang,['en','fa','tr','ru'],true)||!in_array($action,['list','create','join','state','start','move','leave','visibility','rematch'],true))ae('invalid');
  $root=realpath($_SERVER['DOCUMENT_ROOT']??'');$dir=realpath(getenv('RAZ_DATA_DIR')?:($root?dirname($root).'/.raz-data':''));
  if(!$root||!$dir||$dir===$root||str_starts_with($dir,$root.DIRECTORY_SEPARATOR)||is_link($dir.'/rooms.sqlite3')||!is_file($dir.'/rooms.sqlite3'))ae('unavailable',503);
  $db=new PDO('sqlite:'.$dir.'/rooms.sqlite3',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);$db->exec('PRAGMA busy_timeout=2000');
@@ -41,7 +41,11 @@ try{
  $person=social_person($db,$id);$name=$person['nickname']??$u['handle'];
  if($action==='create'){
   $title=social_name($b['name']??null,32);$public=$b['public']??false;if(!$title||!is_bool($public))ae('invalid');
-  if((int)social_q($db,'SELECT COUNT(*) FROM arena_rooms WHERE owner=?',[$id])->fetchColumn()>=4)ae('limit',409);
+  $owned=social_q($db,'SELECT code,data FROM arena_rooms WHERE owner=? ORDER BY expires ASC',[$id])->fetchAll(PDO::FETCH_ASSOC);
+  $active=0;$finished=[];foreach($owned as $r){$old=json_decode($r['data'],true,64,JSON_THROW_ON_ERROR);if($old['phase']==='finished')$finished[]=$r['code'];else $active++;}
+  if($active>=4)ae('limit',409);
+  // Keep at most twenty owned rooms without limiting the number of successive matches.
+  if(count($owned)>=20)foreach(array_slice($finished,0,count($owned)-19) as $oldCode)social_q($db,'DELETE FROM arena_rooms WHERE code=?',[$oldCode]);
   $s=['game'=>$g,'owner'=>$id,'name'=>$title,'language'=>$lang,'public'=>$public,'phase'=>'lobby','deadline'=>0,'rev'=>1,'moves'=>[],'players'=>[$id=>['seat'=>arena_id(),'name'=>$name,'alive'=>true]],'round'=>0];
   do{$code=arena_code();}while(social_q($db,'SELECT 1 FROM arena_rooms WHERE code=? UNION SELECT 1 FROM rooms WHERE code=?',[$code,$code])->fetchColumn());
   social_q($db,'INSERT INTO arena_rooms VALUES(?,?,?,?,?)',[$code,$g,$id,json_encode($s,JSON_THROW_ON_ERROR),$now+43200]);
@@ -64,7 +68,13 @@ try{
   if($before!=='finished'&&$s['phase']==='finished')arena_record($db,$s);
   if($action==='leave'){
    if($s['phase']==='lobby'){if($id===$s['owner']){social_q($db,'DELETE FROM arena_rooms WHERE code=?',[$code]);$db->exec('COMMIT');$tx=false;ar(['left'=>true]);}unset($s['players'][$id]);$changed=true;}
-   elseif($s['phase']!=='finished'){$s['eligible']=false;arena_finish($s,'draw',$now);arena_record($db,$s);$changed=true;}
+   elseif($s['phase']!=='finished'){$s['eligible']=false;arena_finish($s,'draw',$now);arena_record($db,$s);if($id!==$s['owner'])$s['departed'][$id]=true;$changed=true;}
+   elseif($id!==$s['owner']){$s['departed'][$id]=true;$changed=true;}
+  }elseif($action==='rematch'){
+   if($s['owner']!==$id||$s['phase']!=='finished')ae('not_allowed',409);
+   // New match, same lobby and opaque seats; old phase revisions can never be reused.
+   $players=[];foreach($s['players'] as $uid=>$p){if(!isset($s['departed'][$uid])&&social_q($db,'SELECT 1 FROM play_users WHERE id=?',[$uid])->fetchColumn())$players[$uid]=['seat'=>$p['seat'],'name'=>$p['name'],'alive'=>true];}
+   $s=['game'=>$g,'owner'=>$id,'name'=>$s['name'],'language'=>$s['language'],'public'=>$s['public'],'phase'=>'lobby','deadline'=>0,'rev'=>$s['rev']+1,'moves'=>[],'players'=>$players,'round'=>0];$changed=true;
   }elseif($action==='start'){
    if($s['owner']!==$id||$s['phase']!=='lobby'||count($s['players'])<arena_min($g))ae('not_allowed',409);
    arena_start($s,$now);$changed=true;
