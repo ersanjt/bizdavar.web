@@ -19,12 +19,13 @@ const settings=read();let effects=settings.effects!==false,track=["midnight","ba
 const controls=document.getElementById("audio-controls");
 const fx=document.createElement("button");fx.type="button";fx.className="audio-toggle";
 const musicLabel=document.createElement("label");musicLabel.textContent=S.music;const selector=document.createElement("select");selector.setAttribute("aria-label",S.music);
-for(const k of ["off","midnight","bazaar","pulse"]){const option=document.createElement("option");option.value=k;option.textContent=S["music_"+k];selector.append(option)}selector.value=track;musicLabel.append(selector);controls.append(fx,musicLabel);
+for(const k of ["off","midnight","bazaar","pulse"]){const option=document.createElement("option");option.value=k;option.textContent=S["music_"+k];selector.append(option)}selector.value=track;musicLabel.append(selector);const play=document.createElement("button");play.type="button";play.className="audio-toggle music-play";controls.append(fx,musicLabel,play);
 let ctx=null,bus=null,effect=null,timer=null,step=0,nextAt=0,unlocking=null,unlocked=false;
 function save(){try{localStorage.setItem(key,JSON.stringify({effects,track}))}catch{}}
-function update(){fx.textContent=effects?S.soundOn:S.soundOff;fx.setAttribute("aria-pressed",String(effects));selector.value=track}
+const audioText={en:["Play music","Pause music","Tap to resume"],fa:["پخش موسیقی","توقف موسیقی","برای ادامه لمس کنید"],tr:["Müziği çal","Müziği durdur","Devam etmek için dokun"],ru:["Включить музыку","Остановить музыку","Нажмите для продолжения"]}[lang];
+function update(){fx.textContent=effects?S.soundOn:S.soundOff;fx.setAttribute("aria-pressed",String(effects));selector.value=track;play.textContent=track==="off"?audioText[0]:ctx?.state==="running"&&timer?audioText[1]:audioText[2];play.setAttribute("aria-pressed",String(track!=="off"&&!!timer));}
 function ensure(){if(!ctx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;try{ctx=new AC();effect=ctx.createGain();effect.gain.value=.18;effect.connect(ctx.destination)}catch{ctx=null;return false}}return true}
-async function unlock(){if(!effects&&track==="off")return false;if(!ensure())return false;if(ctx.state==="running"){unlocked=true;return true}if(!unlocking)unlocking=ctx.resume().then(()=>{unlocked=ctx.state==="running";return unlocked}).catch(()=>false).finally(()=>unlocking=null);return unlocking}
+async function unlock(){if(!effects&&track==="off")return false;if(!ensure())return false;if(ctx.state==="running"){unlocked=true;return true}if(!unlocking){try{if(ctx.createBuffer&&ctx.createBufferSource){const source=ctx.createBufferSource();source.buffer=ctx.createBuffer(1,1,22050);source.connect(ctx.destination);source.start(0)}}catch{}unlocking=ctx.resume().then(()=>{unlocked=ctx.state==="running";return unlocked}).catch(()=>false).finally(()=>unlocking=null)}return unlocking}
 function note(midi,at,len,gain,out,wave="sine",attack=.02,decay=.62){if(!ctx||!out||!Number.isFinite(at))return;const osc=ctx.createOscillator(),env=ctx.createGain();osc.type=wave;osc.frequency.value=440*2**((midi-69)/12);env.gain.setValueAtTime(.0001,at);env.gain.exponentialRampToValueAtTime(Math.max(.001,gain),at+Math.min(attack,len*.2));env.gain.exponentialRampToValueAtTime(Math.max(.0002,gain*decay),at+len*.38);env.gain.exponentialRampToValueAtTime(.0001,at+len);osc.connect(env);env.connect(out);osc.start(at);osc.stop(at+len+.025);osc.onended=()=>{osc.disconnect?.();env.disconnect?.()}}
 function pluck(n,t,l,v,out){note(n,t,l,v,out,"triangle",.008,.21);note(n+12,t,l*.48,v*.17,out,"sine",.006,.19)}
 function drum(n,t,v,out){note(n,t,.11,v,out,"sine",.006,.16);note(n+19,t,.052,v*.25,out,"triangle",.004,.1)}
@@ -35,7 +36,7 @@ const scores={
  bazaar:{tick:60/106/3,bar:12,lead:[[62,63,66,67,0,66,69,0,67,66,63,0],[62,0,66,69,70,69,67,0,66,63,62,0],[67,69,70,74,0,72,70,0,69,67,66,0],[63,0,66,67,69,0,67,66,63,0,62,0],[74,72,70,69,0,67,69,70,72,0,69,0],[67,0,66,63,66,0,69,67,66,63,62,0],[70,0,69,67,66,63,67,0,66,63,61,0],[62,0,0,69,66,63,62,0,0,62,0,0]],bass:[38,38,43,39,46,43,45,38],chords:[[50,57,66],[50,57,63],[55,62,70],[51,58,66],[58,65,69],[55,62,67],[57,64,67],[50,57,62]],drums:[0,3,7,9,11],kind:"caravan"},
  pulse:{tick:60/112/2,bar:8,lead:[[64,0,71,76,0,71,74,0],[62,69,0,74,0,69,67,0],[60,0,67,72,0,76,72,0],[59,66,0,71,0,74,71,0],[76,79,0,76,74,0,71,0],[74,0,78,74,72,0,69,0],[72,0,76,79,0,76,67,0],[71,0,74,0,66,0,64,0]],bass:[40,38,36,35,40,38,36,35],chords:[[52,59,67],[50,57,66],[48,55,64],[47,54,62],[52,59,67],[50,57,66],[48,55,64],[47,54,62]],drums:[0,2,4,6,7],kind:"signal"}
 };
-function stopMusic(){clearInterval(timer);timer=null;if(ctx&&bus){const old=bus;bus=null;old.gain.cancelScheduledValues(ctx.currentTime);old.gain.setTargetAtTime(.0001,ctx.currentTime,.045);setTimeout(()=>old.disconnect?.(),420)}}
+function stopMusic(){clearInterval(timer);timer=null;if(ctx&&bus){const old=bus;bus=null;old.gain.cancelScheduledValues(ctx.currentTime);old.gain.setTargetAtTime(.0001,ctx.currentTime,.045);setTimeout(()=>old.disconnect?.(),420)}update()}
 function playStep(p,i,t,out){const b=Math.floor(i/p.bar)%p.lead.length,k=i%p.bar,n=p.lead[b][k],v=p.kind==="shadow"?.085:.097;
  if(n){if(p.kind==="caravan")pluck(n,t,p.tick*2.1,v,out);else if(p.kind==="signal"){note(n,t,p.tick*.85,v,out,"triangle",.012,.48);note(n+12,t,p.tick*.7,v*.14,out,"sine") }else{note(n,t,p.tick*2.3,v,out,"sine",.065,.65);note(n+12,t,p.tick*1.6,v*.12,out,"triangle",.045,.4)}}
  if(k===0||k===Math.floor(p.bar/2))note(p.bass[b]+(k===0?0:7),t,p.tick*(p.bar/2-.2),.1,out,p.kind==="signal"?"triangle":"sine",.035,.45);
@@ -44,12 +45,13 @@ function playStep(p,i,t,out){const b=Math.floor(i/p.bar)%p.lead.length,k=i%p.bar
  if(p.kind==="caravan"&&k%3===2)pluck(p.chords[b][k%p.chords[b].length]+12,t,p.tick*.9,.035,out);
 }
 function scheduler(){if(!ctx||ctx.state!=="running"||document.hidden||track==="off"||!bus){stopMusic();return}const p=scores[track];if(nextAt<ctx.currentTime)nextAt=ctx.currentTime+.05;while(nextAt<ctx.currentTime+.17){playStep(p,step%(p.bar*p.lead.length),nextAt,bus);step++;nextAt+=p.tick}}
-function startMusic(){if(timer||!unlocked||!ctx||track==="off"||document.hidden)return;bus=ctx.createGain();bus.gain.value=.0001;bus.connect(ctx.destination);bus.gain.setTargetAtTime(.42,ctx.currentTime,.08);step=0;nextAt=ctx.currentTime+.04;scheduler();timer=setInterval(scheduler,70)}
+function startMusic(){if(timer||!unlocked||!ctx||ctx.state!=="running"||track==="off"||document.hidden)return;bus=ctx.createGain();bus.gain.value=.0001;bus.connect(ctx.destination);bus.gain.setTargetAtTime(.42,ctx.currentTime,.08);step=0;nextAt=ctx.currentTime+.04;scheduler();timer=setInterval(scheduler,70);update()}
 function gesture(){if(!effects&&track==="off")return;unlock().then(ok=>{if(ok)startMusic()})}
-document.addEventListener("pointerdown",gesture,{passive:true});document.addEventListener("keydown",gesture,{passive:true});
+for(const e of ["pointerdown","touchend","click","keydown"])document.addEventListener(e,gesture,{passive:true});
 fx.onclick=()=>{effects=!effects;save();update();if(effects)unlock().then(ok=>{if(ok)cue("tap")})};
-selector.onchange=()=>{track=selector.value;stopMusic();save();if(track!=="off")unlock().then(ok=>{if(ok)startMusic()})};
-document.addEventListener("visibilitychange",()=>{if(document.hidden)stopMusic();else if(unlocked)startMusic()});
+selector.onchange=()=>{track=selector.value;stopMusic();save();update();if(track!=="off")unlock().then(ok=>{if(ok)startMusic()})};
+play.onclick=()=>{if(track!=="off"&&timer&&ctx?.state==="running"){track="off";stopMusic();save();update();return}if(track==="off")track="midnight";save();update();unlock().then(ok=>{if(ok)startMusic();update()})};
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stopMusic();else if(unlocked&&ctx?.state==="running")startMusic();else update()});
 // A single recurring RĀZ four-note signature, transformed for each event.
 const cues={start:[62,63,69],vote:[69,63],tap:[74],win:[62,66,69,74,81],lose:[69,66,63,50],neutral:[62,63,62]};
 function cue(kind){if(!effects||!ctx||ctx.state!=="running"||document.hidden)return;const seq=cues[kind]||cues.tap;const at=ctx.currentTime+.025;seq.forEach((n,i)=>note(n,at+i*(kind==="lose"?.16:.105),kind==="win"?.46:kind==="lose"?.28:.18,.34,effect,kind==="lose"?"triangle":"sine",.012,.48))}

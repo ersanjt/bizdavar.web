@@ -1,5 +1,5 @@
 Options -Indexes
-<FilesMatch "^(metrics-lib|play-lib)\.php$">
+<FilesMatch "^(metrics-lib|play-lib|google-lib)\.php$">
 Require all denied
 </FilesMatch>
 DirectoryIndex index.html
@@ -13,7 +13,7 @@ RewriteRule ^(fa|tr|ru)/?$ $1.html [L]
 </IfModule>
 <IfModule mod_headers.c>
 Header always set Referrer-Policy "no-referrer"
-<FilesMatch "^(rooms|metrics|account)\.php$">
+<FilesMatch "^(rooms|metrics|account|google-login|locale)\.php$">
 Header always set Cache-Control "private, no-store, max-age=0"
 Header always set X-Robots-Tag "noindex, nofollow"
 </FilesMatch>

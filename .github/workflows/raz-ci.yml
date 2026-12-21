@@ -23,6 +23,11 @@ jobs:
           php -l games/spy/metrics.php
           php -l games/spy/account.php
           php -l games/spy/play-lib.php
+          php -l games/spy/google-lib.php
+          php -l games/spy/google-login.php
+          php -l games/spy/locale.php
+          php scripts/raz-google-test.php
+          node scripts/play-locale-test.cjs
           node --check games/spy/account.js
           php -l games/spy/metrics-lib.php
           php -l api/index.php

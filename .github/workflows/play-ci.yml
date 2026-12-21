@@ -20,6 +20,7 @@ jobs:
           node --check games/play/engine.js
           node scripts/play-rules-test.cjs
           node scripts/play-seo-test.cjs
+          node scripts/play-locale-test.cjs
           node scripts/play-simulation.cjs
       - name: Install Chromium for mobile-width gameplay checks
         run: |

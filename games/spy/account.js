@@ -14,22 +14,32 @@ async function api(action,extra={}){
 function error(){msg.textContent=T[32]}
 function info(text){body.append(el("p","",text))}
 function field(form,label,type,name,auto){const l=el("label","",label),v=el("input");v.type=type;v.name=name;v.required=true;v.autocomplete=auto;v.dir="ltr";v.maxLength=name==="handle"?24:name==="recovery"?48:72;if(name==="handle"){v.minLength=3;v.pattern="[A-Za-z0-9_]{3,24}";v.autocapitalize="none"}if(name==="password")v.minLength=12;l.append(v);form.append(l);return v}
+let googleEnabled=false;
+const G={en:["Continue with Google","Confirm deletion with Google","Google sign-in was cancelled or unavailable."],fa:["ورود با گوگل","تأیید حذف حساب با گوگل","ورود گوگل لغو شد یا در دسترس نیست."],tr:["Google ile devam et","Google ile silmeyi onayla","Google girişi iptal edildi veya kullanılamıyor."],ru:["Войти через Google","Подтвердить удаление через Google","Вход через Google отменён или недоступен."]}[document.documentElement.lang];
+function googleForm(mode){
+ const f=el("form","google-form");f.method="POST";f.action="/games/spy/google-login.php";
+ for(const [name,value] of [["locale",document.documentElement.lang],["mode",mode]]){const x=el("input");x.type="hidden";x.name=name;x.value=value;f.append(x)}
+ const b=el("button","google-button",G[mode==="delete"?1:0]);b.type="submit";f.append(b);
+ f.onsubmit=async e=>{e.preventDefault();b.disabled=true;try{const r=await fetch(f.action,{method:"POST",credentials:"same-origin",redirect:"error",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f))});if(!r.ok)throw Error();const data=await r.json();const u=new URL(data.url);if(u.origin!=="https://accounts.google.com"||u.pathname!=="/o/oauth2/v2/auth")throw Error();location.assign(u.href)}catch{msg.textContent=G[2];b.disabled=false}};return f;
+}
 function form(mode){body.replaceChildren();msg.textContent="";info(T[13]);const tabs=el("div","profile-tabs");
  for(const [m,t] of [["login",15],["register",16],["recover",17]]){const b=button(T[t],()=>form(m));b.setAttribute("aria-pressed",String(mode===m));tabs.append(b)}body.append(tabs);
  const f=el("form","profile-form"),handle=field(f,T[18],"text","handle","username"),password=field(f,T[19],"password","password",mode==="login"?"current-password":"new-password");
- const recovery=mode==="recover"?field(f,T[20],"text","recovery","off"):null;const submit=el("button","",T[21]);submit.type="submit";f.append(submit);body.append(f);info(T[39]);info(T[38]);body.append(button(T[27],()=>leaders()));
+ const recovery=mode==="recover"?field(f,T[20],"text","recovery","off"):null;const submit=el("button","",T[21]);submit.type="submit";f.append(submit);body.append(f);if(googleEnabled&&mode!=="recover")body.append(googleForm("login"));info(T[39]);info(T[38]);body.append(button(T[27],()=>leaders()));
  f.onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;submit.disabled=true;msg.textContent="";const tag=epoch;try{const r=await api(mode,{handle:handle.value,password:password.value,...(recovery?{recovery:recovery.value}:{})});password.value="";if(recovery)recovery.value="";if(tag===epoch&&dialog.open)await profile(r.recovery)}catch{password.value="";if(tag===epoch)error()}finally{busy=false;submit.disabled=false}}
 }
 function stat(label,val){const c=el("div","profile-stat");c.append(el("small","",label),el("strong","",val));return c}
-async function profile(recovery){const tag=epoch;try{const r=await api("me");if(tag!==epoch||!dialog.open)return;body.replaceChildren();msg.textContent="";if(!r.user){form("login");return}
+async function profile(recovery){const tag=epoch;try{const r=await api("me");if(tag!==epoch||!dialog.open)return;body.replaceChildren();msg.textContent="";googleEnabled=r.google_enabled===true;if(!r.user){form("login");if(new URLSearchParams(location.search).get("google")==="error")msg.textContent=G[2];return}
  body.append(el("h3","","@"+r.user.handle));if(recovery){const card=el("div","recovery-card");card.append(el("p","",T[29]),el("code","",recovery));body.append(card)}
  const stats=el("div","profile-stat-grid");stats.append(stat(T[24],r.stats.points),stat(T[25],r.stats.rounds));body.append(stats);
  const l=el("label","profile-rank"),box=el("input");box.type="checkbox";box.checked=r.user.public_rank;box.onchange=async()=>{box.disabled=true;try{await api("rank",{public:box.checked})}catch{box.checked=!box.checked;error()}finally{box.disabled=false}};l.append(box,el("span","",T[28]));body.append(l,el("h3","",T[26]));const history=list();
  for(const row of r.history){const li=el("li"),won=row.winner===(row.role==="spy"?"spies":"civilians"),label=row.winner==="undecided"?T[37]:won?T[35]:T[36];let date="";try{date=new Date(Number(row.played)*1000).toLocaleDateString(document.documentElement.lang)}catch{}li.append(el("span","",label+" · "+(row.role==="spy"?T[40]:T[41])+" · "+date),el("strong","","+"+row.points));history.append(li)}
  if(history.children.length)body.append(history);else info(T[30]);info(T[38]);
- const actions=el("div","profile-actions");actions.append(button(T[27],()=>leaders()),button(T[23],async()=>{try{await api("logout");form("login")}catch{error()}}),button(T[33],()=>deleteForm(),"danger"));body.append(actions)
+ if(new URLSearchParams(location.search).get("google")==="error")msg.textContent=G[2];
+ const actions=el("div","profile-actions");actions.append(button(T[27],()=>leaders()),button(T[23],async()=>{try{await api("logout");form("login")}catch{error()}}),button(T[33],()=>r.user.google?googleDelete():deleteForm(),"danger"));body.append(actions)
  }catch{if(tag===epoch){body.replaceChildren();error();body.append(button(T[15],()=>form("login")))}}}
 async function leaders(){const tag=epoch;body.replaceChildren();msg.textContent="";body.append(el("h3","",T[27]));try{const r=await api("leaderboard");if(tag!==epoch||!dialog.open)return;const ul=list();r.leaders.forEach((p,i)=>{const li=el("li");li.append(el("span","",(i+1)+". @"+p.handle),el("strong","",p.points));ul.append(li)});if(ul.children.length)body.append(ul);else info(T[31]);info(T[38])}catch{if(tag===epoch)error()}if(tag===epoch)body.append(button(T[14],()=>profile()))}
+function googleDelete(){body.replaceChildren();info(T[34]);if(googleEnabled)body.append(googleForm("delete"));body.append(button(T[14],()=>profile()))}
 function deleteForm(){body.replaceChildren();info(T[34]);const f=el("form","profile-form"),pw=field(f,T[19],"password","password","current-password"),b=el("button","danger",T[33]);b.type="submit";f.append(b);body.append(f,button(T[14],()=>profile()));f.onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;b.disabled=true;try{await api("delete",{password:pw.value});pw.value="";form("login")}catch{pw.value="";error()}finally{busy=false;b.disabled=false}}}
 open.onclick=()=>{epoch++;dialog.showModal();profile()};if(location.hash==="#profile-open")open.click();close.onclick=()=>dialog.close();dialog.addEventListener("close",()=>{epoch++;body.replaceChildren();msg.textContent=""});
 })();

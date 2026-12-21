@@ -9,7 +9,9 @@ async function call(path,body,cookie="",status=200,from=origin){
 }
 const a=(body,cookie="",status=200,from=origin)=>call("account.php",body,cookie,status,from);
 const room=(body,cookie="",status=200)=>call("rooms.php",body,cookie,status);
-assert.equal((await a({action:"me"})).data.user,null);await a({action:"me"},"",403,"https://other.invalid");
+const initial=await a({action:"me"});assert.equal(initial.data.user,null);assert.equal(initial.data.google_enabled,false);
+const geo=await fetch(new URL('locale.php',base),{headers:{'CF-IPCountry':'TR'}});assert.equal((await geo.json()).language,'tr');assert.match(geo.headers.get('cache-control'),/no-store/);
+const disabled=await fetch(new URL('google-login.php',base),{method:'POST',headers:{origin,'content-type':'application/x-www-form-urlencoded'},body:'locale=fa&mode=login',redirect:'manual'});assert.equal(disabled.status,303);assert.match(disabled.headers.get('location'),/google=error/);await a({action:"me"},"",403,"https://other.invalid");
 const users=[];
 for(let i=0;i<3;i++){const handle="qa_"+suffix+i;const u=await a({action:"register",handle,password});assert.match(u.headers.get("set-cookie"),/httponly/i);assert.match(u.headers.get("set-cookie"),/secure/i);assert.match(u.headers.get("set-cookie"),/samesite=strict/i);assert.match(u.data.recovery,/^[a-f0-9]{48}$/);users.push({...u,handle})}
 await a({action:"register",handle:users[0].handle,password},"",409);

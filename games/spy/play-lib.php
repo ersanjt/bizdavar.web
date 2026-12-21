@@ -9,6 +9,7 @@ function play_schema(PDO $db): void {
     CREATE INDEX IF NOT EXISTS play_sessions_expires ON play_sessions(expires);
     CREATE TABLE IF NOT EXISTS play_results(match_id TEXT NOT NULL,user_id TEXT NOT NULL,game TEXT NOT NULL,played INTEGER NOT NULL,role TEXT NOT NULL,winner TEXT NOT NULL,points INTEGER NOT NULL,PRIMARY KEY(match_id,user_id));
     CREATE INDEX IF NOT EXISTS play_results_user ON play_results(user_id,played);
+    CREATE TABLE IF NOT EXISTS play_google(subject TEXT PRIMARY KEY,user_id TEXT NOT NULL UNIQUE);
     CREATE TABLE IF NOT EXISTS play_rate(bucket TEXT NOT NULL,window INTEGER NOT NULL,hits INTEGER NOT NULL,PRIMARY KEY(bucket,window));");
 }
 function play_token(): string { $t=$_COOKIE[PLAY_COOKIE]??'';return is_string($t)&&preg_match('/^[a-f0-9]{64}$/D',$t)?$t:''; }

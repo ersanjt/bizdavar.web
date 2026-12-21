@@ -6,6 +6,7 @@ header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors','0');
 require_once __DIR__.'/play-lib.php';
+require_once __DIR__.'/google-lib.php';
 function send(array $value,int $status=200): never {http_response_code($status);echo json_encode($value,JSON_UNESCAPED_UNICODE|JSON_INVALID_UTF8_SUBSTITUTE|JSON_THROW_ON_ERROR);exit;}
 function bad(string $e,int $status=400): never {send(['error'=>$e],$status);}
 function val($v): string {return is_string($v)?$v:'';}
@@ -29,10 +30,12 @@ try{
  $db=new PDO('sqlite:'.$real.'/rooms.sqlite3',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);$db->exec('PRAGMA busy_timeout=1500');
  $u=play_user($db);
  if($action==='me'){
-  if(!$u)send(['user'=>null]);
+  $googleEnabled=extension_loaded('curl')&&google_config($real)!==null;
+  if(!$u)send(['user'=>null,'google_enabled'=>$googleEnabled]);
+  $g=$db->prepare('SELECT 1 FROM play_google WHERE user_id=?');$g->execute([$u['id']]);$federated=(bool)$g->fetchColumn();
   $q=$db->prepare('SELECT game,played,role,winner,points FROM play_results WHERE user_id=? ORDER BY played DESC LIMIT 50');$q->execute([$u['id']]);$history=$q->fetchAll(PDO::FETCH_ASSOC);
   $q=$db->prepare('SELECT COUNT(*) AS rounds,COALESCE(SUM(points),0) AS points FROM play_results WHERE user_id=?');$q->execute([$u['id']]);$stats=$q->fetch(PDO::FETCH_ASSOC);
-  send(['user'=>['handle'=>$u['handle'],'public_rank'=>(bool)$u['public_rank']],'stats'=>$stats,'history'=>$history]);
+  send(['user'=>['handle'=>$u['handle'],'public_rank'=>(bool)$u['public_rank'],'google'=>$federated],'google_enabled'=>$googleEnabled,'stats'=>$stats,'history'=>$history]);
  }
  if($action==='leaderboard'){
   $q=$db->query('SELECT u.handle, SUM(r.points) AS points FROM play_users u JOIN play_results r ON r.user_id=u.id WHERE u.public_rank=1 GROUP BY u.id HAVING SUM(r.points)>0 ORDER BY points DESC,u.handle ASC LIMIT 30');send(['leaders'=>$q->fetchAll(PDO::FETCH_ASSOC)]);
@@ -81,7 +84,7 @@ try{
  $current=lookup($db,$handle);
  if(!$current||!hash_equals($current['password'],$row['password'])){$db->exec('ROLLBACK');$tx=false;bad('auth',401);}
  if($action==='delete'){
-  revoked($db,$row['id']);$q=$db->prepare('DELETE FROM play_results WHERE user_id=?');$q->execute([$row['id']]);$q=$db->prepare('DELETE FROM play_users WHERE id=?');$q->execute([$row['id']]);$db->exec('COMMIT');$tx=false;play_cookie('');send(['ok'=>true]);
+  revoked($db,$row['id']);$q=$db->prepare('DELETE FROM play_google WHERE user_id=?');$q->execute([$row['id']]);$q=$db->prepare('DELETE FROM play_results WHERE user_id=?');$q->execute([$row['id']]);$q=$db->prepare('DELETE FROM play_users WHERE id=?');$q->execute([$row['id']]);$db->exec('COMMIT');$tx=false;play_cookie('');send(['ok'=>true]);
  }
  if($action==='login'){
   if(play_token()!==''){$q=$db->prepare('DELETE FROM play_sessions WHERE token=?');$q->execute([hash('sha256',play_token())]);}

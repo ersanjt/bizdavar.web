@@ -1,8 +1,8 @@
 "use strict";
 const scope=new URL(self.registration.scope);
-const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v20";
+const prefix="spy-bizdavar:"+scope.pathname+":",cacheName=prefix+"v21";
 const htmlPaths=["","fa","tr","ru"];
-const core=["style.css?v=20","words.js?v=20","metrics.js?v=20","experience.js?v=20","account.js?v=20","game.js?v=20","pwa.js?v=20","online.js?v=20","raz-poster-v19.webp","icon-180-v18.png","icon-192-v18.png","icon-512-v18.png","manifest-en.json?v=20","manifest-fa.json?v=20","manifest-tr.json?v=20","manifest-ru.json?v=20","fonts/Vazirmatn-Regular.woff2","fonts/Vazirmatn-Bold.woff2","fonts/Estedad-ExtraBold.woff2","fonts/Inter-Regular.woff2","fonts/Inter-Bold.woff2","fonts/Manrope.ttf"];
+const core=["style.css?v=21","words.js?v=21","metrics.js?v=21","experience.js?v=21","account.js?v=21","game.js?v=21","pwa.js?v=21","online.js?v=21","poster-en-v21.webp","poster-fa-v21.webp","poster-tr-v21.webp","poster-ru-v21.webp","locale.js?v=21","icon-180-v18.png","icon-192-v18.png","icon-512-v18.png","manifest-en.json?v=21","manifest-fa.json?v=21","manifest-tr.json?v=21","manifest-ru.json?v=21","fonts/Vazirmatn-Regular.woff2","fonts/Vazirmatn-Bold.woff2","fonts/Estedad-ExtraBold.woff2","fonts/Inter-Regular.woff2","fonts/Inter-Bold.woff2","fonts/Manrope.ttf"];
 const url=(path)=>new URL(path,scope).href;
 function cleanHeaders(response){const h=new Headers(response.headers);for(const k of ["content-encoding","content-length","transfer-encoding"])h.delete(k);return h}
 function htmlKey(path){if(path===""||path==="index.html"||path==="index")return "";const m=path.match(/^(fa|tr|ru)(?:\.html)?\/?$/);return m?m[1]:null}
