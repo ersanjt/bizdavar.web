@@ -21,6 +21,7 @@ jobs:
           DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
           DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          PLAY_RELEASE: ${{ contains(github.event.head_commit.message, '[play-release]') }}
         run: |
           set -euo pipefail
           if [ -z "${DEPLOY_HOST}" ] || [ -z "${DEPLOY_SSH_KEY}" ]; then
@@ -32,9 +33,14 @@ jobs:
           chmod 600 ~/.ssh/deploy_key
           port="${DEPLOY_PORT:-22}"
           user="${DEPLOY_USER:-root}"
+          if [ "$PLAY_RELEASE" = "true" ]; then
+            remote="set -euo pipefail; git -c safe.directory=/home/bizdavar/repositories/bizdavar.web -C /home/bizdavar/repositories/bizdavar.web fetch origin main; git -c safe.directory=/home/bizdavar/repositories/bizdavar.web -C /home/bizdavar/repositories/bizdavar.web show $GITHUB_SHA:scripts/deploy-play.sh | bash -s -- $GITHUB_SHA"
+          else
+            remote="bash /home/bizdavar/repositories/bizdavar.web/scripts/deploy-sync.sh"
+          fi
           ssh -i ~/.ssh/deploy_key \
             -p "$port" \
             -o StrictHostKeyChecking=accept-new \
             -o IdentitiesOnly=yes \
             "${user}@${DEPLOY_HOST}" \
-            "bash /home/bizdavar/repositories/bizdavar.web/scripts/deploy-sync.sh"
+            "$remote"
