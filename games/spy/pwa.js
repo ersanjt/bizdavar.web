@@ -9,6 +9,6 @@ window.addEventListener("appinstalled",()=>{deferred=null;update()});
 window.addEventListener("online",update);window.addEventListener("offline",update);
 button.addEventListener("click",async()=>{if(deferred){const p=deferred;deferred=null;try{await p.prompt();await p.userChoice;update();return}catch{}}if(dialog.showModal)dialog.showModal();else alert(S.installHelp)});
 document.getElementById("install-close").onclick=()=>dialog.close();
-if("serviceWorker" in navigator){navigator.serviceWorker.register(new URL("sw.js?v=19",base),{scope:base.pathname,updateViaCache:"none"}).then(()=>navigator.serviceWorker.ready).then(async reg=>{if(reg.active){ready=true;update()}}).catch(()=>{})}
+if("serviceWorker" in navigator){navigator.serviceWorker.register(new URL("sw.js?v=20",base),{scope:base.pathname,updateViaCache:"none"}).then(()=>navigator.serviceWorker.ready).then(async reg=>{if(reg.active){ready=true;update()}}).catch(()=>{})}
 update();
 })();
