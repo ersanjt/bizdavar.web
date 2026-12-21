@@ -110,3 +110,19 @@ button,input,select{font-family:inherit}
 @keyframes raz-confetti{0%{opacity:0;transform:translateY(-20px) rotate(0deg)}15%{opacity:1}100%{opacity:0;transform:translateY(230px) rotate(510deg)}}
 @media(prefers-reduced-motion:reduce){.winner-card,.confetti i{animation:none!important}.confetti{display:none}}
 @media(max-width:480px){.audio-controls{justify-content:space-between;padding:7px 9px;gap:6px}.audio-controls button,.audio-controls select{font-size:12px;max-width:180px}.hud-grid{gap:6px}.hud-cell{padding:7px 8px}.hud-cell strong{font-size:13px}.hud-cell small{font-size:10px}.room-hud{padding:10px}.room-title{font-size:21px}}
+
+/* RĀZ signature: geometric Iranian-inspired tilework, brass and jade. */
+.hero-symbol{position:relative;isolation:isolate;box-shadow:0 0 25px #d9b16a22,inset 0 0 0 4px #d9b16a0b;background:radial-gradient(circle,#244a42,#102923)!important}
+.game{position:relative;isolation:isolate;overflow:hidden}
+.game::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.22;background-image:repeating-linear-gradient(45deg,transparent 0 17px,#c6a76612 17px 18px,transparent 18px 35px),repeating-linear-gradient(-45deg,transparent 0 17px,#c6a76612 17px 18px,transparent 18px 35px);mask-image:linear-gradient(to bottom,#000,transparent 45%,transparent 70%,#000)}
+.mark{border-radius:25%;border:1px solid #c9aa6d80;box-shadow:inset 0 0 0 6px #c9aa6d0c,0 10px 24px #0004;background:linear-gradient(145deg,#244e44,#112b28);color:#ebc77e}
+.mark.spy{background:linear-gradient(145deg,#492d32,#2c1924);border-color:#df8d7766;color:#f5a789}
+.raz-sigil{display:block;width:54px;height:54px;margin-inline:auto;flex:none}
+.role-card>.raz-sigil,.winner-card>.raz-sigil{width:62px;height:62px;margin:0 auto 12px;color:#ebc77e}
+.role-card.is-spy>.raz-sigil,.winner-spies>.raz-sigil{color:#f5a789}
+.category .custom-icon{transition:transform .18s,filter .18s}
+.category:has(input:checked) .custom-icon{transform:translateY(-2px);filter:drop-shadow(0 0 5px #c9aa6d55)}
+.room-orbit .custom-icon{stroke-width:1.25}
+.confetti i{width:10px;height:10px;border-radius:0;clip-path:polygon(50% 0,66% 34%,100% 50%,66% 66%,50% 100%,34% 66%,0 50%,34% 34%)}
+@media(max-width:480px){.raz-sigil{width:48px;height:48px}.role-card>.raz-sigil,.winner-card>.raz-sigil{width:54px;height:54px}}
+@media(prefers-reduced-motion:reduce){.category .custom-icon{transition:none}}

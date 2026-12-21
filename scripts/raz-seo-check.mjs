@@ -10,7 +10,10 @@ for(const [lang,[file,url]] of Object.entries(langs)){
  assert(html.includes('<meta name="robots" content="index,follow">'));
  assert(html.includes('mailto:game@bizdavar.com'));
  for(const id of ["local-room-name","local-room-summary","audio-controls"])assert(html.includes('id="'+id+'"'));
- assert(html.includes("experience.js?v=17"));
+ assert(html.includes("experience.js?v=18"));
+ assert(html.includes("icon-192-v18.png"));
+ const sw=readFileSync("games/spy/sw.js","utf8");for(const found of html.matchAll(/(?:src|href)="\/games\/spy\/([^"]*\?v=18)"/g))assert(sw.includes('"'+found[1]+'"'),"missing offline asset "+found[1]);
+ const manifest=JSON.parse(readFileSync("games/spy/manifest-"+lang+".json","utf8"));for(const icon of manifest.icons)assert(readFileSync("games/spy/"+icon.src).length>1000);
  const strings=JSON.parse(html.match(/<script[^>]*id="strings"[^>]*>([\s\S]*?)<\/script>/)[1]);
  assert.equal(strings.prompts.length,8);for(const key of ["roomName","soundOn","soundOff","music_midnight","music_bazaar","music_pulse","youWon","youLost","phase_result"])assert(strings[key]);
  const json=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
