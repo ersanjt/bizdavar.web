@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 // The Play identity and score tables are separate from BizHub. No CRM credentials.
+require_once __DIR__.'/social-lib.php';
 const PLAY_COOKIE='__Host-BizdavarPlay';
 function play_schema(PDO $db): void {
     $db->exec("CREATE TABLE IF NOT EXISTS play_users(id TEXT PRIMARY KEY,handle TEXT NOT NULL UNIQUE,password TEXT NOT NULL,recovery TEXT NOT NULL,public_rank INTEGER NOT NULL DEFAULT 0,created INTEGER NOT NULL);
@@ -11,6 +12,7 @@ function play_schema(PDO $db): void {
     CREATE INDEX IF NOT EXISTS play_results_user ON play_results(user_id,played);
     CREATE TABLE IF NOT EXISTS play_google(subject TEXT PRIMARY KEY,user_id TEXT NOT NULL UNIQUE);
     CREATE TABLE IF NOT EXISTS play_rate(bucket TEXT NOT NULL,window INTEGER NOT NULL,hits INTEGER NOT NULL,PRIMARY KEY(bucket,window));");
+    social_schema($db);
 }
 function play_token(): string { $t=$_COOKIE[PLAY_COOKIE]??'';return is_string($t)&&preg_match('/^[a-f0-9]{64}$/D',$t)?$t:''; }
 function play_user(PDO $db): ?array {

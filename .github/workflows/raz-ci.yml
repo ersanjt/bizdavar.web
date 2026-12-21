@@ -23,6 +23,9 @@ jobs:
           php -l games/spy/metrics.php
           php -l games/spy/account.php
           php -l games/spy/play-lib.php
+          php -l games/spy/social-lib.php
+          php -l games/spy/social.php
+          node --check games/spy/social.js
           php -l games/spy/google-lib.php
           php -l games/spy/google-login.php
           php -l games/spy/locale.php
@@ -54,3 +57,4 @@ jobs:
           node scripts/raz-smoke.mjs http://127.0.0.1:8079/
           php scripts/raz-stats-test.php "$RAZ_DATA_DIR"
           node scripts/raz-account-test.mjs http://127.0.0.1:8079/
+          node scripts/raz-social-test.mjs http://127.0.0.1:8079/
