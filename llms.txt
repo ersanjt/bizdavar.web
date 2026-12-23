@@ -989,3 +989,34 @@
 - [English](https://bizdavar.com/en/pages/blue-print/specialist-tools)
 - [Russian](https://bizdavar.com/ru/pages/blue-print/specialist-tools)
 - [Arabic](https://bizdavar.com/ar/pages/blue-print/specialist-tools)
+
+## Free multiplayer party games
+
+- [RĀZ — Spy Game (English)](https://bizdavar.com/games/spy/) — free social deduction game for 3–30 players, on one device or in private online rooms. 333 four-language words, adjustable spies, timer, difficulty and categories. No registration. Developer: Ersan J.Tabrizi — Bizdavar. Support: game@bizdavar.com.
+- [Persian](https://bizdavar.com/games/spy/fa)
+- [Turkish](https://bizdavar.com/games/spy/tr)
+- [Russian](https://bizdavar.com/games/spy/ru)
+- [Game reference and rules](https://bizdavar.com/games/spy/llms.txt)
+
+## Bizdavar Play — free social games
+Creator: Ersan J. Tabrizi. RĀZ has local and private online rooms; Midnight Mafia, Mime, Brain Arena and Truth or Dare are free one-phone games in four languages. No ranked points for local play.
+- https://bizdavar.com/games/play/
+- https://bizdavar.com/games/play/fa/
+- https://bizdavar.com/games/play/tr/
+- https://bizdavar.com/games/play/ru/
+- https://bizdavar.com/games/play/mafia/
+- https://bizdavar.com/games/play/mafia/fa/
+- https://bizdavar.com/games/play/mafia/tr/
+- https://bizdavar.com/games/play/mafia/ru/
+- https://bizdavar.com/games/play/mime/
+- https://bizdavar.com/games/play/mime/fa/
+- https://bizdavar.com/games/play/mime/tr/
+- https://bizdavar.com/games/play/mime/ru/
+- https://bizdavar.com/games/play/quiz/
+- https://bizdavar.com/games/play/quiz/fa/
+- https://bizdavar.com/games/play/quiz/tr/
+- https://bizdavar.com/games/play/quiz/ru/
+- https://bizdavar.com/games/play/truth/
+- https://bizdavar.com/games/play/truth/fa/
+- https://bizdavar.com/games/play/truth/tr/
+- https://bizdavar.com/games/play/truth/ru/

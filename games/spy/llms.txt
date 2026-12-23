@@ -1,0 +1,10 @@
+# RĀZ — Spy by Bizdavar
+
+Free four-language social deduction game by Iranian developer Ersan J.Tabrizi — Bizdavar. Play locally on one phone or create a private internet room with an invitation code. 3–30 participants; configurable spies, timer, difficulty and eight word categories. 333 translated words. Online discussion uses a separate voice call.
+
+- en: https://bizdavar.com/games/spy/
+- fa: https://bizdavar.com/games/spy/fa
+- tr: https://bizdavar.com/games/spy/tr
+- ru: https://bizdavar.com/games/spy/ru
+
+Support: game@bizdavar.com

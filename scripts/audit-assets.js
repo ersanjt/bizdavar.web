@@ -46,6 +46,8 @@ function walk(dir, exts) {
   for (const name of fs.readdirSync(dir)) {
     if (name === 'node_modules' || name === '.git') continue;
     const full = path.join(dir, name);
+    // Authoring download scripts name future output files, not deployed assets.
+    if (full === path.join(ROOT, 'scripts')) continue;
     const st = fs.statSync(full);
     if (st.isDirectory()) walk(full, exts);
     else if (exts.has(path.extname(name))) scanText(fs.readFileSync(full, 'utf8'));

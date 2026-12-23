@@ -1,0 +1,66 @@
+name: RAZ multiplayer checks
+on:
+  pull_request:
+    paths:
+      - "games/spy/**"
+      - "scripts/raz-*"
+      - "admin/raz*"
+      - "api/index.php"
+      - ".github/workflows/raz-ci.yml"
+permissions:
+  contents: read
+jobs:
+  php-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check PHP SQLite
+        run: php -v && php -m | grep -i pdo_sqlite
+      - name: Validate syntax
+        run: |
+          php -l games/spy/rooms.php
+          php -l games/spy/metrics.php
+          php -l games/spy/account.php
+          php -l games/spy/play-lib.php
+          php -l games/spy/social-lib.php
+          php -l games/spy/social.php
+          php -l games/spy/arena.php
+          php -l games/spy/arena-lib.php
+          php -l games/spy/arena-bank.php
+          php scripts/raz-arena-test.php
+          node --check games/play/arena-ui.js
+          node --check games/spy/social.js
+          php -l games/spy/google-lib.php
+          php -l games/spy/google-login.php
+          php -l games/spy/locale.php
+          php scripts/raz-google-test.php
+          node scripts/play-locale-test.cjs
+          node --check games/spy/account.js
+          php -l games/spy/metrics-lib.php
+          php -l api/index.php
+          node --check games/spy/game.js
+          node --check games/spy/metrics.js
+          node --check games/spy/experience.js
+          node scripts/raz-experience-test.mjs
+          node --check admin/raz.js
+          php -l scripts/raz-install.php
+          php -l scripts/raz-test-router.php
+          php -l scripts/raz-test-fixture.php
+          node --check games/spy/online.js
+          node --check games/spy/sw.js
+      - name: Verify SEO and discovery
+        run: node scripts/raz-seo-check.mjs
+      - name: Run isolated integration test
+        run: |
+          export RAZ_DATA_DIR="$(mktemp -d)/data"
+          php scripts/raz-test-fixture.php "$RAZ_DATA_DIR"
+          php -S 127.0.0.1:8079 scripts/raz-test-router.php > /tmp/raz-test.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; rm -rf "$RAZ_DATA_DIR"' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8079/ >/dev/null && break; sleep 1; done
+          node scripts/raz-smoke.mjs http://127.0.0.1:8079/
+          php scripts/raz-stats-test.php "$RAZ_DATA_DIR"
+          node scripts/raz-account-test.mjs http://127.0.0.1:8079/
+          node scripts/raz-social-test.mjs http://127.0.0.1:8079/
+          node scripts/raz-arena-test.mjs http://127.0.0.1:8079/

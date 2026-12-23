@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 const fs = require('fs');
 
 const CLEAN = 'e2081e4';
@@ -12,7 +12,7 @@ const FILES = [
 ];
 
 function gitShow(ref, file) {
-  return execSync(`git show ${ref}:${file}`, { encoding: 'utf8', maxBuffer: 8e6 });
+  return execFileSync('git', ['show', `${ref}:${file}`], { encoding: 'utf8', maxBuffer: 8e6 });
 }
 
 function lastInline(html) {

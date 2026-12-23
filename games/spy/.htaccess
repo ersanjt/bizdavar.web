@@ -1,0 +1,26 @@
+Options -Indexes
+<FilesMatch "^(metrics-lib|play-lib|google-lib|social-lib|arena-lib|arena-bank)\.php$">
+Require all denied
+</FilesMatch>
+DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} !^bizdavar\.com$ [NC]
+RewriteRule ^ https://bizdavar.com%{REQUEST_URI} [R=308,L,NE]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://bizdavar.com%{REQUEST_URI} [R=308,L,NE]
+RewriteRule ^(fa|tr|ru)/?$ $1.html [L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Referrer-Policy "no-referrer"
+<FilesMatch "^(rooms|metrics|account|google-login|locale|social|arena)\.php$">
+Header always set Cache-Control "private, no-store, max-age=0"
+Header always set X-Robots-Tag "noindex, nofollow"
+</FilesMatch>
+<Files "sw.js">
+Header unset Cache-Control
+Header unset Expires
+Header always unset Expires
+Header always set Cache-Control "no-cache, must-revalidate"
+</Files>
+</IfModule>

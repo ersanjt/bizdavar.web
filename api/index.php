@@ -405,6 +405,26 @@ if ($method === 'POST' && $uri === '/mail/test') {
     Response::json(['ok' => true, 'message' => 'ایمیل آزمایشی به ' . $email . ' ارسال شد']);
 }
 
+// ─── RAZ owner-only aggregate report ───
+if ($method === 'GET' && $uri === '/raz/stats') {
+    Auth::requireRole(['admin']);
+    if (empty($_SESSION['mfa_ok'])) Response::error('MFA required', 403);
+    header('Cache-Control: private, no-store, max-age=0');
+    header('X-Robots-Tag: noindex, nofollow');
+    $days = (int)($_GET['days'] ?? 30);
+    if (!in_array($days,[7,30,90],true)) $days=30;
+    $root = realpath($_SERVER['DOCUMENT_ROOT'] ?? '');
+    $dir = $root ? realpath(dirname($root).'/.raz-data') : false;
+    if (!$root || !$dir || $dir === $root || str_starts_with($dir,$root.DIRECTORY_SEPARATOR) || is_link($dir.'/rooms.sqlite3') || !is_file($dir.'/rooms.sqlite3')) Response::error('RAZ stats not initialized',503);
+    try {
+        $raz=new PDO('sqlite:'.$dir.'/rooms.sqlite3',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
+        $raz->exec('PRAGMA query_only=ON; PRAGMA busy_timeout=1000');
+        $q=$raz->prepare('SELECT day,mode,event,lang,difficulty,category,winner,total,player_seats FROM raz_daily WHERE day>=? ORDER BY day DESC');
+        $q->execute([gmdate('Y-m-d',time()-($days-1)*86400)]);
+        Response::json(['ok'=>true,'days'=>$days,'rows'=>$q->fetchAll(PDO::FETCH_ASSOC)]);
+    } catch(Throwable $e) {Response::error('RAZ stats unavailable',503);}
+}
+
 // ─── Dashboard ───
 if ($method === 'GET' && $uri === '/dashboard/stats') {
     Auth::requireRole(['admin', 'editor', 'sales']);
