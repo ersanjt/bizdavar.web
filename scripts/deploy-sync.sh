@@ -25,8 +25,15 @@ echo "HEAD: $(git rev-parse --short HEAD) — $(git log -1 --format=%s)"
 
 echo "===== BACKUP CURRENT PUBLIC_HTML ====="
 mkdir -p "$BACKUP_DIR"
-tar -czf "$BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz" \
-  -C "/home/$CPANEL_USER" public_html
+backup_status=0
+tar --warning=no-file-changed -czf "$BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz" \
+  -C "/home/$CPANEL_USER" public_html || backup_status=$?
+if (( backup_status > 1 )); then
+  exit "$backup_status"
+fi
+if (( backup_status == 1)); then
+  echo "WARN: public_html changed while the backup was created; archive may not be byte-consistent."
+fi
 echo "Backup: $BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz"
 
 echo "===== REMOVE STALE /fa PREFIX ONLY (Persian is root) ====="
