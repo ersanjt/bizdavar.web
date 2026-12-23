@@ -1,0 +1,21 @@
+/* Original artwork atlas. No third-party images or network calls. */
+.char-spy{--bp-x:0%}.char-mafia{--bp-x:25%}.char-mime{--bp-x:50%}.char-quiz{--bp-x:75%}.char-truth{--bp-x:100%}
+.character:is(.char-spy,.char-mafia,.char-mime,.char-quiz,.char-truth),body[data-game] .tile .character:is(.char-spy,.char-mafia,.char-mime,.char-quiz,.char-truth),.bp-avatar{background-image:url('/games/spy/characters/avatars.webp');background-size:500% 100%;background-position:var(--bp-x,0%) center;background-repeat:no-repeat;background-color:#062b27}
+body[data-game] .tile .character:is(.char-spy,.char-mafia,.char-mime,.char-quiz,.char-truth){width:min(78%,210px);margin:18px auto 0;border:0;border-radius:50%;aspect-ratio:1}
+.bp-avatar{display:block;width:100%;aspect-ratio:1;border-radius:50%}
+.bp-avatar-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;align-items:center}
+.bp-avatar-choice{min-width:0;min-height:44px;padding:3px;border:1px solid #718579;border-radius:50%;background:#0b2422;cursor:pointer}
+.bp-avatar-choice[aria-pressed="true"]{border:2px solid #ecca79;box-shadow:0 0 0 2px #ecca7933}
+.bp-profile{margin-block:16px;padding:12px;border:1px solid #3d6256;border-radius:16px}
+.bp-profile h3,.bp-profile p{margin-block:4px 9px}
+.bp-medal{display:flex;align-items:center;gap:8px;color:#eacd94}
+.bp-medal-icon{display:inline-block;flex:none;width:31px;aspect-ratio:1;border:2px solid #edcf91;clip-path:polygon(50% 0,90% 20%,100% 62%,50% 100%,0 62%,10% 20%);background:radial-gradient(circle at 35% 25%,#fff0c1,#83684f 70%);box-shadow:inset 0 0 0 3px #553b32}
+.bp-tier-0{filter:saturate(.2)}.bp-tier-1{background:linear-gradient(145deg,#f9d5a1,#9f542b)}.bp-tier-2{background:linear-gradient(145deg,#fff,#718da4)}.bp-tier-3{background:linear-gradient(145deg,#fff7cb,#d09422)}
+.bp-reaction{display:block;flex:none;margin:12px auto;width:clamp(92px,35vw,180px);aspect-ratio:1;background-image:url('/games/spy/characters/reactions.webp');background-size:500% 200%;background-position:var(--bp-x,0%) 0;background-repeat:no-repeat}
+.bp-reaction.bp-lose{background-position:var(--bp-x,0%) 100%;animation:bp-sigh .55s ease-out both}.bp-reaction.bp-win{animation:bp-pop .6s cubic-bezier(.17,.72,.25,1.3) both}.bp-reaction.bp-neutral{animation:none;background-image:url('/games/spy/characters/avatars.webp');background-size:500% 100%;background-position:var(--bp-x,0%) center;border-radius:50%}
+.bp-lineup{margin-block:24px;padding:clamp(12px,3vw,24px);border:1px solid #45675e;border-radius:20px;background:#102d28}.bp-lineup h2{margin:0 0 12px}.bp-lineup img{display:block;width:100%;height:auto;border-radius:12px}
+@keyframes bp-pop{from{transform:scale(.75) translateY(16px);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes bp-sigh{0%{transform:translateY(-8px)}100%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.bp-reaction{animation:none!important}}
+
+.bp-current{width:74px;margin-inline:auto;margin-block:0 10px}
