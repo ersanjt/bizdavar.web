@@ -25,8 +25,24 @@ echo "HEAD: $(git rev-parse --short HEAD) — $(git log -1 --format=%s)"
 
 echo "===== BACKUP CURRENT PUBLIC_HTML ====="
 mkdir -p "$BACKUP_DIR"
-tar -czf "$BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz" \
-  -C "/home/$CPANEL_USER" public_html
+BACKUP_ARCHIVE="$BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz"
+BACKUP_STDERR=$(mktemp)
+set +e
+tar -czf "$BACKUP_ARCHIVE" \
+  -C "/home/$CPANEL_USER" public_html 2>"$BACKUP_STDERR"
+TAR_STATUS=$?
+set -e
+if [[ "$TAR_STATUS" -ne 0 ]]; then
+  # cPanel traffic can update public_html mid-archive; keep running only for that known tar warning.
+  if [[ "$TAR_STATUS" -eq 1 ]] && grep -Fq 'file changed as we read it' "$BACKUP_STDERR" && ! grep -Fv 'file changed as we read it' "$BACKUP_STDERR" >/dev/null; then
+    echo "WARN: public_html changed during backup; continuing with best-effort archive."
+  else
+    cat "$BACKUP_STDERR" >&2
+    rm -f "$BACKUP_STDERR"
+    exit "$TAR_STATUS"
+  fi
+fi
+rm -f "$BACKUP_STDERR"
 echo "Backup: $BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz"
 
 echo "===== REMOVE STALE /fa PREFIX ONLY (Persian is root) ====="
