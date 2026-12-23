@@ -15,6 +15,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     needs: [engineering-preflight]
+    # The existing root SSH key is bound to the legacy site-wide deploy command.
+    # Never invoke it for a scoped game release; a WHM operator runs the pinned script.
+    if: ${{ !contains(github.event.head_commit.message, '[play-release]') }}
     steps:
       - name: Run the server deploy script
         env:
@@ -46,6 +49,17 @@ jobs:
             "${user}@${DEPLOY_HOST}" \
             "$remote"
 
+  play-release-handoff:
+    name: Scoped Play release (WHM required)
+    if: ${{ contains(github.event.head_commit.message, '[play-release]') }}
+    needs: [engineering-preflight]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report manual release requirement
+        run: |
+          echo "Engineering checks passed: $GITHUB_SHA"
+          echo "::notice::No SSH or site-wide deployment was attempted. Run scripts/deploy-play.sh for this exact main SHA from WHM and verify public APIs."
+
   engineering-preflight:
     name: Pre-deployment engineering checks
     if: github.ref == 'refs/heads/main'
@@ -54,3 +68,4 @@ jobs:
     uses: ./.github/workflows/engineering-gates.yml
     with:
       ref: ${{ github.sha }}
+
