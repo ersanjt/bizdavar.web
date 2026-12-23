@@ -1,3 +1,4 @@
+require('./play-character-test.cjs');
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const src=fs.readFileSync(path.join(__dirname,'../games/play/studio.js'),'utf8');
 (async()=>{

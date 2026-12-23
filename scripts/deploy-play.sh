@@ -14,7 +14,7 @@ exec 9>/root/.bizdavar-play-deploy.lock
 flock -n 9
 g() { git -c safe.directory="$REPO" -C "$REPO" "$@"; }
 g fetch origin main
-g merge-base --is-ancestor "$SHA" origin/main
+test "$(g rev-parse origin/main)" = "$SHA"
 STAGE=$(mktemp -d /home/bizdavar/.play-stage.XXXXXX)
 BACKUP=$(mktemp -d /home/bizdavar/.play-backup.XXXXXX)
 chown bizdavar:bizdavar "$STAGE" "$BACKUP"
@@ -34,6 +34,12 @@ echo "SQLite backup OK\n";
 ' "$DATA/rooms.sqlite3" "$BACKUP/rooms.sqlite3"
 chmod 600 "$BACKUP/rooms.sqlite3"
 runuser -u bizdavar -- "$PHP" "$STAGE/scripts/raz-install.php" "$DATA"
+runuser -u bizdavar -- "$PHP" -r '
+$db=new PDO("sqlite:".$argv[1]."/rooms.sqlite3",null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
+foreach(["play_users","social_profiles","social_friends","social_invites","social_rate","arena_rooms","arena_rate"] as $t) {$db->query("SELECT 1 FROM ".$t." LIMIT 1");}
+if($db->query("PRAGMA quick_check")->fetchColumn()!=="ok")exit(1);
+echo "Play database schema and integrity OK\n";
+' "$DATA"
 install -d -m 755 -o bizdavar -g bizdavar "$WEB/games"
 for dir in spy play; do
   test ! -L "$WEB/games/$dir"
@@ -68,12 +74,16 @@ check_page() {
     echo "Verification failed: $path" >&2; return 1
   fi
 }
-for lang in '' fa tr ru; do check_page "/games/spy/$lang" 'account.js?v=24'; done
+for lang in '' fa tr ru; do
+  check_page "/games/spy/$lang" 'account.js?v=25'
+  check_page "/games/spy/$lang" 'characters.js?v=25'
+done
 for game in '' mafia/ mime/ quiz/ truth/; do
   for lang in '' fa/ tr/ ru/; do
-    if [[ -n "$game" ]]; then check_page "/games/play/$game$lang" 'arena-ui.js?v=24'; else check_page "/games/play/$game$lang" 'social.js?v=24'; fi
+    if [[ -n "$game" ]]; then check_page "/games/play/$game$lang" 'arena-ui.js?v=25'; else check_page "/games/play/$game$lang" 'social.js?v=25'; fi
   done
 done
+check_page "/games/play/" 'characters.js?v=25'
 curl -fsS --max-time 25 -H 'Origin: https://bizdavar.com' -H 'Content-Type: application/json' --data '{"action":"me"}' "https://bizdavar.com/games/spy/account.php?release=$SHA" >"$STAGE/account.json"
 "$PHP" -r '$r=json_decode(file_get_contents($argv[1]),true);if(!is_array($r)||!array_key_exists("user",$r)||$r["user"]!==null)exit(1);echo "ACCOUNT API PASS\n";' "$STAGE/account.json"
 # Add URLs to existing sitemap without replacing unrelated site entries.
@@ -100,5 +110,6 @@ PY
   mv -f "$STAGE/sitemap.xml" "$WEB/sitemap.xml"
 fi
 trap - EXIT
-echo "BIZDAVAR PLAY V24 DEPLOYED: $SHA"
+echo "BIZDAVAR PLAY V25 DEPLOYED: $SHA"
 echo "Private backup: $BACKUP"
+
