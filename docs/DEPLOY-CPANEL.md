@@ -128,7 +128,11 @@ TS=$(date +%F-%H%M)
 git config --global --add safe.directory "$REPO"
 cd "$REPO" && git fetch origin && git reset --hard origin/main
 
-tar -czf "/root/bizdavar-public_html-before-sync-$TS.tar.gz" -C /home/bizdavar public_html
+backup_status=0
+tar --warning=no-file-changed \
+  -czf "/root/bizdavar-public_html-before-sync-$TS.tar.gz" \
+  -C /home/bizdavar public_html || backup_status=$?
+[[ $backup_status -le 1 ]] || exit "$backup_status"
 
 rsync -av --delete \
   --exclude .git/ --exclude .cpanel.yml --exclude .gitignore \
