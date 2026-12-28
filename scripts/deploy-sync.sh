@@ -46,6 +46,9 @@ rsync -av --delete \
   --exclude api/config.php \
   --exclude storage/install.lock \
   --exclude admin/.htpasswd \
+  --exclude /storage/order-files/ \
+  --exclude '/storage/*.sqlite*' \
+  --exclude /storage/logs/ \
   --exclude media/catalog/ \
   --exclude media/review/ \
   "$REPO/" "$WEB/"

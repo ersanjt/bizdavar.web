@@ -156,6 +156,9 @@ if ($method === 'PATCH' && ($p = route_match($uri, '/partners/{id}'))) {
     }
     if (array_key_exists('active', $body)) {
         $pdo->prepare('UPDATE users SET is_active = ? WHERE id = ?')->execute([!empty($body['active']) ? 1 : 0, $id]);
+        if (empty($body['active'])) {
+            bizhub_revoke_sessions($pdo, $id);
+        }
     }
     if (array_key_exists('password', $body)) {
         $password = (string) $body['password'];
@@ -164,6 +167,7 @@ if ($method === 'PATCH' && ($p = route_match($uri, '/partners/{id}'))) {
         }
         $pdo->prepare('UPDATE users SET password_hash = ? WHERE id = ?')
             ->execute([password_hash($password, PASSWORD_DEFAULT), $id]);
+        bizhub_revoke_sessions($pdo, $id);
     }
     if (array_key_exists('phone', $body) || array_key_exists('company', $body)) {
         $pdo->prepare('UPDATE partners SET phone = ?, company = ? WHERE user_id = ?')->execute([

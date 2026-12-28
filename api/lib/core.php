@@ -106,12 +106,17 @@ class Auth
     public static function requireFreshSession(PDO $pdo): void
     {
         $user = self::requireUser();
+        // Loads active users only, so a disabled or deleted account loses access at once.
+        $row = self::loadUser($pdo, (int) $user['id']);
+        if (!$row) {
+            self::logout();
+            Response::error('نشست منقضی شد. دوباره وارد شوید.', 401);
+        }
+        $_SESSION['user']['role'] = (string) $row['role'];
         if (!bizhub_ensure_session_epoch($pdo)) {
             return;
         }
-        $stmt = $pdo->prepare('SELECT session_epoch FROM users WHERE id = ?');
-        $stmt->execute([(int) $user['id']]);
-        $current = (int) $stmt->fetchColumn();
+        $current = (int) ($row['session_epoch'] ?? 0);
         $stored = (int) ($_SESSION['session_epoch'] ?? 0);
         if ($current > 0 && $stored !== $current) {
             self::logout();
@@ -398,6 +403,14 @@ function bizhub_ensure_session_epoch(PDO $pdo): bool
         $ready = false;
     }
     return $ready;
+}
+
+/** Ends every open session of a user by moving the epoch their sessions were issued under. */
+function bizhub_revoke_sessions(PDO $pdo, int $userId): void
+{
+    if (bizhub_ensure_session_epoch($pdo)) {
+        $pdo->prepare('UPDATE users SET session_epoch = session_epoch + 1 WHERE id = ?')->execute([$userId]);
+    }
 }
 
 function bizhub_clip(string $value, int $max): string

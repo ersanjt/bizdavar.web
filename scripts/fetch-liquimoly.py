@@ -19,7 +19,7 @@ UA = {
 }
 TRY_PER_USD = 47.0
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "assets" / "scripts" / "config" / "liqui-moly-products-data.json"
+OUT = ROOT / "scripts" / "data" / "liqui-moly-products-data.json"
 
 
 def fetch(url: str) -> str:
