@@ -25,8 +25,17 @@ echo "HEAD: $(git rev-parse --short HEAD) — $(git log -1 --format=%s)"
 
 echo "===== BACKUP CURRENT PUBLIC_HTML ====="
 mkdir -p "$BACKUP_DIR"
-tar -czf "$BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz" \
-  -C "/home/$CPANEL_USER" public_html
+# public_html is live while the archive is created, so files can legitimately
+# change (for example, cache or upload activity). Tar status 1 is non-fatal for
+# that churn; status 2 still aborts the deployment.
+backup_status=0
+tar --warning=no-file-changed \
+  -czf "$BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz" \
+  -C "/home/$CPANEL_USER" public_html || backup_status=$?
+if (( backup_status > 1 )); then
+  echo "Backup failed with tar exit status $backup_status" >&2
+  exit "$backup_status"
+fi
 echo "Backup: $BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz"
 
 echo "===== REMOVE STALE /fa PREFIX ONLY (Persian is root) ====="
