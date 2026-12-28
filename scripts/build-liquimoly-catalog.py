@@ -9,7 +9,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "assets" / "scripts" / "config" / "liqui-moly-products-data.json"
+DATA = ROOT / "scripts" / "data" / "liqui-moly-products-data.json"
 OUT = ROOT / "assets" / "scripts" / "config" / "liqui-moly-products.js"
 IMG = "assets/images/liqui-moly/"
 
@@ -202,7 +202,6 @@ def main():
                 "inquiryName": it["name"],
                 "note": f"${it['priceUsd']} · SKU {it['sku'] or '—'}",
                 "priceUsd": it["priceUsd"],
-                "priceTry": it["priceTry"],
                 "sku": it["sku"],
                 "image": it["image"],
                 "featured": "octane" in it["name"].lower() or it["priceUsd"] >= 50,
@@ -234,10 +233,8 @@ def main():
     lines.append("(function () {")
     lines.append(f"  const LM = {js_str(IMG)};")
     lines.append("  const logo = 'assets/images/partners/liqui-moly.svg';")
-    lines.append("  const rate = { tryPerUsd: 47, label: '' };")
     lines.append("")
     lines.append("  window.LIQUI_MOLY_CATALOG = {")
-    lines.append("    rate,")
     lines.append("    brand: {")
     lines.append("      name: 'Liqui Moly',")
     lines.append("      nameFa: 'لیکی‌مالی',")

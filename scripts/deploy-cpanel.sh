@@ -29,6 +29,12 @@ if command -v rsync >/dev/null 2>&1; then
     --exclude scripts/ \
     --exclude README.md \
     --exclude '*.zip' \
+    --exclude /storage/order-files/ \
+    --exclude '/storage/*.sqlite*' \
+    --exclude /storage/logs/ \
+    --exclude /api/config.php \
+    --exclude /storage/install.lock \
+    --exclude /admin/.htpasswd \
     --exclude media/catalog/ \
     --exclude media/review/ \
     "$REPO_DIR/" "$WEB_ROOT/"

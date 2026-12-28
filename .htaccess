@@ -83,6 +83,10 @@ AddType 'text/html; charset=UTF-8' .html
   RewriteEngine On
   RewriteBase /
 
+  # Repository files that are not part of the site
+  RewriteRule ^(\.github|database|promo-video|scripts|docs)(/|$) - [F,L]
+  RewriteRule ^(package\.json|README\.md)$ - [F,L]
+
   # PHP API & admin — do not rewrite to .html
   RewriteRule ^api/ - [L]
   RewriteRule ^admin/ - [L]

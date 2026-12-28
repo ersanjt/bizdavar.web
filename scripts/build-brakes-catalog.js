@@ -188,7 +188,6 @@ function parseOffer(html, slug) {
         mpn: String(node.mpn || '').slice(0, 40),
         sku: String(node.sku || '').slice(0, 40),
         part: part,
-        priceTry: Math.round(priceTry * 100) / 100,
         priceUsd: priceUsd,
         stock: String(offer.availability || '').includes('InStock')
       };
@@ -263,7 +262,6 @@ async function main() {
 
   products.sort((a, b) => Number(b.stock) - Number(a.stock) || a.title.localeCompare(b.title));
   const catalog = {
-    fx: { tryPerUsd: 48, markup: 1.2 },
     video: '/assets/video/porsche-997-gt3rs.mp4',
     brands: brands.map(({ cap, ...rest }) => rest),
     products

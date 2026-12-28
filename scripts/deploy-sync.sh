@@ -46,6 +46,9 @@ rsync -av --delete \
   --exclude api/config.php \
   --exclude storage/install.lock \
   --exclude admin/.htpasswd \
+  --exclude /storage/order-files/ \
+  --exclude '/storage/*.sqlite*' \
+  --exclude /storage/logs/ \
   --exclude media/catalog/ \
   --exclude media/review/ \
   "$REPO/" "$WEB/"
@@ -64,6 +67,11 @@ mkdir -p "$WEB/.well-known/acme-challenge" "$WEB/.well-known/pki-validation"
 chown -R "$CPANEL_USER:$CPANEL_USER" "$WEB"
 find "$WEB" -type d -exec chmod 755 {} \;
 find "$WEB" -type f -exec chmod 644 {} \;
+# Other cPanel accounts must not read the site root or its credentials.
+chown "$CPANEL_USER:nobody" "$WEB"
+chmod 750 "$WEB"
+[[ -f "$WEB/api/config.php" ]] && chmod 600 "$WEB/api/config.php"
+[[ -d "$WEB/storage/order-files" ]] && chmod -R go-rwx "$WEB/storage/order-files"
 
 echo "===== CRM PAGE CATALOG ====="
 if [[ -f "$WEB/api/config.php" && -f "$WEB/api/sync-pages.php" ]]; then

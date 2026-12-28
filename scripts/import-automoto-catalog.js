@@ -912,8 +912,6 @@ function applyListingPrices(catalog, priceRows) {
   });
 
   catalog.priceCurrency = 'USD';
-  catalog.tryPerUsd = TRY_PER_USD;
-  catalog.iranMarkup = IRAN_DELIVERY_MARKUP;
   catalog.priceConverted = true;
   catalog.priceStats = stats;
   return stats;

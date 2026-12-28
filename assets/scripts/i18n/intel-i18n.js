@@ -792,6 +792,8 @@
 
   function intelLang() {
     const l = window.BIZDAVAR_I18N?.locale || document.documentElement.lang?.slice(0, 2) || 'fa';
+    // No Russian or Arabic overlay yet: show English, never Persian.
+    if (l === 'ru' || l === 'ar') return 'en';
     return l === 'tr' || l === 'en' ? l : 'fa';
   }
 

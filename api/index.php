@@ -277,7 +277,8 @@ if ($method === 'GET' && $uri === '/public/posts') {
     $stmt->execute();
     $rows = $stmt->fetchAll();
     $out = array_map(function ($r) use ($locale) {
-        $t = fn($k) => $r[$k . '_' . $locale] ?? $r[$k . '_fa'] ?? '';
+        // Posts have fa, tr and en columns; other locales read English before Persian.
+        $t = fn($k) => ($r[$k . '_' . $locale] ?? null) ?: ($locale !== 'fa' ? ($r[$k . '_en'] ?? null) : null) ?: ($r[$k . '_fa'] ?? '');
         return [
             'slug' => $r['slug'],
             'category' => $r['category'],
@@ -297,8 +298,10 @@ if ($method === 'GET' && $uri === '/public/faqs') {
     $stmt = $pdo->query('SELECT * FROM faqs WHERE is_published = 1 ORDER BY sort_order ASC, id ASC');
     $rows = $stmt->fetchAll();
     $out = array_map(function ($r) use ($locale) {
-        $q = $r['question_' . $locale] ?? $r['question_fa'];
-        $a = $r['answer_' . $locale] ?? $r['answer_fa'];
+        $col = !empty($r['question_' . $locale]) && !empty($r['answer_' . $locale]) ? $locale
+            : ($locale !== 'fa' && !empty($r['question_en']) && !empty($r['answer_en']) ? 'en' : 'fa');
+        $q = $r['question_' . $col];
+        $a = $r['answer_' . $col];
         return ['id' => (int)$r['id'], 'question' => $q, 'answer' => $a];
     }, $rows);
     Response::json(['ok' => true, 'faqs' => $out]);

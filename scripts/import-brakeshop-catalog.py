@@ -499,6 +499,8 @@ def main():
         if item.get("brand"):
             brand_counts[item["brand"]] += 1
         item.pop("_sku", None)
+        # Never publish the source price: with priceUsd it reveals the markup.
+        item.pop("priceTry", None)
 
     brands_out = []
     for bid, name, _keys in BRANDS:
@@ -519,7 +521,6 @@ def main():
 
     products.sort(key=lambda item: (not item.get("stock"), not item.get("img"), item.get("title") or ""))
     catalog = {
-        "fx": old_shell.get("fx") or {"tryPerUsd": TRY_PER_USD, "markup": MARKUP},
         "video": old_shell.get("video") or "/assets/video/porsche-997-gt3rs.mp4",
         "imageRoot": "/media/catalog/brakeshop/",
         "brands": brands_out,
