@@ -151,5 +151,10 @@
     if (window.BIZDAVAR_LOCALES.ar && window.BIZDAVAR_LOCALES.ar.portfolioMeta) {
       Object.assign(window.BIZDAVAR_LOCALES.ar.portfolioMeta, arNew);
     }
+    // Entries without a Russian or Arabic text fall back to English, never Persian.
+    for (const code of ['ru', 'ar']) {
+      const loc = window.BIZDAVAR_LOCALES[code];
+      if (loc) loc.portfolioMeta = { ...en, ...loc.portfolioMeta };
+    }
   }
 })();
