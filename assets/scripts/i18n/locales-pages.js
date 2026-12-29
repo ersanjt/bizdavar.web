@@ -457,7 +457,7 @@
         buy: { eyebrow: 'مسیر خرید', title: 'از انتخاب محصول تا ارسال — پنج مرحله', desc: 'مبلغ کالا جدا، هزینه پست جدا — هر دو قبل از پرداخت در پیش‌فاکتور می‌آید.' },
         quote: { eyebrow: 'راهنمای استعلام', title: 'سایز لباس یا کد کالا را بفرستید', desc: 'برای لباس، سایز و قد و وزن کافی است — پیش‌فاکتور زودتر آماده می‌شود.' },
         highlights: { eyebrow: 'محصولات پرتقاضا', title: 'از کلاه ایمنی تا بوت تورینگ', desc: 'قیمت روی کارت به دلار و برای تحویل در سراسر جهان است. اگر قیمت نباشد استعلام کنید.' },
-        catalog: { eyebrow: 'کاتالوگ کامل', title: 'تجهیزات موتورسیکلت', desc: '۳۸۷۶ محصول موتورسیکلت با عکس واقعی: کلاه، کاپشن، دستکش، شلوار، بوت و اینترکام.' },
+        catalog: { eyebrow: 'کاتالوگ کامل', title: 'تجهیزات موتورسیکلت', desc: '۳۶۲۶ محصول موتورسیکلت با عکس واقعی: کلاه، کاپشن، دستکش، شلوار، بوت و اینترکام.' },
         iran: { eyebrow: 'کاربرد', title: 'برای چه کسانی است؟', desc: 'فروشگاه موتور، موتورسوار شهری، آفرود و سفارش شخصی.', note: 'سایز ندارید؟ قد و وزن را در واتساپ بفرستید.' },
         supply: { eyebrow: 'تامین از بیزدوار', title: 'خدمات تامین فروشگاه موتور', desc: 'یک نقطه تماس فارسی برای کلاه، کاپشن، بوت و بقیه تجهیزات موتور.' },
         faq: { eyebrow: 'سوالات متداول', title: 'قیمت، پست و سایز', desc: 'پاسخ را پیدا نکردید؟ در واتساپ پیام بدهید.' }
@@ -694,7 +694,7 @@
         buy: { eyebrow: 'Satın alma yolu', title: 'Üründen sevkiyata — beş adım', desc: 'Ürün tutarı ayrı, kargo ayrı. İkisi de ödemeden önce proformada yazar.' },
         quote: { eyebrow: 'Teklif rehberi', title: 'Bedeninizi veya ürün kodunu gönderin', desc: 'Giyimde beden, boy ve kilo yeter — proforma daha çabuk çıkar.' },
         highlights: { eyebrow: 'Çok sorulanlar', title: 'Kasktan touring bota', desc: 'Karttaki fiyat ABD doları, uluslararası teslim. Fiyat yoksa teklif alın.' },
-        catalog: { eyebrow: 'Tam katalog', title: 'Motosiklet ekipmanı', desc: '3876 motosiklet ürünü, gerçek fotoğrafla: kask, mont, eldiven, pantolon, bot ve interkom.' },
+        catalog: { eyebrow: 'Tam katalog', title: 'Motosiklet ekipmanı', desc: '3626 motosiklet ürünü, gerçek fotoğrafla: kask, mont, eldiven, pantolon, bot ve interkom.' },
         iran: { eyebrow: 'Kullanım', title: 'Kimler için?', desc: 'Motosiklet dükkânı, şehir sürücüsü, off-road ve bireysel sipariş.', note: 'Bedeniniz yoksa boy ve kiloyu yazın.' },
         supply: { eyebrow: 'Bizdavar tedariki', title: 'Motosiklet tedarik hizmeti', desc: 'Kask, mont, bot ve diğer ekipman için tek iletişim hattı.' },
         faq: { eyebrow: 'SSS', title: 'Fiyat, kargo ve beden', desc: 'Cevabı bulamadınız mı? WhatsApp’tan yazın.' }
@@ -931,7 +931,7 @@
         buy: { eyebrow: 'Purchase path', title: 'From pick to dispatch — five steps', desc: 'Goods and postage are quoted separately. Both appear on the proforma before you pay.' },
         quote: { eyebrow: 'Quote guide', title: 'Send a clothing size or SKU', desc: 'For apparel, size, height and weight speed up the proforma.' },
         highlights: { eyebrow: 'High demand', title: 'From full-face helmets to touring boots', desc: 'Card prices are in US dollars, for worldwide delivery. No price means quote only.' },
-        catalog: { eyebrow: 'Full catalog', title: 'Motorcycle gear', desc: '3,876 motorcycle products with real photos: helmets, jackets, gloves, pants, boots and intercoms.' },
+        catalog: { eyebrow: 'Full catalog', title: 'Motorcycle gear', desc: '3,626 motorcycle products with real photos: helmets, jackets, gloves, pants, boots and intercoms.' },
         iran: { eyebrow: 'Use cases', title: 'Who is it for?', desc: 'Motorcycle shops, city riders, off-road and personal orders.', note: 'Missing a size? Send height and weight on WhatsApp.' },
         supply: { eyebrow: 'Supply by Bizdavar', title: 'Motorcycle supply services', desc: 'One contact for helmets, jackets, boots and the rest of the riding gear.' },
         faq: { eyebrow: 'FAQ', title: 'Price, postage and sizing', desc: 'No answer? Message us on WhatsApp.' }

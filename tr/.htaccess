@@ -1,6 +1,7 @@
 # Locale tree — extensionless URLs + fallback to shared /pages/*.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteRule ^(pages/motorcycle/bdv-am-[0-9]+)-[0-9a-f]{6}(?:\.html)?/?$ /tr/$1 [R=302,L]
 
   # pages/motorcycle/ is the SKU folder. Serve this locale's shop HTML.
   RewriteRule ^pages/motorcycle/?$ /tr/pages/motorcycle.html [END]

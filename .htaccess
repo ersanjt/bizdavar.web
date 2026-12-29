@@ -81,6 +81,10 @@ AddType 'text/html; charset=UTF-8' .html
 # ── Clean URLs + HTTPS (mod_rewrite) ───────────────────────────────────────
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # Mismatched shop variants (see scripts/tidy-shop-pages.js) go to their base product.
+  RewriteRule ^((?:(?:tr|en|ru|ar)/)?pages/motorcycle/bdv-am-[0-9]+)-[0-9a-f]{6}(?:\.html)?/?$ /$1 [R=302,L]
+
   RewriteBase /
 
   # Repository files that are not part of the site
