@@ -115,7 +115,7 @@
   if (!el) return;
 
   var BASE = '/assets/scripts/';
-  var ASSET_VER = '20261228a';
+  var ASSET_VER = '20261229b';
 
   // Inline page boots run before deferred chain scripts; queue until bootstrap.js.
   window.bizdavarPageInit = window.bizdavarPageInit || function (fn) {
@@ -160,10 +160,11 @@
   );
   var i18nPacks = [
     'i18n/locales-pages.js',
-    'i18n/locale-seo.js',
-    'i18n/locales-ru-ar.js',
-    'i18n/blue-print-i18n.js'
+    'i18n/locale-seo.js'
   ];
+  // Russian and Arabic share one large pack; switching language navigates, so other locales never need it.
+  if (loc === 'ru' || loc === 'ar') i18nPacks.push('i18n/locales-ru-ar.js');
+  i18nPacks.push('i18n/blue-print-i18n.js');
   if (isArticle) {
     i18nPacks.push('i18n/articles-body-i18n.js');
     if (loc === 'ru' || loc === 'ar') i18nPacks.push('i18n/articles-body-ru-ar.js');
