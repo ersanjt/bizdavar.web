@@ -1122,7 +1122,7 @@
 
       heroImageAlt: 'Teltonika Fleet Telematics — GPS trackers and fleet management',
 
-      description: 'Bizdavar Group supplies Teltonika Telematics trackers, sensors and fleet solutions for logistics, corporate fleets, assets and IoT projects in Iran and the region. Genuine hardware, TCT/FOTA configuration guidance, model selection consulting and international international logistics.',
+      description: 'Bizdavar Group supplies Teltonika Telematics trackers, sensors and fleet solutions for logistics, corporate fleets, assets and IoT projects for projects in the region. Genuine hardware, TCT/FOTA configuration guidance, model selection consulting and international international logistics.',
 
       heroStats: [
 
@@ -1550,7 +1550,7 @@
 
       officialUrl: 'https://www.prosense.com.tr/?lang=en',
 
-      description: 'Bizdavar Group supplies Prosense gas and flame detectors with SIL/M1/EN certification. Model selection consulting in Farsi (WhatsApp), transparent proforma and shipping coordination for projects in Iran and for Persian-speaking buyers abroad.',
+      description: 'Bizdavar Group supplies Prosense gas and flame detectors with SIL/M1/EN certification. Model selection consulting in Farsi (WhatsApp), transparent proforma and shipping coordination to permitted countries.',
 
       heroStats: [
 
@@ -1772,7 +1772,7 @@
 
       { q: 'How do I select gas type and model?', a: 'Send hazardous gas type (H2S, CH4, CO, LEL, etc.), install environment (Ex Zone 1/2), measurement range and signal output (4–20 mA, relay, HART) on Farsi WhatsApp. Our technical team recommends the suitable model.' },
 
-      { q: 'Can I inquire from outside Iran?', a: 'Yes — Farsi consulting and WhatsApp are available for Persian-speaking engineers and buyers worldwide. Delivery destination and shipping terms are set on the proforma.' },
+      { q: 'Which countries do you sell to?', a: 'We do not sell level sensors, gas detectors, instrumentation or GPS trackers to Iran or Russia, directly or through a third country. For other countries we ask for the destination and the end user before we quote.' },
 
       { q: 'What is the delivery time?', a: 'Typically 3 to 6 weeks depending on model, stock and destination. Exact lead time is stated on the proforma. For urgent projects, available alternatives are proposed.' },
 
@@ -2032,7 +2032,7 @@
 
       { q: 'Gaz tipi ve modeli nasıl seçilir?', a: 'Tehlikeli gaz tipini (H2S, CH4, CO, LEL vb.), montaj ortamını (Ex Zone 1/2), ölçüm aralığını ve sinyal çıkışını (4–20 mA, röle, HART) Farsça WhatsApp\'tan gönderin. Teknik ekibimiz uygun modeli önerir.' },
 
-      { q: 'İran dışından da talep edebilir miyim?', a: 'Evet — dünya genelinde Farsça konuşan mühendis ve alıcılar için Farsça danışmanlık ve WhatsApp aktiftir. Teslimat destinasyonu ve nakliye koşulları proformada belirtilir.' },
+      { q: 'Hangi ülkelere satış yapıyorsunuz?', a: 'Seviye sensörü, gaz dedektörü, enstrümantasyon ve GPS takip cihazlarını İran’a ve Rusya’ya satmıyoruz; ne doğrudan ne de üçüncü ülke üzerinden. Diğer ülkeler için teklif öncesinde varış ülkesini ve son kullanıcıyı soruyoruz.' },
 
       { q: 'Teslimat süresi ne kadar?', a: 'Genellikle modele, stoka ve destinasyona bağlı 3 ila 6 hafta. Kesin lead time proformada belirtilir. Acil projeler için mevcut alternatifler önerilir.' },
 
@@ -2300,7 +2300,7 @@
     faq: [
       { q: 'هل منتج Prosense أصلي؟', a: 'نعم — يُورَّد فقط منتجات Prosense أصلية من تركيا. كل طلب يتضمن مواصفات فنية وأرقاماً تسلسلية والشهادات ذات الصلة (SIL وM1 وEN وغيرها).' },
       { q: 'كيف أختار نوع الغاز والموديل؟', a: 'أرسل نوع الغاز الخطِر (H2S، CH4، CO، LEL…) وبيئة التركيب (Ex Zone 1/2) ومدى القياس ومخرج الإشارة (4–20 mA، ريليه، HART) عبر واتساب. فريقنا الفني يقترح الموديل المناسب.' },
-      { q: 'هل يمكن الاستعلام من خارج إيران؟', a: 'نعم — الاستشارة وواتساب متاحان للمهندسين والمشترين حول العالم. وجهة التسليم وشروط الشحن تُضبط في الفاتورة المبدئية.' },
+      { q: 'إلى أي بلدان تبيعون؟', a: 'لا نبيع حساسات المستوى وكواشف الغاز وأجهزة القياس وأجهزة تتبع GPS إلى إيران أو روسيا، لا مباشرة ولا عبر بلد ثالث. للبلدان الأخرى نسأل عن بلد الوجهة والمستخدم النهائي قبل عرض السعر.' },
       { q: 'ما مدة التسليم؟', a: 'عادة 3 إلى 6 أسابيع حسب الموديل والمخزون والوجهة. المدة الدقيقة تُذكر في الفاتورة. للمشاريع العاجلة نقترح بدائل متاحة.' },
       { q: 'هل أحتاج شهادة SIL لمشروعي؟', a: 'لمشاريع سلامة العملية (SIS) تناسب سلسلة PQ بشهادة SIL2. صف نوع مشروعك لنوصي بالموديل ومستوى الشهادة الصحيح.' },
       { q: 'هل SafeVader كاشف SIL أو مقاوم للانفجار؟', a: 'لا. SafeVader للمناطق الآمنة الداخلية (مختبرات ومستشفيات وHVAC وغازات تبريد وغرف هيدروجين) مع LCD و4–20 mA وModbus وريليه. لمناطق Ex Zone 1/2 ومشاريع SIS استخدم سلسلة PQ.' },
@@ -2314,7 +2314,7 @@
 
     brand: {
 
-      heroEyebrow: 'Official VEGA supply for industrial projects in Iran and the region',
+      heroEyebrow: 'Official VEGA supply for projects in the region',
 
       heroHeadline: 'VEGA sensors — genuine supply with technical consulting',
 
@@ -2322,7 +2322,7 @@
 
       tagline: 'Level and pressure instrumentation for the process industry',
 
-      description: 'Bizdavar Group supplies VEGA level and pressure sensors for projects in Iran and the region. Genuine products from official channels, technical consulting, transparent proforma and international logistics to delivery.',
+      description: 'Bizdavar Group supplies VEGA level and pressure sensors for projects in the region. Genuine products from official channels, technical consulting, transparent proforma and international logistics to delivery.',
 
       founded: '65+ years of experience',
 
@@ -2406,7 +2406,7 @@
 
       { q: 'What if I do not know the exact model?', a: 'Describe process conditions: medium, temperature, pressure, tank size, connection type (flange/thread) and required output (4–20 mA, relay, etc.). Our technical team recommends the suitable model.' },
 
-      { q: 'Do you also supply projects outside Iran?', a: 'Yes — Persian-speaking buyers in Turkey, the UAE and other countries can request a quote. Logistics and proforma are set to the project destination.' },
+      { q: 'Which countries do you sell to?', a: 'We do not sell level sensors, gas detectors, instrumentation or GPS trackers to Iran or Russia, directly or through a third country. For other countries we ask for the destination and the end user before we quote.' },
 
       { q: 'How does warranty and after-sales service work?', a: 'Manufacturer VEGA warranty applies to genuine products. In case of technical defect, replacement or service centre coordination is handled through Bizdavar.' },
 
@@ -2589,7 +2589,7 @@
 
     brand: {
 
-      heroEyebrow: 'İran ve bölge endüstriyel projeleri için resmi VEGA tedariki',
+      heroEyebrow: 'Bölgedeki endüstriyel projeler için resmi VEGA tedariki',
 
       heroHeadline: 'VEGA sensörleri — orijinal tedarik ve teknik danışmanlık',
 
@@ -2597,7 +2597,7 @@
 
       tagline: 'Proses endüstrisi için seviye ve basınç enstrümantasyonu',
 
-      description: 'Bizdavar Group; İran ve bölgedeki projeler için VEGA seviye ve basınç sensörü tedarik eder. Resmi kanallardan orijinal ürün, teknik danışmanlık, şeffaf proforma ve uluslararası lojistik ile teslimat.',
+      description: 'Bizdavar Group; Bölgedeki endüstriyel projeler için VEGA seviye ve basınç sensörü tedarik eder. Resmi kanallardan orijinal ürün, teknik danışmanlık, şeffaf proforma ve uluslararası lojistik ile teslimat.',
 
       founded: '65+ yıl deneyim',
 
@@ -2681,7 +2681,7 @@
 
       { q: 'Tam modeli bilmiyorsam ne yapmalıyım?', a: 'Proses koşullarını belirtin: ortam, sıcaklık, basınç, tank boyutu, bağlantı tipi (flanş/dişli) ve gerekli çıkış (4–20 mA, röle vb.). Teknik ekibimiz uygun modeli önerir.' },
 
-      { q: 'İran dışındaki projeler için de tedarik yapıyor musunuz?', a: 'Evet — Türkiye, BAE ve diğer ülkelerdeki Farsça konuşan alıcılar da teklif alabilir. Lojistik ve proforma proje destinasyonuna göre ayarlanır.' },
+      { q: 'Hangi ülkelere satış yapıyorsunuz?', a: 'Seviye sensörü, gaz dedektörü, enstrümantasyon ve GPS takip cihazlarını İran’a ve Rusya’ya satmıyoruz; ne doğrudan ne de üçüncü ülke üzerinden. Diğer ülkeler için teklif öncesinde varış ülkesini ve son kullanıcıyı soruyoruz.' },
 
       { q: 'Garanti ve satış sonrası hizmet nasıl işler?', a: 'Orijinal ürünlerde VEGA üretici garantisi geçerlidir. Teknik arıza durumunda değişim veya servis merkezi koordinasyonu Bizdavar üzerinden yapılır.' },
 
@@ -2906,7 +2906,7 @@
       { q: 'Продукция VEGA оригинальная?', a: 'Поставляются только оригинальные изделия VEGA из официальных каналов. Каждый заказ определяется order code с оригинальным datasheet и техданными.' },
       { q: 'Какой срок поставки?', a: 'Обычно 4–8 недель в зависимости от модели и наличия на европейском складе. Точный срок указывается в проформе. Для срочных проектов предлагаем альтернативы.' },
       { q: 'Что если точная модель неизвестна?', a: 'Опишите условия: среда, температура, давление, размер ёмкости, тип присоединения (фланец/резьба) и требуемый выход (4–20 мА, реле и т.д.). Команда подберёт подходящую модель.' },
-      { q: 'Поставляете ли за пределы Ирана?', a: 'Да — покупатели в Турции, ОАЭ и других странах могут запросить цену. Логистика и проформа оформляются под пункт назначения проекта.' },
+      { q: 'В какие страны вы продаёте?', a: 'Мы не продаём датчики уровня, газовые детекторы, КИП и GPS-трекеры в Иран и Россию — ни напрямую, ни через третьи страны. Для других стран перед расчётом мы спрашиваем страну назначения и конечного пользователя.' },
       { q: 'Как работает гарантия и сервис?', a: 'Действует гарантия производителя VEGA на оригинальные изделия. При дефекте замена или координация с сервисным центром — через Bizdavar.' },
       { q: 'Можно заказать ЗИП и аксессуары?', a: 'Да — фланцы, гайки крепления, дисплеи, кабели и запасные части VEGA. Пришлите код детали или серийный номер прибора.' },
       { q: 'Как происходит оплата?', a: 'Аванс для регистрации заказа и расчёт до отгрузки — детали в проформе. Международные способы оплаты согласуются с финансами Bizdavar.' },
@@ -3056,7 +3056,7 @@
       { q: 'هل منتج VEGA أصلي؟', a: 'يُورَّد فقط منتجات VEGA أصلية من قنوات رسمية. كل طلب يُحدَّد برمز طلب مع datasheet ومواصفات فنية أصلية.' },
       { q: 'ما مدة التسليم؟', a: 'عادة 4 إلى 8 أسابيع حسب الموديل ومخزون المستودع الأوروبي. المدة الدقيقة تُذكر في الفاتورة المبدئية. للمشاريع العاجلة نقترح بدائل.' },
       { q: 'ماذا لو لم أعرف الموديل الدقيق؟', a: 'صف ظروف العملية: الوسط، الحرارة، الضغط، حجم الخزان، نوع الوصلة (فلنجة/سن) والمخرج المطلوب (4–20 mA، ريليه…). فريقنا الفني يقترح الموديل المناسب.' },
-      { q: 'هل تورّدون خارج إيران؟', a: 'نعم — يمكن للمشترين في تركيا والإمارات ودول أخرى طلب عرض سعر. اللوجستيات والفاتورة تُضبط حسب وجهة المشروع.' },
+      { q: 'إلى أي بلدان تبيعون؟', a: 'لا نبيع حساسات المستوى وكواشف الغاز وأجهزة القياس وأجهزة تتبع GPS إلى إيران أو روسيا، لا مباشرة ولا عبر بلد ثالث. للبلدان الأخرى نسأل عن بلد الوجهة والمستخدم النهائي قبل عرض السعر.' },
       { q: 'كيف تعمل الضمان وخدمة ما بعد البيع؟', a: 'يسري ضمان الشركة المصنعة VEGA على المنتجات الأصلية. عند عيب فني يتم التنسيق للاستبدال أو مركز الخدمة عبر Bizdavar.' },
       { q: 'هل يمكن توريد قطع غيار وملحقات؟', a: 'نعم — فلنجات وصواميل تثبيت وشاشات وكابلات وقطع VEGA. أرسل رمز القطعة أو الرقم التسلسلي للجهاز.' },
       { q: 'كيف تتم الدفع؟', a: 'دفعة مقدمة لتسجيل الطلب والتسوية قبل الشحن — التفاصيل في الفاتورة المبدئية. طرق الدفع الدولية تُنسَّق مع مالية Bizdavar.' },
@@ -3736,7 +3736,7 @@
       { title: 'Sensör seçim danışmanlığı', desc: 'Palet, titreşim, kapasitif veya radar — UWT dökümanına göre' },
       { title: 'Mevcut model değişimi', desc: 'Proses bağlantısı, sonda boyu ve sinyal çıkışını eşleştirme' },
       { title: 'Resmi proforma', desc: 'Fiyat, lead time ve sevkiyat şartları tek belgede' },
-      { title: 'İran’a lojistik', desc: 'UWT fabrikasından saha teslimine' },
+      { title: 'Uluslararası lojistik', desc: 'UWT fabrikasından saha teslimine' },
       { title: 'Çok dilli destek', desc: 'info@bizdavar.com ve WhatsApp — tek iletişim' }
     ],
     faq: [
@@ -3744,7 +3744,7 @@
       { q: 'Rotonivo mu Vibranivo mu?', a: 'Rotonivo dökme katı ve yüksek sıcaklık için döner palettir. Vibranivo hafif toz ve gıda için titreşim çatalı/çubuğudur. Malzemeyi gönderin, seriyi önerelim.' },
       { q: 'NivoRadar ile VEGAPULS farkı?', a: 'İkisi de temassız radardır. UWT dökme katı ve siloya odaklanır; VEGA sıvı ve basınçta da güçlüdür. Bizdavar her ikisini tedarik eder — tank şartlarını gönderin.' },
       { q: 'Ex ve SIL sertifikası var mı?', a: 'UWT serileri ATEX, IECEx ve bir kısmı SIL 2 ile sunulur. Zone ve SIL ihtiyacını sorguda yazın.' },
-      { q: 'İran teslim süresi?', a: 'Modele ve stoğa göre genelde 3–8 hafta. Net süre proformada.' },
+      { q: 'Teslim süresi nedir?', a: 'Modele ve stoğa göre genelde 3–8 hafta. Net süre proformada.' },
       { q: 'Sıvılar için de var mı?', a: 'Evet — NivoRadar sıvı serisi, NivoGuide TDR, Vibranivo VN 7 sıvı çatalı ve kapasitif şalterler.' },
       { q: 'Solido 500-LAA 24V fiyatı nedir?', a: 'Solido® 500-LAA 24V satış fiyatı 285 €’dur. Teslim süresi ve nakliye resmi proformada ayrıca belirtilir.' },
       { q: 'ELS-R1 230 VAC fiyatı nedir?', a: 'UWT ELS-R1 230 VAC satış fiyatı 180 €’dur. Teslim süresi ve nakliye resmi proformada ayrıca belirtilir.' }

@@ -1681,6 +1681,10 @@ function secondaryLabel(a, lang) {
   return CTA[loc]?.secondary || CTA.fa.secondary;
 }
 
+// Retired Dec 2026: sensors, gas detectors and trackers are not sold to Iran or Russia. Never regenerate these.
+const RETIRED = new Set(['vega-supply-iran', 'buy-vegapuls-iran', 'vega-quote-iran', 'buy-prosense-iran', 'buy-teltonika-iran', 'industrial-trade-iran']);
+for (let i = ARTICLES.length - 1; i >= 0; i -= 1) if (RETIRED.has(ARTICLES[i].slug)) ARTICLES.splice(i, 1);
+
 module.exports = {
   ARTICLES,
   esc,

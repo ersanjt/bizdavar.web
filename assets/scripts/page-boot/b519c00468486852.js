@@ -22,7 +22,7 @@ bizdavarPageInit(function () {
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
             { title: "Каталог Prosense", url: "prosense", desc: "Детекторы и SIL" },
-            { title: "Гид VEGA", url: "vega-supply-iran", desc: "Датчики уровня" },
+            { title: "Гид VEGA", url: "../vega", desc: "Датчики уровня" },
             { title: "Контакт B2B", url: "contact?product=Prosense", desc: "Проформа" }
           ]);
       setupWhatsappLinks();

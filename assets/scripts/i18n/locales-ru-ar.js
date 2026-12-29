@@ -176,7 +176,7 @@
       crumb: 'Блог',
       seoTitle: 'Блог Bizdavar | веб-дизайн, маркетинг и промышленные гайды',
       seoDescription: 'Английские сайты со счётом USD/EUR, кампании Google/Meta, SEO и оригинальные VEGA и Prosense по всему миру — плюс бесплатные тест скорости, ссылки WhatsApp и UTM.',
-      seoKeywords: 'блог Bizdavar, веб-дизайн США, цифровой маркетинг ЕС, Fast Web Studio, VEGA Иран, бесплатные инструменты'
+      seoKeywords: 'блог Bizdavar, веб-дизайн США, цифровой маркетинг ЕС, Fast Web Studio, VEGA, бесплатные инструменты'
     },
     privacy: {
       crumb: 'Конфиденциальность',
@@ -376,12 +376,6 @@
       seoDescription: 'Профиль Bizdavar Group: основатель Ersan Jahed Tabrizi, 100+ проектов, финтех, веб-дизайн и поставки VEGA/Prosense в 11 странах.',
       seoKeywords: 'Bizdavar Group, история, Ersan Jahed Tabrizi'
     },
-    articleVegaSupplyIran: {
-      crumb: 'Поставка VEGA по всему миру',
-      seoTitle: 'Поставка датчиков VEGA по всему миру международно | Bizdavar',
-      seoDescription: 'Как закупить оригинальные датчики VEGA для проектов по всему миру — консультация, проформа и международная логистика Bizdavar.',
-      seoKeywords: 'купить VEGA Иран, поставка VEGA, VEGAPULS, Bizdavar Стамбул'
-    },
     articleMultilingualWeb: {
       crumb: 'Многоязычный сайт',
       seoTitle: 'Многоязычные сайты по всему миру | Bizdavar',
@@ -433,7 +427,7 @@
     contact: {
       crumb: 'اتصل بنا',
       seoTitle: 'عرض موقع USD/EUR أو توريد إيران | Bizdavar',
-      seoDescription: 'عرض موقع وإعلانات إنجليزية — Zoom/Meet وفاتورة USD أو EUR. VEGA وProsense وGamak لإيران ما زالت عبر واتساب.',
+      seoDescription: 'عرض موقع وإعلانات إنجليزية — Zoom/Meet وفاتورة USD أو EUR. VEGA وProsense وGamak ما زالت عبر واتساب.',
       seoKeywords: 'عرض موقع USD, فاتورة EUR, تصميم مواقع أمريكا, استعلام VEGA, بيزدوار'
     },
     autoMoto: {
@@ -498,7 +492,7 @@
     vega: {
       crumb: 'منتجات VEGA',
       seoTitle: 'شراء حساسات VEGA | عرض VEGAPULS',
-      seoDescription: 'VEGAPULS 6X وVEGAPULS C 11 وVEGABAR 39 وVEGAPOINT أصلية إلى مشروعك في إيران. رمز طلب دقيق وفاتورة مبدئية واستشارة عبر واتساب.',
+      seoDescription: 'VEGAPULS 6X وVEGAPULS C 11 وVEGABAR 39 وVEGAPOINT أصلية مع لوجستيات دولية. رمز طلب دقيق وفاتورة مبدئية واستشارة عبر واتساب.',
       seoKeywords: 'شراء VEGA, VEGAPULS 6X, VEGAPULS C 11, VEGAPULS C 23, VEGAPULS 11, VEGAPULS 21, VEGAPULS 31, VEGABAR 39, VEGASWING 51, VEGAPOINT, حساس مستوى, Bizdavar'
     },
     uwt: {
@@ -534,8 +528,8 @@
     blog: {
       crumb: 'المدونة',
       seoTitle: 'مدونة Bizdavar | تصميم مواقع وتسويق وأدلة صناعية',
-      seoDescription: 'مواقع إنجليزية بفاتورة USD/EUR وحملات Google/Meta وSEO وتوريد VEGA وProsense الأصلي لإيران — مع أدوات مجانية لاختبار السرعة وروابط واتساب وUTM.',
-      seoKeywords: 'مدونة Bizdavar, تصميم مواقع أمريكا, تسويق رقمي أوروبا, Fast Web Studio, VEGA إيران, أدوات مجانية'
+      seoDescription: 'مواقع إنجليزية بفاتورة USD/EUR وحملات Google/Meta وSEO وتوريد VEGA وProsense الأصلي — مع أدوات مجانية لاختبار السرعة وروابط واتساب وUTM.',
+      seoKeywords: 'مدونة Bizdavar, تصميم مواقع أمريكا, تسويق رقمي أوروبا, Fast Web Studio, VEGA, أدوات مجانية'
     },
     privacy: {
       crumb: 'الخصوصية',
@@ -734,12 +728,6 @@
       seoTitle: 'ما هي Bizdavar Group؟ — التاريخ والفريق و١١ دولة | دليل كامل',
       seoDescription: 'ملف Bizdavar Group: المؤسس Ersan Jahed Tabrizi، أكثر من ١٠٠ مشروع، fintech وتصميم ويب وتوريد VEGA/Prosense في ١١ دولة.',
       seoKeywords: 'Bizdavar Group, التاريخ, Ersan Jahed Tabrizi'
-    },
-    articleVegaSupplyIran: {
-      crumb: 'توريد VEGA لإيران',
-      seoTitle: 'توريد حساسات VEGA إلى كل الدول دوليًا | Bizdavar',
-      seoDescription: 'كيف تشتري حساسات VEGA الأصلية لمشاريع في كل الدول — استشارة وفاتورة مبدئية ولوجستيات من مكتب Bizdavar في إسطنبول.',
-      seoKeywords: 'شراء VEGA إيران, توريد VEGA, VEGAPULS, Bizdavar إسطنبول'
     },
     articleMultilingualWeb: {
       crumb: 'موقع متعدد اللغات',
@@ -1042,7 +1030,7 @@
     fastBtn: 'عرض الباقات',
     aboutTag: 'من نحن',
     aboutTitle: 'Bizdavar Group — شريك نمو أعمالك',
-    aboutP1: 'معظم عملائنا في إيران يشترون التوريد الصناعي: VEGA وProsense وLiqui Moly. إلى جانبه نبني المواقع والتسويق وبرمجيات مثل FXGuard.',
+    aboutP1: 'قسم التجارة لدينا يورّد: VEGA وProsense وLiqui Moly. إلى جانبه نبني المواقع والتسويق وبرمجيات مثل FXGuard.',
     aboutP2: 'البنية الرقمية والنطاقات وSSL والأمان جزء من خدماتنا أيضاً — استضافة ونطاقات دولية عبر <a href="https://netinode.net/" class="service-card__link" target="_blank" rel="noopener noreferrer">Netinode</a>.',
     aboutHeroImage: 'assets/images/content/home-about.webp',
     aboutHeroAlt: 'حساسات صناعية ولوحة رقمية على مكتب عمل بيزدوار',
@@ -2311,11 +2299,8 @@
         { title: 'Реклама США/ЕС', url: '/pages/articles/digital-marketing-us-eu', desc: 'Google, Meta, LinkedIn' },
         { title: 'Fast Studio', url: '/pages/fast', desc: 'Сайт за 5 дней' },
         { title: 'Услуги', url: '/pages/services', desc: 'Веб, реклама и приложения' },
-        { title: 'Купить VEGAPULS', url: '/pages/articles/buy-vegapuls-iran', desc: 'Датчик уровня по всему миру' },
         { title: 'Каталог VEGA', url: '/pages/vega', desc: 'Датчики уровня и давления' },
-        { title: 'Купить Prosense', url: '/pages/articles/buy-prosense-iran', desc: 'Газоанализаторы' },
         { title: 'Teltonika', url: '/pages/teltonika', desc: 'FMB920 от $29' },
-        { title: 'Промышленная торговля', url: '/pages/articles/industrial-trade-iran', desc: 'Все бренды' },
         { title: 'Контакты', url: '/pages/contact', desc: 'Запрос в WhatsApp' }
       ]
     },
@@ -2376,7 +2361,7 @@
       btn: 'Запросить консультацию',
       btnWa: 'WhatsApp'
     },
-    geoText: 'Статьи для бизнеса Ирана и Турции — цифровой маркетинг, SEO, многоязычный веб и поставки VEGA.',
+    geoText: 'Статьи для бизнеса — цифровой маркетинг, SEO, многоязычный веб и поставки VEGA.',
     related: [
       { title: 'Веб США/ЕС', desc: 'От $99 / счёт EUR', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
       { title: 'Ads США/ЕС', desc: 'Google, Meta, LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
@@ -2926,7 +2911,7 @@
     hero: {
       tag: 'مدونة متخصصة',
       title: 'تصميم المواقع والنمو الرقمي والتوريد الصناعي',
-      desc: 'أدلة من مشاريع حقيقية: مواقع إنجليزية بفاتورة USD أو EUR، حملات Google وMeta وLinkedIn، وSEO، وتوريد VEGA وProsense وTeltonika الأصلية لإيران — مع أدوات مجانية لتطبيق النصائح فوراً.',
+      desc: 'أدلة من مشاريع حقيقية: مواقع إنجليزية بفاتورة USD أو EUR، حملات Google وMeta وLinkedIn، وSEO، وتوريد VEGA وProsense وTeltonika الأصلية — مع أدوات مجانية لتطبيق النصائح فوراً.',
       ctaArticles: 'عرض المقالات',
       ctaTopics: 'المواضيع',
       ctaTools: 'أدوات مجانية',
@@ -2975,11 +2960,8 @@
         { title: 'إعلانات أمريكا/أوروبا', url: '/pages/articles/digital-marketing-us-eu', desc: 'Google وMeta وLinkedIn' },
         { title: 'Fast Studio', url: '/pages/fast', desc: 'موقع خلال ٥ أيام' },
         { title: 'الخدمات', url: '/pages/services', desc: 'ويب وإعلانات وتطبيقات' },
-        { title: 'شراء VEGAPULS', url: '/pages/articles/buy-vegapuls-iran', desc: 'حساس مستوى لإيران' },
         { title: 'كتالوج VEGA', url: '/pages/vega', desc: 'حساسات مستوى وضغط' },
-        { title: 'شراء Prosense', url: '/pages/articles/buy-prosense-iran', desc: 'كواشف غاز' },
         { title: 'Teltonika', url: '/pages/teltonika', desc: 'FMB920 من ٢٩$' },
-        { title: 'التجارة الصناعية', url: '/pages/articles/industrial-trade-iran', desc: 'كل العلامات' },
         { title: 'اتصال', url: '/pages/contact', desc: 'استفسار عبر واتساب' }
       ]
     },
@@ -3040,7 +3022,7 @@
       btn: 'طلب استشارة',
       btnWa: 'واتساب'
     },
-    geoText: 'مقالات متخصصة لأعمال إيران وتركيا — تسويق رقمي وSEO وتصميم مواقع متعدد اللغات وتوريد VEGA.',
+    geoText: 'مقالات متخصصة للأعمال — تسويق رقمي وSEO وتصميم مواقع متعدد اللغات وتوريد VEGA.',
     related: [
       { title: 'مواقع أمريكا/أوروبا', desc: 'من ٩٩$ / فاتورة يورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
       { title: 'إعلانات أمريكا/أوروبا', desc: 'Google وMeta وLinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
@@ -3241,15 +3223,9 @@
     const order = [
       'website-design-us-eu',
       'digital-marketing-us-eu',
-      'buy-vegapuls-iran',
-      'vega-quote-iran',
-      'buy-prosense-iran',
-      'industrial-trade-iran',
-      'buy-teltonika-iran',
       'buy-gamak-iran',
       'buy-digi-system-iran',
       'buy-teraoka-iran',
-      'vega-supply-iran',
       'multilingual-web-iran-turkey',
       'what-is-digital-marketing',
       'digital-marketing',

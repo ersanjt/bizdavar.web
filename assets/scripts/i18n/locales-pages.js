@@ -298,16 +298,13 @@
           items: [
             { title: 'ابزارهای رایگان', url: '/pages/tools', desc: '۷ ابزار بدون ثبت‌نام' },
             { title: 'تست سرعت سایت', url: '/pages/website-speed-test', desc: 'PageSpeed و Core Web Vitals' },
-            { title: 'خرید VEGAPULS', url: '/pages/articles/buy-vegapuls-iran', desc: 'سنسور سطح ایران' },
             { title: 'کاتالوگ VEGA', url: '/pages/vega', desc: 'سنسور سطح و فشار' },
-            { title: 'خرید Prosense', url: '/pages/articles/buy-prosense-iran', desc: 'دتکتور گاز' },
             { title: 'Prosense', url: '/pages/prosense', desc: 'PQ و SafeVader' },
             { title: 'Teltonika', url: '/pages/teltonika', desc: 'FMB920 از ۲۹ دلار' },
             { title: 'Gamak', url: '/pages/articles/buy-gamak-iran', desc: 'الکتروموتور صنعتی' },
             { title: 'Digi', url: '/pages/articles/buy-digi-system-iran', desc: 'ترازو و POS' },
             { title: 'Teraoka', url: '/pages/articles/buy-teraoka-iran', desc: 'ترازو ژاپن' },
             { title: 'Liqui Moly', url: '/pages/liqui-moly', desc: 'روغن و افزودنی' },
-            { title: 'بازرگانی صنعتی', url: '/pages/articles/industrial-trade-iran', desc: 'همه برندها' },
             { title: 'خدمات دیجیتال', url: '/pages/services', desc: 'سئو، SMM و کمپین' },
             { title: 'محصولات', url: '/pages/products#supply', desc: 'کاتالوگ تامین' },
             { title: 'تماس', url: '/pages/contact', desc: 'استعلام واتساپ' }
@@ -350,7 +347,7 @@
           btn: 'درخواست مشاوره',
           btnWa: 'واتساپ فارسی'
         },
-        geoText: 'مقالات تخصصی برای کسب‌وکارهای ایران و ترکیه — بازاریابی دیجیتال، سئو، طراحی وب چندزبانه و تامین تجهیزات صنعتی VEGA.',
+        geoText: 'مقالات تخصصی برای کسب‌وکارها — بازاریابی دیجیتال، سئو، طراحی وب چندزبانه و تامین تجهیزات صنعتی VEGA.',
         related: [
           { title: 'طراحی سایت US/EU', desc: 'از ۹۹ دلار / فاکتور یورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
           { title: 'Ads آمریکا و اروپا', desc: 'Google، Meta، LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
@@ -403,23 +400,23 @@
         trust: { eyebrow: 'چرا از بیزدوار بخرید؟', title: 'تامین مطمئن VEGA برای واحد فنی و خرید شما', desc: 'ما فقط کاتالوگ نشان نمی‌دهیم — همراه شما از انتخاب مدل تا تحویل در سراسر جهان هستیم.' },
         buy: { eyebrow: 'مسیر خرید', title: 'از استعلام تا تحویل — ۵ مرحله شفاف', desc: 'بدون پیچیدگی — هر مرحله را می‌دانید و در هر قدم در ارتباط هستید.' },
         quote: { eyebrow: 'راهنمای استعلام', title: 'استعلام دقیق‌تر = پیشنهاد سریع‌تر', desc: 'چک‌لیست زیر را در واتساپ یا فرم تماس بفرستید — حتی اگر فقط بخشی را بدانید.' },
-        products: { eyebrow: 'کاتالوگ محصولات', title: 'محصولات پرتقاضا برای پروژه‌های ایرانی', desc: 'برای استعلام قیمت هر محصول — دکمه «درخواست استعلام» را بزنید. مشاوره فنی رایگان است.' },
-        iran: { eyebrow: 'کاربرد در ایران', title: 'VEGA در صنایع رایج ایران', desc: 'اگر صنعت شما در لیست نیست — شرایط فرآیند را بفرستید، مدل مناسب را پیشنهاد می‌دهیم.' },
+        products: { eyebrow: 'کاتالوگ محصولات', title: 'محصولات پرتقاضا برای پروژه‌ها', desc: 'برای استعلام قیمت هر محصول — دکمه «درخواست استعلام» را بزنید. مشاوره فنی رایگان است.' },
+        iran: { eyebrow: 'کاربرد در صنایع', title: 'VEGA در صنایع', desc: 'اگر صنعت شما در لیست نیست — شرایط فرآیند را بفرستید، مدل مناسب را پیشنهاد می‌دهیم.' },
         value: { eyebrow: 'مزیت‌های برند', title: 'چرا VEGA انتخاب مهندسان است؟', desc: 'بیش از ۶۵ سال نوآوری آلمان — هر سال بیش از ۵۰۰ هزار سنسور VEGA در جهان نصب می‌شود.' },
         principles: { eyebrow: 'اصول اندازه‌گیری', title: 'روش‌های اندازه‌گیری VEGA', desc: 'انتخاب اصل اندازه‌گیری مناسب — ما بر اساس شرایط شما بهترین را پیشنهاد می‌دهیم.' },
         industries: { eyebrow: 'صنایع جهانی', title: 'راهکار VEGA برای صنایع مختلف', desc: '۱۵+ صنعت — از شیمیایی تا انرژی و محیط‌زیست' },
         supply: { eyebrow: 'تامین از بیزدوار', title: 'خدمات تامین VEGA توسط بیزدوار گروپ', desc: 'شریک تامین شما — نه فقط فروشنده' },
-        faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج خریداران ایرانی', desc: 'پاسخ سوال خود را پیدا نکردید؟ مستقیم با ما در تماس باشید.' }
+        faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج خریداران', desc: 'پاسخ سوال خود را پیدا نکردید؟ مستقیم با ما در تماس باشید.' }
       }, officialNote: 'اطلاعات فنی محصولات بر اساس <a href="https://www.vega.com/en-ae" target="_blank" rel="noopener noreferrer">وبسایت رسمی VEGA</a> است. برای استعلام قیمت، کد سفارش و تامین — <a href="contact">با بیزدوار تماس بگیرید</a>.', cta: { title: 'آماده استعلام قیمت VEGA هستید؟', desc: 'نام محصول یا شرایط فرآیند را بفرستید — مشاوره فنی رایگان و پیش‌فاکتور شفاف', btnForm: 'فرم استعلام', btnServices: 'کاتالوگ محصولات' }, sticky: { label: 'استعلام VEGA', hint: 'مشاوره فنی فارسی · پاسخ سریع'       }, geoText: 'تامین اصل سنسور VEGA برای همه کشورها — مشاوره فنی چندزبانه، پیش‌فاکتور شفاف و لجستیک تا پروژه صنعتی.', related: [{ title: 'محصولات Prosense', desc: 'دتکتور گاز و شعله' }, { title: 'کاتالوگ محصولات', desc: 'برندهای تامین' }, { title: 'تماس و استعلام', desc: 'مشاوره رایگان' }] },
       uwtPage: { sections: {
         trust: { eyebrow: 'چرا از بیزدوار بخرید؟', title: 'تامین مطمئن UWT برای واحد فنی و خرید شما', desc: 'ما فقط کاتالوگ نشان نمی‌دهیم — همراه شما از انتخاب سوئیچ یا رادار تا تحویل در سراسر جهان هستیم.' },
         buy: { eyebrow: 'مسیر خرید', title: 'از استعلام تا تحویل — ۵ مرحله شفاف', desc: 'بدون پیچیدگی — هر مرحله را می‌دانید و در هر قدم در ارتباط هستید.' },
-        highlights: { eyebrow: 'محصولات پرتقاضا', title: 'سری‌های شاخص UWT برای پروژه‌های ایرانی', desc: 'Rotonivo · Vibranivo · NivoRadar · NivoGuide — برای استعلام هر سری دکمه «درخواست استعلام» را بزنید.' },
+        highlights: { eyebrow: 'محصولات پرتقاضا', title: 'سری‌های شاخص UWT برای پروژه‌ها', desc: 'Rotonivo · Vibranivo · NivoRadar · NivoGuide — برای استعلام هر سری دکمه «درخواست استعلام» را بزنید.' },
         catalog: { eyebrow: 'کاتالوگ کامل', title: 'کاتالوگ اندازه‌گیری سطح UWT', desc: 'سوئیچ سطح، رادار بدون تماس، رادار هدایت‌شده و نمایش محلی' },
-        iran: { eyebrow: 'کاربرد در ایران', title: 'UWT در صنایع رایج ایران', desc: 'اگر صنعت شما در لیست نیست — نوع ماده و ارتفاع سیلو را بفرستید، مدل مناسب را پیشنهاد می‌دهیم.' },
+        iran: { eyebrow: 'کاربرد در صنایع', title: 'UWT در صنایع', desc: 'اگر صنعت شما در لیست نیست — نوع ماده و ارتفاع سیلو را بفرستید، مدل مناسب را پیشنهاد می‌دهیم.' },
         industries: { eyebrow: 'صنایع جهانی', title: 'کاربرد در صنایع مختلف', desc: 'سنسور سطح UWT برای جامدات فله و مایعات' },
         supply: { eyebrow: 'تامین از بیزدوار', title: 'خدمات تامین UWT', desc: 'شریک تامین شما — نه فقط فروشنده' },
-        faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج خریداران ایرانی', desc: 'پاسخ سوال خود را پیدا نکردید؟ مستقیم با ما در تماس باشید.' }
+        faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج خریداران', desc: 'پاسخ سوال خود را پیدا نکردید؟ مستقیم با ما در تماس باشید.' }
       }, officialNote: 'اطلاعات فنی بر اساس <a href="https://www.uwtgroup.com/en/" target="_blank" rel="noopener noreferrer">وبسایت رسمی UWT</a> است. برای استعلام — <a href="contact">با بیزدوار تماس بگیرید</a> · <a href="vega">VEGA</a> · <a href="prosense">Prosense</a>', cta: { title: 'آماده استعلام قیمت UWT هستید؟', desc: 'نوع ماده، ارتفاع سیلو و نقطه پر/خالی را بفرستید — Rotonivo · Vibranivo · NivoRadar', btnForm: 'فرم استعلام', btnServices: 'کاتالوگ محصولات' }, sticky: { label: 'استعلام UWT' }, geoText: 'تامین سنسور سطح UWT از آلمان برای همه کشورها — مشاوره فنی فارسی، پیش‌فاکتور و لجستیک توسط بیزدوار گروپ.', related: [{ title: 'کاتالوگ VEGA', desc: 'سنسور سطح و فشار' }, { title: 'Prosense', desc: 'دتکتور گاز و شعله' }, { title: 'کاتالوگ محصولات', desc: 'برندهای تامین B2B' }, { title: 'تماس و استعلام', desc: 'مشاوره رایگان' }] },
       prosensePage: { sections: {
         trust: { eyebrow: 'چرا از بیزدوار بخرید؟', title: 'تامین مطمئن Prosense برای واحد فنی و خرید شما', desc: 'ما فقط کاتالوگ نشان نمی‌دهیم — همراه شما از انتخاب گاز و مدل تا تحویل هستیم.' },
@@ -431,17 +428,17 @@
         industries: { eyebrow: 'صنایع جهانی', title: 'کاربرد در صنایع مختلف', desc: 'راهکار تشخیص گاز سفارشی برای هر بخش صنعتی' },
         supply: { eyebrow: 'تامین از بیزدوار', title: 'خدمات تامین Prosense', desc: 'شریک تامین شما — نه فقط فروشنده' },
         faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج خریداران', desc: 'پاسخ سوال خود را پیدا نکردید؟ در واتساپ فارسی پیام بدهید.' }
-      }, officialNote: 'اطلاعات فنی محصولات بر اساس <a href="https://www.prosense.com.tr/?lang=en" target="_blank" rel="noopener noreferrer">وبسایت رسمی Prosense</a> است. برای استعلام قیمت و تامین — <a href="contact">با بیزدوار تماس بگیرید</a> · <a href="articles/buy-prosense-iran">راهنمای خرید Prosense</a> · <a href="vega">محصولات VEGA</a>', cta: { title: 'آماده استعلام قیمت Prosense هستید؟', desc: 'نوع گاز یا سری مدل را بفرستید — PQ · SafeVader · SOMA · PPS+ · پنل S-DPX', btnForm: 'فرم استعلام', btnServices: 'کاتالوگ محصولات' }, sticky: { label: 'استعلام Prosense', hint: 'مشاوره فنی فارسی · پاسخ سریع' }, geoText: 'تامین اصل دتکتور Prosense — گواهی SIL/M1/EN، مشاوره فارسی در واتساپ و لجستیک برای پروژه‌های نفت، گاز و صنعت.', related: [{ title: 'خرید Prosense در ایران', desc: 'PQ و SafeVader' }, { title: 'محصولات VEGA', desc: 'سنسور سطح و فشار' }, { title: 'کاتالوگ محصولات', desc: 'برندهای تامین' }, { title: 'تماس', desc: 'استعلام قیمت' }] },
+      }, officialNote: 'اطلاعات فنی محصولات بر اساس <a href="https://www.prosense.com.tr/?lang=en" target="_blank" rel="noopener noreferrer">وبسایت رسمی Prosense</a> است. برای استعلام قیمت و تامین — <a href="contact">با بیزدوار تماس بگیرید</a> · <a href="prosense">راهنمای خرید Prosense</a> · <a href="vega">محصولات VEGA</a>', cta: { title: 'آماده استعلام قیمت Prosense هستید؟', desc: 'نوع گاز یا سری مدل را بفرستید — PQ · SafeVader · SOMA · PPS+ · پنل S-DPX', btnForm: 'فرم استعلام', btnServices: 'کاتالوگ محصولات' }, sticky: { label: 'استعلام Prosense', hint: 'مشاوره فنی فارسی · پاسخ سریع' }, geoText: 'تامین اصل دتکتور Prosense — گواهی SIL/M1/EN، مشاوره فارسی در واتساپ و لجستیک برای پروژه‌های نفت، گاز و صنعت.', related: [{ title: 'خرید Prosense', desc: 'PQ و SafeVader' }, { title: 'محصولات VEGA', desc: 'سنسور سطح و فشار' }, { title: 'کاتالوگ محصولات', desc: 'برندهای تامین' }, { title: 'تماس', desc: 'استعلام قیمت' }] },
       teltonikaPage: { sections: {
         trust: { eyebrow: 'چرا از بیزدوار بخرید؟', title: 'تامین مطمئن Teltonika برای واحد فنی و خرید شما', desc: 'ما فقط کاتالوگ نشان نمی‌دهیم — همراه شما از انتخاب مدل ردیاب تا تحویل در سراسر جهان هستیم.' },
         buy: { eyebrow: 'مسیر خرید', title: 'از استعلام تا تحویل — ۵ مرحله شفاف', desc: 'بدون پیچیدگی — هر مرحله را می‌دانید و در هر قدم در ارتباط هستید.' },
-        highlights: { eyebrow: 'محصولات پرتقاضا', title: 'سری‌های شاخص برای پروژه‌های ایرانی', desc: 'FMB920 · FTC305 · FMC650 · DualCam · EYE Mesh — برای استعلام هر محصول دکمه «درخواست استعلام» را بزنید.' },
+        highlights: { eyebrow: 'محصولات پرتقاضا', title: 'سری‌های شاخص برای پروژه‌ها', desc: 'FMB920 · FTC305 · FMC650 · DualCam · EYE Mesh — برای استعلام هر محصول دکمه «درخواست استعلام» را بزنید.' },
         catalog: { eyebrow: 'کاتالوگ کامل', title: 'تمام محصولات Teltonika Telematics', desc: '۱۲ دسته — ۱۰۰+ مدل — ردیاب، CAN/OBD، asset، BLE، ویدئو، نرم‌افزار و لوازم جانبی' },
-        iran: { eyebrow: 'کاربرد در ایران', title: 'Teltonika در صنایع رایج ایران', desc: 'اگر صنعت شما در لیست نیست — نوع ناوگان و داده مورد نیاز را بفرستید، مدل مناسب را پیشنهاد می‌دهیم.' },
+        iran: { eyebrow: 'کاربرد در صنایع', title: 'Teltonika در صنایع', desc: 'اگر صنعت شما در لیست نیست — نوع ناوگان و داده مورد نیاز را بفرستید، مدل مناسب را پیشنهاد می‌دهیم.' },
         industries: { eyebrow: 'صنایع جهانی', title: 'کاربرد در صنایع مختلف', desc: 'راهکار Fleet Telematics برای هر بخش صنعتی' },
         supply: { eyebrow: 'تامین از بیزدوار', title: 'خدمات تامین Teltonika', desc: 'شریک تامین شما — نه فقط فروشنده' },
-        faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج خریداران ایرانی', desc: 'پاسخ سوال خود را پیدا نکردید؟ مستقیم با ما در تماس باشید.' }
-      }, officialNote: 'اطلاعات فنی محصولات بر اساس <a href="https://www.teltonika-gps.com/" target="_blank" rel="noopener noreferrer">وبسایت رسمی Teltonika Telematics</a> است. برای استعلام — <a href="contact">با بیزدوار تماس بگیرید</a> · <a href="articles/buy-teltonika-iran">راهنمای خرید FMB920</a> · <a href="vega">VEGA</a> · <a href="prosense">Prosense</a>', cta: { title: 'آماده استعلام قیمت Teltonika هستید؟', desc: 'مدل ردیاب یا نوع ناوگان را بفرستید — FMB920 · FMC650 · FTC305 · DualCam', btnForm: 'فرم استعلام', btnServices: 'کاتالوگ محصولات' }, sticky: { label: 'استعلام Teltonika' }, geoText: 'تامین اصل ردیاب Teltonika برای همه کشورها — Fleet Telematics، مشاوره فارسی و تحویل برای ناوگان و IoT.', related: [{ title: 'خرید FMB920', desc: 'ردیاب از ۲۹ دلار' }, { title: 'محصولات VEGA', desc: 'سنسور سطح و فشار' }, { title: 'کاتالوگ محصولات', desc: 'برندهای تامین' }, { title: 'تماس', desc: 'استعلام قیمت' }] },
+        faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج خریداران', desc: 'پاسخ سوال خود را پیدا نکردید؟ مستقیم با ما در تماس باشید.' }
+      }, officialNote: 'اطلاعات فنی محصولات بر اساس <a href="https://www.teltonika-gps.com/" target="_blank" rel="noopener noreferrer">وبسایت رسمی Teltonika Telematics</a> است. برای استعلام — <a href="contact">با بیزدوار تماس بگیرید</a> · <a href="teltonika">راهنمای خرید FMB920</a> · <a href="vega">VEGA</a> · <a href="prosense">Prosense</a>', cta: { title: 'آماده استعلام قیمت Teltonika هستید؟', desc: 'مدل ردیاب یا نوع ناوگان را بفرستید — FMB920 · FMC650 · FTC305 · DualCam', btnForm: 'فرم استعلام', btnServices: 'کاتالوگ محصولات' }, sticky: { label: 'استعلام Teltonika' }, geoText: 'تامین اصل ردیاب Teltonika برای همه کشورها — Fleet Telematics، مشاوره فارسی و تحویل برای ناوگان و IoT.', related: [{ title: 'خرید FMB920', desc: 'ردیاب از ۲۹ دلار' }, { title: 'محصولات VEGA', desc: 'سنسور سطح و فشار' }, { title: 'کاتالوگ محصولات', desc: 'برندهای تامین' }, { title: 'تماس', desc: 'استعلام قیمت' }] },
       liquiMolyPage: { sections: {
         trust: { eyebrow: 'چرا از بیزدوار بخرید؟', title: 'تامین مطمئن Liqui Moly با قیمت نمایشی دلاری', desc: 'از انتخاب روغن و افزودنی تا پیش‌فاکتور و تحویل — یک تیم فارسی‌زبان همراه شماست.' },
         buy: { eyebrow: 'مسیر خرید', title: 'از انتخاب محصول تا تحویل — ۵ مرحله', desc: 'قیمت نمایشی دلاری است؛ مبلغ نهایی در پیش‌فاکتور تایید می‌شود.' },
@@ -471,7 +468,7 @@
         hero: {
           tag: 'Uzman blog',
           title: 'Web tasarım, dijital büyüme ve endüstriyel tedarik rehberleri',
-          desc: 'Gerçek projelerden rehberler: USD/EUR faturalı İngilizce siteler, Google/Meta/LinkedIn kampanyaları, SEO ve İran için orijinal VEGA, Prosense ve Teltonika tedariki — artı tavsiyeleri hemen uygulamak için ücretsiz araçlar.',
+          desc: 'Gerçek projelerden rehberler: USD/EUR faturalı İngilizce siteler, Google/Meta/LinkedIn kampanyaları, SEO ve orijinal VEGA, Prosense ve Teltonika tedariki — artı tavsiyeleri hemen uygulamak için ücretsiz araçlar.',
           ctaArticles: 'Yazıları gör',
           ctaTopics: 'Konular',
           ctaTools: 'Ücretsiz araçlar',
@@ -541,12 +538,9 @@
             { title: 'Fast Studio', url: '/pages/fast', desc: '5 günde kurumsal site' },
             { title: 'Hizmetler', url: '/pages/services', desc: 'Web, Ads ve uygulama' },
             { title: 'İletişim / teklif', url: '/pages/contact?service=web-design', desc: 'USD veya EUR fatura' },
-            { title: 'VEGAPULS satın al', url: '/pages/articles/buy-vegapuls-iran', desc: 'İran seviye sensörü' },
             { title: 'VEGA kataloğu', url: '/pages/vega', desc: 'Seviye sensörü' },
-            { title: 'Prosense satın al', url: '/pages/articles/buy-prosense-iran', desc: 'Gaz dedektörü' },
             { title: 'Teltonika', url: '/pages/teltonika', desc: 'FMB920 — 29$’dan' },
             { title: 'Digi', url: '/pages/articles/buy-digi-system-iran', desc: 'Terazi ve POS' },
-            { title: 'Endüstriyel ticaret', url: '/pages/articles/industrial-trade-iran', desc: 'Tüm markalar' },
             { title: 'Ürünler', url: '/pages/products#supply', desc: 'Tedarik kataloğu' }
           ]
         },
@@ -587,7 +581,7 @@
           btn: 'Danışmanlık iste',
           btnWa: 'Farsça WhatsApp'
         },
-        geoText: 'İran ve Türkiye işletmeleri için yazılar — dijital pazarlama, SEO, çok dilli web ve VEGA endüstriyel tedariki.',
+        geoText: 'İşletmeler için yazılar — dijital pazarlama, SEO, çok dilli web ve VEGA endüstriyel tedariki.',
         related: [
           { title: 'ABD/AB web tasarım', desc: '$99’dan / EUR fatura', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
           { title: 'ABD/AB reklam', desc: 'Google, Meta, LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
@@ -668,7 +662,7 @@
         industries: { eyebrow: 'Küresel endüstriler', title: 'Farklı endüstrilerde uygulama', desc: 'Her endüstriyel bölüm için özel gaz algılama çözümü' },
         supply: { eyebrow: 'Bizdavar tedariki', title: 'Prosense tedarik hizmetleri', desc: 'Tedarik ortağınız — sadece satıcı değil' },
         faq: { eyebrow: 'SSS', title: 'Alıcıların sık sorduğu sorular', desc: 'Cevabı bulamadınız mı? Farsça WhatsApp’tan yazın.' }
-      }, officialNote: 'Ürünlerin teknik bilgileri <a href="https://www.prosense.com.tr/?lang=tr" target="_blank" rel="noopener noreferrer">resmi Prosense web sitesine</a> dayanır. Fiyat teklifi ve tedarik için — <a href="contact">Bizdavar ile iletişime geçin</a> · <a href="articles/buy-prosense-iran">Prosense rehberi</a> · <a href="vega">VEGA ürünleri</a>', cta: { title: 'Prosense fiyat teklifine hazır mısınız?', desc: 'Gaz türünü veya model serisini gönderin — PQ · SafeVader · SOMA · PPS+ · S-DPX paneli', btnForm: 'Teklif formu', btnServices: 'Ürün kataloğu' }, sticky: { label: 'Prosense teklifi', hint: 'Türkçe teknik danışmanlık · hızlı yanıt' }, geoText: 'Orijinal Prosense dedektör tedariki — SIL/M1/EN sertifikaları, Farsça WhatsApp danışmanlığı ve petrol, gaz ve endüstri projeleri için lojistik.', related: [{ title: 'VEGA ürünleri', desc: 'Seviye ve basınç sensörleri' }, { title: 'Teltonika GPS', desc: 'Fleet Telematics' }, { title: 'Endüstriyel hizmetler', desc: 'B2B danışmanlık' }, { title: 'İletişim', desc: 'Fiyat teklifi' }] },
+      }, officialNote: 'Ürünlerin teknik bilgileri <a href="https://www.prosense.com.tr/?lang=tr" target="_blank" rel="noopener noreferrer">resmi Prosense web sitesine</a> dayanır. Fiyat teklifi ve tedarik için — <a href="contact">Bizdavar ile iletişime geçin</a> · <a href="prosense">Prosense rehberi</a> · <a href="vega">VEGA ürünleri</a>', cta: { title: 'Prosense fiyat teklifine hazır mısınız?', desc: 'Gaz türünü veya model serisini gönderin — PQ · SafeVader · SOMA · PPS+ · S-DPX paneli', btnForm: 'Teklif formu', btnServices: 'Ürün kataloğu' }, sticky: { label: 'Prosense teklifi', hint: 'Türkçe teknik danışmanlık · hızlı yanıt' }, geoText: 'Orijinal Prosense dedektör tedariki — SIL/M1/EN sertifikaları, Farsça WhatsApp danışmanlığı ve petrol, gaz ve endüstri projeleri için lojistik.', related: [{ title: 'VEGA ürünleri', desc: 'Seviye ve basınç sensörleri' }, { title: 'Teltonika GPS', desc: 'Fleet Telematics' }, { title: 'Endüstriyel hizmetler', desc: 'B2B danışmanlık' }, { title: 'İletişim', desc: 'Fiyat teklifi' }] },
       teltonikaPage: { sections: {
         trust: { eyebrow: 'Neden Bizdavar’dan alın?', title: 'Teknik ve satınalma biriminiz için güvenilir Teltonika tedariki', desc: 'Sadece katalog göstermiyoruz — model seçiminden teslimata kadar yanınızdayız.' },
         buy: { eyebrow: 'Satınalma yolu', title: 'Tekliften teslimata — 5 net adım', desc: 'Karmaşa yok — her adımı bilir ve her aşamada iletişimde olursunuz.' },
@@ -678,7 +672,7 @@
         industries: { eyebrow: 'Küresel endüstriler', title: 'Farklı endüstrilerde uygulama', desc: 'Her sektör için Fleet Telematics çözümü' },
         supply: { eyebrow: 'Bizdavar tedariki', title: 'Teltonika tedarik hizmetleri', desc: 'Tedarik ortağınız — sadece satıcı değil' },
         faq: { eyebrow: 'SSS', title: 'Alıcıların sık sorduğu sorular', desc: 'Cevabı bulamadınız mı? Doğrudan bizimle iletişime geçin.' }
-      }, officialNote: 'Teknik bilgiler <a href="https://www.teltonika-gps.com/" target="_blank" rel="noopener noreferrer">resmi Teltonika Telematics</a> sitesine dayanır. Teklif için — <a href="contact">Bizdavar</a> · <a href="articles/buy-teltonika-iran">FMB920 rehberi</a> · <a href="vega">VEGA</a> · <a href="prosense">Prosense</a>', cta: { title: 'Teltonika fiyat teklifine hazır mısınız?', desc: 'Tracker modeli veya filo türünü gönderin — FMB920 · FMC650 · FTC305', btnForm: 'Teklif formu', btnServices: 'Ürün kataloğu' }, sticky: { label: 'Teltonika teklifi' }, geoText: 'Orijinal Teltonika GPS tedariki — Fleet Telematics, Türkçe danışmanlık ve uluslararası lojistik.', related: [{ title: 'VEGA ürünleri', desc: 'Seviye ve basınç sensörleri' }, { title: 'Prosense ürünleri', desc: 'Gaz ve alev dedektörü' }, { title: 'Ürün kataloğu', desc: 'Tedarik markaları' }, { title: 'İletişim', desc: 'Fiyat teklifi' }] },
+      }, officialNote: 'Teknik bilgiler <a href="https://www.teltonika-gps.com/" target="_blank" rel="noopener noreferrer">resmi Teltonika Telematics</a> sitesine dayanır. Teklif için — <a href="contact">Bizdavar</a> · <a href="teltonika">FMB920 rehberi</a> · <a href="vega">VEGA</a> · <a href="prosense">Prosense</a>', cta: { title: 'Teltonika fiyat teklifine hazır mısınız?', desc: 'Tracker modeli veya filo türünü gönderin — FMB920 · FMC650 · FTC305', btnForm: 'Teklif formu', btnServices: 'Ürün kataloğu' }, sticky: { label: 'Teltonika teklifi' }, geoText: 'Orijinal Teltonika GPS tedariki — Fleet Telematics, Türkçe danışmanlık ve uluslararası lojistik.', related: [{ title: 'VEGA ürünleri', desc: 'Seviye ve basınç sensörleri' }, { title: 'Prosense ürünleri', desc: 'Gaz ve alev dedektörü' }, { title: 'Ürün kataloğu', desc: 'Tedarik markaları' }, { title: 'İletişim', desc: 'Fiyat teklifi' }] },
       liquiMolyPage: { sections: {
         trust: { eyebrow: 'Neden Bizdavar’dan alın?', title: 'Şeffaf dolar fiyatıyla güvenilir Liqui Moly tedariki', desc: 'Yağ ve katkı seçiminden proforma ve teslimata — Türkçe destek.' },
         buy: { eyebrow: 'Satınalma yolu', title: 'Ürün seçiminden teslimata — 5 adım', desc: 'Gösterilen fiyat dolardır; nihai tutar proformada onaylanır.' },
@@ -708,7 +702,7 @@
         hero: {
           tag: 'Expert blog',
           title: 'Web design, digital growth and industrial supply guides',
-          desc: 'Guides from live projects: English websites billed in USD or EUR, Google/Meta/LinkedIn campaigns, SEO, and genuine VEGA, Prosense and Teltonika supply for Iran — plus free tools to act on the advice right away.',
+          desc: 'Guides from live projects: English websites billed in USD or EUR, Google/Meta/LinkedIn campaigns, SEO, and genuine VEGA, Prosense and Teltonika supply — plus free tools to act on the advice right away.',
           ctaArticles: 'Browse articles',
           ctaTopics: 'Topics',
           ctaTools: 'Free tools',
@@ -778,12 +772,9 @@
             { title: 'Fast Studio', url: '/pages/fast', desc: 'English site in 5 days' },
             { title: 'Services', url: '/pages/services', desc: 'Web, ads and apps' },
             { title: 'Contact / quote', url: '/pages/contact?service=web-design', desc: 'USD or EUR invoice' },
-            { title: 'Buy VEGAPULS', url: '/pages/articles/buy-vegapuls-iran', desc: 'Iran level sensor' },
             { title: 'VEGA catalog', url: '/pages/vega', desc: 'Level sensors' },
-            { title: 'Buy Prosense', url: '/pages/articles/buy-prosense-iran', desc: 'Gas detectors' },
             { title: 'Teltonika', url: '/pages/teltonika', desc: 'FMB920 from $29' },
             { title: 'Digi', url: '/pages/articles/buy-digi-system-iran', desc: 'Scales and POS' },
-            { title: 'Industrial trade', url: '/pages/articles/industrial-trade-iran', desc: 'All brands' },
             { title: 'Products', url: '/pages/products#supply', desc: 'Supply catalogue' }
           ]
         },
@@ -824,7 +815,7 @@
           btn: 'Request consulting',
           btnWa: 'Persian WhatsApp'
         },
-        geoText: 'Specialized articles for businesses in Iran and Turkey — digital marketing, SEO, multilingual web design and VEGA industrial supply.',
+        geoText: 'Specialized articles for businesses — digital marketing, SEO, multilingual web design and VEGA industrial supply.',
         related: [
           { title: 'US/EU websites', desc: 'From $99 / EUR invoice', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
           { title: 'US/EU ads', desc: 'Google, Meta, LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
@@ -905,9 +896,9 @@
         industries: { eyebrow: 'Global industries', title: 'Application across industries', desc: 'Custom gas detection solution for every industrial sector' },
         supply: { eyebrow: 'Supply by Bizdavar', title: 'Prosense supply services', desc: 'Your supply partner — not just a vendor' },
         faq: { eyebrow: 'FAQ', title: 'Common questions from buyers', desc: 'Didn’t find your answer? Message us on Farsi WhatsApp.' }
-      }, officialNote: 'Product technical information is based on the <a href="https://www.prosense.com.tr/?lang=en" target="_blank" rel="noopener noreferrer">official Prosense website</a>. For pricing and supply — <a href="contact">contact Bizdavar</a> · <a href="articles/buy-prosense-iran">Prosense buyer guide</a> · <a href="vega">VEGA products</a>', cta: { title: 'Ready for a Prosense quote?', desc: 'Send the gas type or model series — PQ · SafeVader · SOMA · PPS+ · S-DPX panel', btnForm: 'Quote form', btnServices: 'Product catalog' }, sticky: { label: 'Prosense quote', hint: 'Farsi technical consulting · fast reply' }, geoText: 'Genuine Prosense detector supply — SIL/M1/EN certifications, Farsi WhatsApp consulting and logistics for oil, gas and industrial projects.', related: [{ title: 'VEGA products', desc: 'Level and pressure sensors' }, { title: 'Teltonika GPS', desc: 'Fleet Telematics' }, { title: 'Industrial services', desc: 'B2B consulting' }, { title: 'Contact', desc: 'Price inquiry' }] },
+      }, officialNote: 'Product technical information is based on the <a href="https://www.prosense.com.tr/?lang=en" target="_blank" rel="noopener noreferrer">official Prosense website</a>. For pricing and supply — <a href="contact">contact Bizdavar</a> · <a href="prosense">Prosense buyer guide</a> · <a href="vega">VEGA products</a>', cta: { title: 'Ready for a Prosense quote?', desc: 'Send the gas type or model series — PQ · SafeVader · SOMA · PPS+ · S-DPX panel', btnForm: 'Quote form', btnServices: 'Product catalog' }, sticky: { label: 'Prosense quote', hint: 'Farsi technical consulting · fast reply' }, geoText: 'Genuine Prosense detector supply — SIL/M1/EN certifications, Farsi WhatsApp consulting and logistics for oil, gas and industrial projects.', related: [{ title: 'VEGA products', desc: 'Level and pressure sensors' }, { title: 'Teltonika GPS', desc: 'Fleet Telematics' }, { title: 'Industrial services', desc: 'B2B consulting' }, { title: 'Contact', desc: 'Price inquiry' }] },
       teltonikaPage: { sections: {
-        trust: { eyebrow: 'Why buy from Bizdavar?', title: 'Reliable Teltonika supply for your technical and procurement teams', desc: 'We do more than show a catalog — from tracker selection to delivery in Iran.' },
+        trust: { eyebrow: 'Why buy from Bizdavar?', title: 'Reliable Teltonika supply for your technical and procurement teams', desc: 'We do more than show a catalog — from tracker selection to delivery.' },
         buy: { eyebrow: 'Purchase path', title: 'From quote to delivery — 5 clear steps', desc: 'No complexity — you know every step and stay in touch throughout.' },
         highlights: { eyebrow: 'High-demand products', title: 'Featured models for regional projects', desc: 'FMB920 · FTC305 · FMC650 · DualCam · EYE Mesh — use “Request quote” for each product.' },
         catalog: { eyebrow: 'Full catalog', title: 'All Teltonika Telematics products', desc: '12 categories — 100+ models — trackers, CAN/OBD, assets, BLE, video, software and accessories' },
@@ -915,7 +906,7 @@
         industries: { eyebrow: 'Global industries', title: 'Application across industries', desc: 'Fleet Telematics solution for every sector' },
         supply: { eyebrow: 'Supply by Bizdavar', title: 'Teltonika supply services', desc: 'Your supply partner — not just a vendor' },
         faq: { eyebrow: 'FAQ', title: 'Common questions from buyers', desc: 'Didn’t find your answer? Contact us directly.' }
-      }, officialNote: 'Technical information is based on the <a href="https://www.teltonika-gps.com/" target="_blank" rel="noopener noreferrer">official Teltonika Telematics website</a>. For quotes — <a href="contact">contact Bizdavar</a> · <a href="articles/buy-teltonika-iran">FMB920 buyer guide</a> · <a href="vega">VEGA</a> · <a href="prosense">Prosense</a>', cta: { title: 'Ready for a Teltonika quote?', desc: 'Send tracker model or fleet type — FMB920 · FMC650 · FTC305 · DualCam', btnForm: 'Quote form', btnServices: 'Product catalog' }, sticky: { label: 'Teltonika quote' }, geoText: 'Genuine Teltonika GPS supply worldwide — Fleet Telematics, multilingual consulting and logistics.', related: [{ title: 'VEGA products', desc: 'Level and pressure sensors' }, { title: 'Prosense products', desc: 'Gas and flame detectors' }, { title: 'Product catalog', desc: 'Supply brands' }, { title: 'Contact', desc: 'Price inquiry' }] },
+      }, officialNote: 'Technical information is based on the <a href="https://www.teltonika-gps.com/" target="_blank" rel="noopener noreferrer">official Teltonika Telematics website</a>. For quotes — <a href="contact">contact Bizdavar</a> · <a href="teltonika">FMB920 buyer guide</a> · <a href="vega">VEGA</a> · <a href="prosense">Prosense</a>', cta: { title: 'Ready for a Teltonika quote?', desc: 'Send tracker model or fleet type — FMB920 · FMC650 · FTC305 · DualCam', btnForm: 'Quote form', btnServices: 'Product catalog' }, sticky: { label: 'Teltonika quote' }, geoText: 'Genuine Teltonika GPS supply worldwide — Fleet Telematics, multilingual consulting and logistics.', related: [{ title: 'VEGA products', desc: 'Level and pressure sensors' }, { title: 'Prosense products', desc: 'Gas and flame detectors' }, { title: 'Product catalog', desc: 'Supply brands' }, { title: 'Contact', desc: 'Price inquiry' }] },
       liquiMolyPage: { sections: {
         trust: { eyebrow: 'Why buy from Bizdavar?', title: 'Reliable Liqui Moly supply with transparent USD pricing', desc: 'From oil and additive selection to proforma and delivery — multilingual support.' },
         buy: { eyebrow: 'Purchase path', title: 'From product pick to delivery — 5 steps', desc: 'Displayed prices are in USD; the final amount is confirmed on the proforma.' },
@@ -943,15 +934,9 @@
     fa: {
       'website-design-us-eu': ['طراحی سایت انگلیسی برای اروپا و آمریکا — فاکتور دلار یا یورو', 'پلن ۵روزه از ۹۹ دلار، پروژه سفارشی، Stripe و فاکتور USD/EUR برای مشتری آمریکا و اروپا.', 'طراحی وب'],
       'digital-marketing-us-eu': ['بازاریابی دیجیتال برای بازار آمریکا و اروپا — بودجه دلار و یورو', 'Google Ads، Meta و LinkedIn برای مخاطب US/EU با فاکتور دلار یا یورو و گزارش GA4.', 'بازاریابی دیجیتال'],
-      'buy-vegapuls-iran': ['خرید VEGAPULS 6X در ایران — قیمت، کد سفارش و استعلام', 'چطور سنسور سطح راداری اصل برای مخزن ایران بخرید — پیش‌فاکتور فارسی و واتساپ.', 'تجهیزات صنعتی'],
-      'vega-quote-iran': ['استعلام قیمت سنسور VEGA در ایران — چه اطلاعاتی بفرستید', 'چک‌لیست خریدار: مخزن، رسانه، Ex/SIL و عکس پلاک برای پیش‌فاکتور دقیق.', 'تجهیزات صنعتی'],
-      'buy-prosense-iran': ['خرید دتکتور گاز Prosense در ایران — PQ، SafeVader و SIL', 'دتکتور گاز صنعتی اصل برای نفت، پتروشیمی و HVAC — استعلام واتساپ فارسی.', 'تجهیزات صنعتی'],
-      'industrial-trade-iran': ['بازرگانی تجهیزات صنعتی در ایران — VEGA، Prosense و برندهای اصل', 'یک نقطه تماس فارسی برای ابزار دقیق، ایمنی گاز، ردیاب و روغن صنعتی.', 'تجهیزات صنعتی'],
-      'buy-teltonika-iran': ['خرید ردیاب Teltonika FMB920 در ایران — از ۲۹ دلار', 'ردیاب GPS اصل برای ناوگان ایران — FMB920، FMC650 و DualCam.', 'تجهیزات صنعتی'],
       'buy-gamak-iran': ['خرید الکتروموتور Gamak در ایران — توان، فلنج و استعلام', 'موتور اصل برای پمپ، فن و خط تولید — kW، دور، B3/B5 و پیش‌فاکتور فارسی.', 'تجهیزات صنعتی'],
       'buy-digi-system-iran': ['خرید ترازو و POS Digi System در ایران — فروشگاه و صندوق', 'ترازو و صندوق اصل برای سوپرمارکت ایران — نوع فروشگاه، تعداد صندوق و پیش‌فاکتور فارسی.', 'تجهیزات صنعتی'],
       'buy-teraoka-iran': ['خرید ترازو Teraoka در ایران — deli، POS و برچسب‌زن', 'ترازو و برچسب‌زن اصل Teraoka Seiko برای فروشگاه و آشپزخانه — پیش‌فاکتور فارسی.', 'تجهیزات صنعتی'],
-      'vega-supply-iran': ['تامین سنسور VEGA برای پروژه‌های ایران — از مشاوره تا تحویل', 'مشاوره فارسی، پیش‌فاکتور شفاف و لجستیک بین‌المللی VEGA اصل برای پروژه‌های صنعتی.', 'تجهیزات صنعتی'],
       'multilingual-web-iran-turkey': ['وبسایت چندزبانه برای بازار ایران و ترکیه', 'hreflang، اعتماد محلی و تحویل سریع برای کسب‌وکارهای دو بازاری.', 'طراحی وب'],
       'what-is-digital-marketing': ['دیجیتال مارکتینگ چیست؟ — راهنمای کامل برای کسب‌وکارها', 'سئو، گوگل ادز، SMM و سنجش لید — مسیر عملی برای کسب‌وکار در همه کشورها.', 'بازاریابی دیجیتال'],
       'digital-marketing': ['چگونه بازاریابی دیجیتال فروش را افزایش می‌دهد؟', 'راهکارهای عملی برای تبدیل بازدیدکننده به مشتری.', 'بازاریابی دیجیتال'],
@@ -974,15 +959,9 @@
     tr: {
       'website-design-us-eu': ['Avrupa ve ABD için İngilizce web tasarım — USD veya EUR fatura', '5 günde $99’dan, Stripe ve ABD/AB müşteri için USD/EUR fatura.', 'Web tasarım'],
       'digital-marketing-us-eu': ['ABD ve AB için dijital pazarlama — USD ve EUR bütçe', 'Google Ads, Meta ve LinkedIn — USD/EUR fatura ve GA4.', 'Dijital pazarlama'],
-      'buy-vegapuls-iran': ['İran’da VEGAPULS 6X satın al — fiyat, sipariş kodu, teklif', 'Orijinal radar seviye sensörünü İran tankı için nasıl alırsınız — Farsça proforma.', 'Endüstriyel ekipman'],
-      'vega-quote-iran': ['İran’da VEGA fiyat teklifi — ne göndermelisiniz', 'Alıcı kontrol listesi: tank, ortam, Ex/SIL ve etiket fotoğrafı.', 'Endüstriyel ekipman'],
-      'buy-prosense-iran': ['İran’da Prosense gaz dedektörü — PQ, SafeVader ve SIL', 'Petrol ve HVAC için orijinal gaz dedektörü — WhatsApp teklifi.', 'Endüstriyel ekipman'],
-      'industrial-trade-iran': ['İran’da endüstriyel ticaret — VEGA, Prosense ve orijinal markalar', 'Ölçüm, gaz güvenliği, GPS ve yağ için tek Farsça iletişim.', 'Endüstriyel ekipman'],
-      'buy-teltonika-iran': ['İran’da Teltonika FMB920 — 29$’dan', 'İran filoları için orijinal GPS — FMB920, FMC650 ve DualCam.', 'Endüstriyel ekipman'],
       'buy-gamak-iran': ['İran’da Gamak motor — kW, flanş, teklif', 'Pompa ve hat için orijinal motor — Farsça proforma.', 'Endüstriyel ekipman'],
       'buy-digi-system-iran': ['İran’da Digi System terazi ve POS', 'Orijinal terazi ve kasa — Farsça proforma.', 'Endüstriyel ekipman'],
       'buy-teraoka-iran': ['İran’da Teraoka terazi — deli ve POS', 'Orijinal Teraoka Seiko — mağaza ve mutfak.', 'Endüstriyel ekipman'],
-      'vega-supply-iran': ['İran projeleri için VEGA sensör tedariki — danışmanlıktan teslimata', 'Farsça danışmanlık, şeffaf proforma ve uluslararası VEGA lojistiği.', 'Endüstriyel ekipman'],
       'multilingual-web-iran-turkey': ['İran ve Türkiye pazarı için çok dilli web sitesi', 'hreflang, yerel güven ve hızlı teslimat.', 'Web tasarım'],
       'what-is-digital-marketing': ['Dijital pazarlama nedir? İşletmeler için tam rehber', 'SEO, Google Ads, SMM ve lead ölçümü — İran ve Türkiye için pratik yol.', 'Dijital pazarlama'],
       'digital-marketing': ['Dijital pazarlama satışları nasıl artırır?', 'Ziyaretçileri müşteriye dönüştürmek için pratik yöntemler.', 'Dijital pazarlama'],
@@ -1005,15 +984,9 @@
     en: {
       'website-design-us-eu': ['English website design for US and EU businesses — billed in USD or EUR', '5-day plans from $99 / ~€90, Stripe, Zoom/Meet and invoices in dollars or euros.', 'Web design'],
       'digital-marketing-us-eu': ['Digital marketing for US and EU markets — budgets in USD and EUR', 'Google Ads, Meta and LinkedIn with USD/EUR billing and GA4 reporting.', 'Digital marketing'],
-      'buy-vegapuls-iran': ['Buy VEGAPULS 6X in Iran — price, order code and quote', 'How to buy a genuine radar level sensor for an Iran tank — Persian proforma.', 'Industrial equipment'],
-      'vega-quote-iran': ['VEGA sensor quote in Iran — what to send', 'Buyer checklist: tank, media, Ex/SIL and nameplate photo.', 'Industrial equipment'],
-      'buy-prosense-iran': ['Buy Prosense gas detectors in Iran — PQ, SafeVader and SIL', 'Genuine industrial gas detectors for oil and HVAC — WhatsApp quote.', 'Industrial equipment'],
-      'industrial-trade-iran': ['Industrial trade in Iran — VEGA, Prosense and genuine brands', 'One Persian contact for instrumentation, gas safety, GPS and oils.', 'Industrial equipment'],
-      'buy-teltonika-iran': ['Buy Teltonika FMB920 in Iran — from $29', 'Genuine GPS for Iran fleets — FMB920, FMC650 and DualCam.', 'Industrial equipment'],
       'buy-gamak-iran': ['Buy Gamak motors in Iran — kW, flange, quote', 'Genuine motors for pumps and lines — Persian proforma.', 'Industrial equipment'],
       'buy-digi-system-iran': ['Buy Digi System scales and POS in Iran', 'Genuine scales and checkout — Persian proforma.', 'Industrial equipment'],
       'buy-teraoka-iran': ['Buy Teraoka scales in Iran — deli and POS', 'Genuine Teraoka Seiko for stores and kitchens.', 'Industrial equipment'],
-      'vega-supply-iran': ['VEGA sensor supply for Iran projects — consulting to delivery', 'Persian consulting, transparent proforma, and international VEGA logistics.', 'Industrial equipment'],
       'multilingual-web-iran-turkey': ['Multilingual websites for Iran and Turkey markets', 'hreflang, local trust signals, and fast delivery for dual-market businesses.', 'Web design'],
       'what-is-digital-marketing': ['What is digital marketing? A complete guide for businesses', 'SEO, Google Ads, SMM and lead measurement — a practical path for Iran and Turkey.', 'Digital marketing'],
       'digital-marketing': ['How does digital marketing increase sales?', 'Practical methods for turning visitors into customers.', 'Digital marketing'],
@@ -3124,15 +3097,9 @@
   const articleSlugs = [
     'website-design-us-eu',
     'digital-marketing-us-eu',
-    'buy-vegapuls-iran',
-    'vega-quote-iran',
-    'buy-prosense-iran',
-    'industrial-trade-iran',
-    'buy-teltonika-iran',
     'buy-gamak-iran',
     'buy-digi-system-iran',
     'buy-teraoka-iran',
-    'vega-supply-iran',
     'multilingual-web-iran-turkey',
     'what-is-digital-marketing',
     'digital-marketing',
@@ -3153,7 +3120,6 @@
   };
 
   const articleDates = {
-    'vega-supply-iran': { iso: '2026-07-29', fa: '۱۴۰۵/۰۵/۰۷', en: 'Jul 29, 2026', tr: '29 Tem 2026', ru: '29 июл 2026', ar: '29 يوليو 2026' },
     'multilingual-web-iran-turkey': { iso: '2026-07-29', fa: '۱۴۰۵/۰۵/۰۷', en: 'Jul 29, 2026', tr: '29 Tem 2026', ru: '29 июл 2026', ar: '29 يوليو 2026' },
     'what-is-digital-marketing': { iso: '2025-02-10', fa: '۱۴۰۳/۱۱/۲۱', en: 'Feb 10, 2025', tr: '10 Şub 2025', ru: '10 фев 2025', ar: '10 فبراير 2025' },
     'digital-marketing': { iso: '2025-04-01', fa: '۱۴۰۴/۰۱/۱۲', en: 'Apr 1, 2025', tr: '1 Nis 2025', ru: '1 апр 2025', ar: '1 أبريل 2025' },

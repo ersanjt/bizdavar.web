@@ -22,7 +22,7 @@ bizdavarPageInit(function () {
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
             { title: 'کاتالوگ Prosense', url: 'prosense', desc: 'دتکتور و SIL' },
-            { title: 'راهنمای VEGA', url: 'vega-supply-iran', desc: 'سنسور سطح' },
+            { title: 'راهنمای VEGA', url: '../vega', desc: 'سنسور سطح' },
             { title: 'تماس B2B', url: 'contact?product=Prosense', desc: 'پیش‌فاکتور' }
           ]);
       setupWhatsappLinks();
