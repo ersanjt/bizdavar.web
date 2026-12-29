@@ -2,6 +2,14 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteRule ^(pages/motorcycle/bdv-am-[0-9]+)-[0-9a-f]{6}(?:\.html)?/?$ /tr/$1 [R=302,L]
+  # Motorcycle shop host — this file replaces the root rules for /tr/, so they are repeated here.
+  RewriteCond %{HTTP_HOST} ^(www\.)?bizdavar\.com$ [NC]
+  RewriteRule ^pages/motorcycle([/.]|$) https://shop.bizdavar.com%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^shop\.bizdavar\.com$ [NC]
+  RewriteRule ^(index\.html)?$ https://shop.bizdavar.com/tr/pages/motorcycle/ [R=301,L]
+  RewriteCond %{HTTP_HOST} ^shop\.bizdavar\.com$ [NC]
+  RewriteRule !^pages/motorcycle([/.]|$) https://bizdavar.com%{REQUEST_URI} [R=301,L]
+
 
   # pages/motorcycle/ is the SKU folder. Serve this locale's shop HTML.
   RewriteRule ^pages/motorcycle/?$ /tr/pages/motorcycle.html [END]
