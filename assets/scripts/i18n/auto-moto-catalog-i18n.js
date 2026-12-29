@@ -41,11 +41,11 @@
     tagline: 'Motorcycle gear',
     heroStats: [
       { label: 'Products in the catalog' },
-      { label: 'Iran delivery' },
+      { label: 'International delivery' },
       { label: 'Motorcycle categories' }
     ],
     trustSignals: [
-      { label: 'US dollars, Iran delivery', desc: 'The amount on the card is for worldwide delivery. No price means quote only.' },
+      { label: 'US dollars, international delivery', desc: 'The amount on the card is for worldwide delivery. No price means quote only.' },
       { label: 'Postage after the order', desc: 'Shipping is calculated after weight, volume and destination.' },
       { label: 'WhatsApp consulting', desc: 'Send a clothing size or SKU on WhatsApp.' },
       { label: 'Single and bulk orders', desc: 'Personal use, workshops and motorcycle shops.' }
@@ -287,11 +287,11 @@
     tagline: 'معدات الدراجات النارية',
     heroStats: [
       { label: 'منتجات في الكتالوج' },
-      { label: 'تسليم إيران' },
+      { label: 'توصيل دولي' },
       { label: 'فئات الدراجة النارية' }
     ],
     trustSignals: [
-      { label: 'دولار أمريكي، تسليم إيران', desc: 'المبلغ على البطاقة للتسليم الدولي. بلا سعر يعني استعلام فقط.' },
+      { label: 'دولار أمريكي، توصيل دولي', desc: 'المبلغ على البطاقة للتسليم الدولي. بلا سعر يعني استعلام فقط.' },
       { label: 'الشحن بعد الطلب', desc: 'يُحسب الشحن بعد الوزن والحجم والوجهة.' },
       { label: 'استشارة واتساب', desc: 'أرسلوا المقاس أو رمز SKU عبر واتساب.' },
       { label: 'قطعي وجملة', desc: 'استخدام شخصي وورش ومتاجر دراجات نارية.' }

@@ -111,7 +111,7 @@ const HUB = {
   },
   en: {
     title: 'Auto-Moto | motorcycle gear and car parts | Bizdavar',
-    desc: 'Two separate shops: motorcycle gear with Iran-delivery USD, and car parts by inquiry only. Each section loads only its own data.',
+    desc: 'Two separate shops: motorcycle gear priced in USD with international delivery, and car parts by inquiry only. Each section loads only its own data.',
     h1: 'Auto-Moto',
     lead: 'Motorcycle gear and car parts stay separate. Open only the shop you need.',
     motoTitle: 'Motorcycle shop',
@@ -178,9 +178,9 @@ const CAR_H1 = {
 const COPY = {
   fa: { shop: 'فروشگاه موتورسیکلت', quote: 'استعلام قیمت', price: 'دلار · تحویل بین‌المللی', back: 'بازگشت به فروشگاه موتور', sku: 'کد کالا', cat: 'دسته', brand: 'برند', type: 'نوع کالا', inStock: 'موجود', outStock: 'ناموجود', ask: 'نیاز به استعلام', note: 'سایز، رنگ و موجودی پیش از سفارش تأیید می‌شود.', home: 'خانه', gallery: 'گالری تصاویر', facts: 'مشخصات' },
   tr: { shop: 'Motosiklet mağazası', quote: 'Teklif', price: 'USD · İran teslim', back: 'Mağazaya dön', sku: 'Ürün kodu', cat: 'Kategori', brand: 'Marka', type: 'Tür', inStock: 'Stokta', outStock: 'Stok yok', ask: 'Teklif gerekir', note: 'Beden, renk ve üretici teknik özellikleri bu sayfada yoktur; siparişten önce ayrıca doğrulanır.' },
-  en: { shop: 'Motorcycle shop', quote: 'Request a quote', price: 'USD · Iran delivery', back: 'Back to the shop', sku: 'Item code', cat: 'Category', brand: 'Brand', type: 'Type', inStock: 'In stock', outStock: 'Out of stock', ask: 'Quote only', note: 'Size, color and the maker’s technical specifications are not stored on this page and are confirmed before the order.' },
+  en: { shop: 'Motorcycle shop', quote: 'Request a quote', price: 'USD · International delivery', back: 'Back to the shop', sku: 'Item code', cat: 'Category', brand: 'Brand', type: 'Type', inStock: 'In stock', outStock: 'Out of stock', ask: 'Quote only', note: 'Size, color and the maker’s technical specifications are not stored on this page and are confirmed before the order.' },
   ru: { shop: 'Мотоэкипировка', quote: 'Запросить цену', price: 'USD · международная доставка', back: 'Назад в магазин', sku: 'Код', cat: 'Категория', brand: 'Бренд', type: 'Тип', inStock: 'В наличии', outStock: 'Нет в наличии', ask: 'Только запрос', note: 'Размер, цвет и технические данные производителя на этой странице не указаны и уточняются до заказа.' },
-  ar: { shop: 'متجر الدراجة', quote: 'استعلام', price: 'دولار · تسليم إيران', back: 'العودة للمتجر', sku: 'رمز المنتج', cat: 'الفئة', brand: 'العلامة', type: 'النوع', inStock: 'متوفر', outStock: 'غير متوفر', ask: 'استعلام فقط', note: 'المقاس واللون والمواصفات الفنية للمصنّع غير مسجلة هنا وتُؤكد قبل الطلب.' }
+  ar: { shop: 'متجر الدراجة', quote: 'استعلام', price: 'دولار · توصيل دولي', back: 'العودة للمتجر', sku: 'رمز المنتج', cat: 'الفئة', brand: 'العلامة', type: 'النوع', inStock: 'متوفر', outStock: 'غير متوفر', ask: 'استعلام فقط', note: 'المقاس واللون والمواصفات الفنية للمصنّع غير مسجلة هنا وتُؤكد قبل الطلب.' }
 };
 
 const CAT_NAME = {
@@ -256,7 +256,7 @@ ${alts}
       </div>
     </section>
   </main>
-  <script src="/assets/scripts/site-loader.js?v=20261229c"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261229d"></script>
   ${bootTag(`bizdavarPageInit(function () {
       renderBreadcrumbs([
         { page: 'home', url: 'index' },
@@ -392,14 +392,14 @@ function productDesc(loc, item, title, cat) {
   const priced = item.priceUsd != null && item.priceUsd !== '';
   const text = priced ? {
     tr: `${title}. ${brand} ${cat} motosiklet mağazasında, USD fiyat ve uluslararası teslim. Siparişten önce beden, renk ve üretici özelliğini doğrulayın.`,
-    en: `${title}. ${brand} ${cat} from the motorcycle shop, priced in USD with delivery to Iran. Confirm size, color and the maker specification before you order.`,
+    en: `${title}. ${brand} ${cat} from the motorcycle shop, priced in USD with international delivery. Ask about your country before you order. Confirm size, color and the maker specification before you order.`,
     ru: `${title}. ${cat} ${brand} в магазине мотоэкипировки: цена в USD, международная доставка. Размер, цвет и данные производителя уточняются до заказа.`,
-    ar: `${title}. ${cat} من ${brand} في متجر الدراجة، السعر بالدولار مع التسليم في إيران. يُؤكد المقاس واللون ومواصفات المصنّع قبل الطلب.`
+    ar: `${title}. ${cat} من ${brand} في متجر الدراجة، السعر بالدولار مع توصيل دولي. اسألوا عن بلدكم قبل الطلب. يُؤكد المقاس واللون ومواصفات المصنّع قبل الطلب.`
   } : {
     tr: `${title}. ${brand} ${cat} motosiklet mağazasında. Fiyat teklifle bildirilir ve uluslararası teslim planlanır. Siparişten önce beden, renk ve üretici özelliğini doğrulayın.`,
-    en: `${title}. ${brand} ${cat} from the motorcycle shop. The price is given on request, with delivery arranged to Iran. Confirm size, color and the maker specification before you order.`,
+    en: `${title}. ${brand} ${cat} from the motorcycle shop. The price is given on request, with international delivery. Ask about your country before you order. Confirm size, color and the maker specification before you order.`,
     ru: `${title}. ${cat} ${brand} в магазине мотоэкипировки. Цена по запросу, международная доставка. Размер, цвет и данные производителя уточняются до заказа.`,
-    ar: `${title}. ${cat} من ${brand} في متجر الدراجة. السعر عند الطلب، والتسليم إلى إيران. يُؤكد المقاس واللون ومواصفات المصنّع قبل الطلب.`
+    ar: `${title}. ${cat} من ${brand} في متجر الدراجة. السعر عند الطلب، مع توصيل دولي. اسألوا عن بلدكم قبل الطلب. يُؤكد المقاس واللون ومواصفات المصنّع قبل الطلب.`
   };
   return (text[loc.code] || `${title}. ${cat}. ${brand}`).replace(/\s+/g, ' ').slice(0, 280);
 }
@@ -484,7 +484,7 @@ function productHtml(loc, item, catId, images) {
       priceCurrency: 'USD',
       ...(item.priceUsd != null && item.priceUsd !== '' ? { price: String(item.priceUsd) } : {}),
       availability: availability,
-      areaServed: { '@type': 'Country', name: 'Iran' },
+      areaServed: ['en', 'ru', 'ar'].includes(loc.code) ? 'Worldwide' : { '@type': 'Country', name: 'Iran' },
       seller: {
         '@type': 'Organization',
         name: 'Bizdavar',
@@ -569,7 +569,7 @@ ${hreflang(item.id)}
     </article>
   </main>
   ${GALLERY_TAG}
-  <script src="/assets/scripts/site-loader.js?v=20261229c"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261229d"></script>
 </body>
 </html>
 `;

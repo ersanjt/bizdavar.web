@@ -1783,7 +1783,7 @@
     stockIn: 'В наличии',
     stockOut: 'Нет в наличии',
     stockAsk: 'Нужен запрос',
-    deliveryIranValue: 'Иран',
+    deliveryIranValue: 'Международная',
     currencyUsd: 'USD',
     priceQuoteValue: 'По запросу'
   };
@@ -1807,7 +1807,7 @@
     catalogCount: '{count} منتجًا في الكتالوج',
     catalogBrandAll: 'كل العلامات',
     quotePrice: 'طلب السعر',
-    priceIranLabel: 'تسليم إيران',
+    priceIranLabel: 'توصيل دولي',
     priceSellLabel: 'سعر الكتالوج',
     techConsultCta: 'طلب استشارة فنية',
     navTrust: 'لماذا Bizdavar',
@@ -1838,7 +1838,7 @@
     stockIn: 'متوفر',
     stockOut: 'غير متوفر',
     stockAsk: 'يحتاج استعلام',
-    deliveryIranValue: 'إيران',
+    deliveryIranValue: 'دولي',
     currencyUsd: 'دولار',
     priceQuoteValue: 'استعلام'
   };
@@ -3091,7 +3091,7 @@
     },
     officialNote: 'السعر على البطاقة بالدولار الأمريكي للتسليم الدولي. بلا سعر يعني استعلام فقط. لزيوت ألمانيا راجعوا <a href="liqui-moly">Liqui Moly</a> · <a href="auto-moto">أوتو-موتو</a> · <a href="car-parts">متجر الفرامل</a> · <a href="contact">اتصلوا بنا</a>',
     cta: { title: 'هل تريدون استعلاماً عن خوذة أو سترة أو بوت؟', desc: 'أرسلوا المقاس أو رمز SKU. تصلكم فاتورة مبدئية؛ الشحن يُؤكد بعد الطلب.', btnForm: 'نموذج استعلام', btnServices: 'الكتالوج' },
-    sticky: { label: 'استعلام معدات الدراجة النارية', hint: 'دولار أمريكي، تسليم إيران' },
+    sticky: { label: 'استعلام معدات الدراجة النارية', hint: 'دولار أمريكي، توصيل دولي' },
     geoText: 'توريد معدات الدراجات النارية — السعر على البطاقة بالدولار الأمريكي للتسليم الدولي.',
     related: [{ title: 'أوتو-موتو', desc: 'متجران منفصلان: المعدات والفرامل' }, { title: 'متجر الفرامل', desc: 'فحمات وأقراص حسب الماركة والموديل' }, { title: 'Liqui Moly', desc: 'زيوت وإضافات' }, { title: 'اتصلوا بنا', desc: 'مقاس الملابس أو رمز المنتج' }]
   };
