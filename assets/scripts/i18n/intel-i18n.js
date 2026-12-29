@@ -426,7 +426,7 @@
         { category: 'Dijital pazarlama', text: 'Yenilikçi dijital pazarlama stratejileriyle müşteri dönüşüm oranları belirgin şekilde arttı.', source: 'Kurucu LinkedIn gönderisi', year: '2024' },
         { category: 'Uygulama deneyimi', text: '11 ülkede 100+ web ve platform projesi — startup’tan fintech ve endüstri markalarına.', source: 'LinkedIn — Ersan J. Tabrizi', year: '2025' },
         { category: 'Fintech', text: 'ZedPay ekosistemi için ödeme platformları, yönetim panelleri ve Cloudflare güvenlik entegrasyonu.', source: 'Doğrulanmış profesyonel geçmiş', year: '2023–2025' },
-        { category: 'Endüstri', text: 'Endüstriyel ekipman tedarik yönetimi — Golgohar maden pompalarından uluslararası enstrümantasyona.', source: 'Kurucunun profesyonel geçmişi', year: '2015–2024' }
+        { category: 'Endüstri', text: 'Endüstriyel projeler için ekipman ve enstrümantasyon tedarik yönetimi.', source: 'Kurucunun profesyonel geçmişi', year: '2015–2024' }
       ],
       trustSignals: [
         'Şeffaf iletişim: info@bizdavar.com',
@@ -768,7 +768,7 @@
         { category: 'Digital marketing', text: 'Modern digital marketing strategies have measurably increased client conversion rates.', source: 'Founder LinkedIn post', year: '2024' },
         { category: 'Delivery experience', text: '100+ web and platform projects in 11 countries — from startups to fintech and industrial brands.', source: 'LinkedIn — Ersan J. Tabrizi', year: '2025' },
         { category: 'Fintech', text: 'Payment platforms, admin dashboards and Cloudflare security integration for the ZedPay ecosystem.', source: 'Verified professional record', year: '2023–2025' },
-        { category: 'Industry', text: 'Industrial equipment supply management — from Golgohar mine fire pumps to international instrumentation.', source: 'Founder’s professional record', year: '2015–2024' }
+        { category: 'Industry', text: 'Equipment and instrumentation supply management for industrial projects.', source: 'Founder’s professional record', year: '2015–2024' }
       ],
       trustSignals: [
         'Transparent contact: info@bizdavar.com',

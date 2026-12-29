@@ -57,8 +57,7 @@
     'Hatef Print': { category: 'Web design / printing and packaging', note: 'Case study — Hatef Print corporate site for printing and packaging; services, order flow and brand identity, plus equipment supply and office automation' },
     'Erst Investment': { category: 'Web design / investment', note: 'Case study — investment company website (hosting and DNS setup)' },
     'Mandella Chocolate': { category: 'Web design / café and restaurant', note: 'Case study — coffee and chocolate café in Palandöken Erzurum; QR menu, gallery and venue info' },
-    'Netino Host': { category: 'Web design / hosting', note: 'Case study — Persian hosting platform for web, VPS, email and domains; WHMCS and Iran market' },
-    'پتروشیمی تبریز': { category: 'Industrial supply / petrochemical', note: 'Case study — industrial equipment supply', name: 'Tabriz Petrochemical (TPCO)' }
+    'Netino Host': { category: 'Web design / hosting', note: 'Case study — Persian hosting platform for web, VPS, email and domains; WHMCS and Iran market' }
   };
 
   const tr = {
@@ -116,8 +115,7 @@
     'Hatef Print': { category: 'Web tasarım / baskı ve ambalaj', note: 'Örnek iş — Hatef Print kurumsal sitesi; matbaa ve ambalaj hizmetleri, sipariş süreci ve marka kimliği; ekipman tedariki ve ofis otomasyonu' },
     'Erst Investment': { category: 'Web tasarım / yatırım', note: 'Örnek iş — yatırım şirketi web sitesi (hosting ve DNS kurulumu)' },
     'Mandella Chocolate': { category: 'Web tasarım / kafe ve restoran', note: 'Örnek iş — Palandöken Erzurum kahve ve çikolata kafesi; QR menü, galeri ve mekan tanıtımı' },
-    'Netino Host': { category: 'Web tasarım / hosting', note: 'Örnek iş — Farsça hosting platformu; web, VPS, e-posta ve domain; WHMCS ve İran pazarı' },
-    'پتروشیمی تبریز': { category: 'Endüstriyel tedarik / petrokimya', note: 'Örnek iş — endüstriyel ekipman tedariki', name: 'Tabriz Petrochemical (TPCO)' }
+    'Netino Host': { category: 'Web tasarım / hosting', note: 'Örnek iş — Farsça hosting platformu; web, VPS, e-posta ve domain; WHMCS ve İran pazarı' }
   };
 
   const ruAsil = { category: 'Веб-дизайн / сервер и корпоративная почта', note: 'Кейс — сайт, сервер и корпоративная почта для бренда кормов ASIL в Дубае' };

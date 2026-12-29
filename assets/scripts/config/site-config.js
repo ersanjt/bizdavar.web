@@ -952,8 +952,7 @@ window.BIZDAVAR_CONFIG = {
     { name: 'Hatef Print', domain: 'hatefprint.com', url: 'https://www.hatefprint.com/', category: 'طراحی وب / چاپ و بسته‌بندی', role: 'case-study', internal: false, logo: 'assets/images/partners/hatef-print.png', note: 'نمونه‌کار — وبسایت مجتمع صنایع چاپ و بسته‌بندی هاتف؛ معرفی خدمات، روند سفارش و هویت برند' },
     { name: 'Erst Investment', domain: 'erstinvestment.com', url: 'https://erstinvestment.com', category: 'طراحی وب / سرمایه‌گذاری', role: 'case-study', internal: false, logo: 'assets/images/partners/erst-investment.svg', note: 'نمونه‌کار — وبسایت شرکت سرمایه‌گذاری (راه‌اندازی و پیکربندی hosting/DNS)' },
     { name: 'Mandella Chocolate', domain: 'mandellachocolate.com', url: 'https://mandellachocolate.com', category: 'طراحی وب / کافه و رستوران', role: 'case-study', internal: false, logo: 'assets/images/partners/mandella-chocolate.svg', note: 'نمونه‌کار — کافه قهوه و شکلات در ارزروم؛ منوی QR، گالری و معرفی مکان' },
-    { name: 'Netino Host', domain: 'netinohost.com', url: 'https://netinohost.com', category: 'طراحی وب / هاستینگ', role: 'case-study', internal: false, logo: 'assets/images/partners/netinohost.png', note: 'نمونه‌کار — پلتفرم فروش هاست، VPS، ایمیل و دامنه فارسی؛ WHMCS و بازار ایران' },
-    { name: 'پتروشیمی تبریز', domain: 'tpco.ir', category: 'تامین تجهیزات صنعتی / پتروشیمی', role: 'case-study', internal: false, hidden: true, logo: 'assets/images/partners/petrotabriz.png', note: 'نمونه‌کار — تامین تجهیزات صنعتی' }
+    { name: 'Netino Host', domain: 'netinohost.com', url: 'https://netinohost.com', category: 'طراحی وب / هاستینگ', role: 'case-study', internal: false, logo: 'assets/images/partners/netinohost.png', note: 'نمونه‌کار — پلتفرم فروش هاست، VPS، ایمیل و دامنه فارسی؛ WHMCS و بازار ایران' }
   ]
 };
 
