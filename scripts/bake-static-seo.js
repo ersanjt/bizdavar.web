@@ -197,7 +197,7 @@ const STATIC_HERO = {
   },
   'pages/fast.html': {
     fa: 'سایت انگلیسی برای آمریکا و اروپا در ۵ روز از ۹۹ دلار',
-    tr: 'ABD ve AB için 5 günde İngilizce site — $99 / ~€90’dan',
+    tr: '5 günde profesyonel web sitesi',
     en: 'English websites for US & EU in 5 days from $99',
     ru: 'Английский сайт для США и ЕС за 5 дней от $99',
     ar: 'موقع إنجليزي لأمريكا وأوروبا خلال ٥ أيام من ٩٩$'

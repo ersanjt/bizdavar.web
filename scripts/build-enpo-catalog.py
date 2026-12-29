@@ -1040,7 +1040,7 @@ def page_html(loc, hero_src, jumps, faq_ld):
   <div id="geoStrip"></div>
   <div id="relatedLinks"></div>
 </main>
-  <script src="/assets/scripts/site-loader.js?v=20261009a" data-after-seo="i18n/supply-catalog-i18n.js" data-after-page-i18n="lib/supply-brand-page.js,config/enpo-products.js" data-before-main="enpo-page.js"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261229b" data-after-seo="i18n/supply-catalog-i18n.js" data-after-page-i18n="lib/supply-brand-page.js,config/enpo-products.js" data-before-main="enpo-page.js"></script>
   <script>
     bizdavarPageInit(function () {{
       injectPageSeo('enpo', {{

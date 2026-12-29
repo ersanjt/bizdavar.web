@@ -1172,7 +1172,7 @@ window.BIZDAVAR_LOCALES = {
       svcTitle: 'Bizdavar Group kapsamlı çözümleri',
       svcDesc: 'Altı hizmet alanı — dijital, yazılım ve teknik (Tebriz)',
       svcDmDesc: 'Google Ads, Meta ve LinkedIn — USD/EUR ciro büyümesi.',
-      svcWebDesc: 'ABD ve AB için İngilizce site — fatura USD/EUR, 5 günde $99’dan.',
+      svcWebDesc: 'Kurumsal site veya mağaza 5 günde yayında — $99’dan, Türkçe destek.',
       svcSmmDesc: 'İçerik üretimi, sayfa yönetimi ve hedefli sosyal medya reklamları.',
       svcAppsDesc: 'Android ve iOS — App Store / Play yayını ve Stripe.',
       svcServerDesc: 'Kurulum, güvenlik, yedek, monitoring ve sunucu migrasyonu.',

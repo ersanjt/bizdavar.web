@@ -123,6 +123,9 @@
   function renderHero() {
     const el = document.getElementById('fastHeroContent');
     if (!el) return;
+    // Pre-rendered hero for this language: keep it so the first paint is not rebuilt.
+    const locale = window.BIZDAVAR_I18N?.getLocale?.() || document.documentElement.lang;
+    if (el.dataset.staticHero && el.dataset.staticHero === locale) return;
     const b = F.brand;
     const heroSrc = path(b.heroImage || 'assets/images/content/fast-hero.svg?v=20260901d');
     el.innerHTML = `
@@ -292,7 +295,7 @@
   const PLAN_SAMPLES = {
     basic: { name: 'Kaya One AG', href: 'pages/kaya-one.html', shot: 'assets/images/content/site-shots/kaya-one.jpg', tone: 'green' },
     store: { name: 'Marvispace', href: 'pages/marvispace.html', shot: 'assets/images/content/site-shots/marvispace.jpg', tone: 'rose' },
-    pro: { name: 'Marvelous Holding', href: 'https://marvelousholding.com/', shot: 'assets/images/content/site-shots/marvelous-holding.jpg', tone: 'blue' }
+    pro: { name: 'NIK Aesthetic', href: 'https://nikaesthetic.com/', shot: 'assets/images/content/site-shots/nik-aesthetic.jpg', tone: 'blue' }
   };
 
   function renderSpeedVisual() {
