@@ -1089,7 +1089,7 @@ window.BIZDAVAR_LOCALES = {
         { category: 'Dijital pazarlama', text: 'Modern dijital pazarlama stratejileriyle müşteri dönüşüm oranı belirgin şekilde arttı.', source: 'Kurucunun LinkedIn paylaşımı', year: '2024' },
         { category: 'Uygulama deneyimi', text: '11 ülkede 100+ özel web ve platform projesi — girişimlerden fintech ve sanayi markalarına kadar.', source: 'LinkedIn profili — Ersan J. Tabrizi', year: '2025' },
         { category: 'Fintech', text: 'Ödeme platformları, yönetim paneli ve Cloudflare güvenlik entegrasyonu — fintech projeleri için geliştirildi.', source: 'Doğrulanmış profesyonel kayıtlar', year: '2023–2025' },
-        { category: 'Sanayi', text: 'Endüstriyel ekipman tedarik yönetimi — Gol-Gohar madenlerinin yangın pompalarından uluslararası enstrümantasyon ekipmanlarına.', source: 'Sanati ve Europe Gayrimenkul kayıtları', year: '2015–2024' }
+        { category: 'Sanayi', text: 'Endüstriyel projeler için ekipman ve enstrümantasyon tedarik yönetimi.', source: 'Sanati ve Europe Gayrimenkul kayıtları', year: '2015–2024' }
       ]
     },
     geo: {
@@ -1796,7 +1796,7 @@ window.BIZDAVAR_LOCALES = {
         { category: 'Digital marketing', text: 'With modern digital marketing strategies, customer conversion rates increased significantly.', source: 'Founder\'s LinkedIn post', year: '2024' },
         { category: 'Delivery experience', text: '100+ custom web and platform projects across 11 countries — from startups to fintech and industrial brands.', source: 'LinkedIn profile — Ersan J. Tabrizi', year: '2025' },
         { category: 'Fintech', text: 'Built and launched payment platforms, management dashboards, and Cloudflare security integration for fintech projects.', source: 'Verified professional record', year: '2023–2025' },
-        { category: 'Industry', text: 'Managed industrial equipment supply — from fire pumps for Gol-Gohar mines to international instrumentation equipment.', source: 'Sanat Moharek (Sanatm) & Europe Gayrimenkul records', year: '2015–2024' }
+        { category: 'Industry', text: 'Equipment and instrumentation supply management for industrial projects.', source: 'Founder’s professional record', year: '2015–2024' }
       ]
     },
     geo: {
