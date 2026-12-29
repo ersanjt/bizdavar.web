@@ -225,7 +225,7 @@ const COPY = {
     wa: 'WhatsApp',
     contact: 'Contact',
     stickyLabel: 'Motorcycle gear quote',
-    stickyHint: 'US dollars, Iran delivery',
+    stickyHint: 'US dollars, international delivery',
     geo: 'Motorcycle gear supply — prices on the card are in US dollars, for worldwide delivery.',
     related: [
       ['Auto-Moto', 'auto-moto', 'Two separate shops: gear and brakes'],
@@ -365,7 +365,7 @@ const COPY = {
     wa: 'واتساب',
     contact: 'اتصلوا بنا',
     stickyLabel: 'استعلام معدات الدراجة النارية',
-    stickyHint: 'دولار أمريكي، تسليم إيران',
+    stickyHint: 'دولار أمريكي، توصيل دولي',
     geo: 'توريد معدات الدراجات النارية — السعر على البطاقة بالدولار الأمريكي للتسليم الدولي.',
     related: [
       ['أوتو-موتو', 'auto-moto', 'متجران منفصلان: المعدات والفرامل'],
@@ -603,7 +603,7 @@ ${alts}
       <p data-i18n="autoMotoPage.cta.desc">${esc(t.ctaDesc)}</p>
       <div class="hero__actions hero__actions--center">
         <a href="${p}/pages/contact?service=auto-moto&product=Auto-Moto" class="btn btn--primary" id="autoCtaForm" data-i18n="autoMotoPage.cta.btnForm">${esc(t.btnForm)}</a>
-        <a href="https://wa.me/989305880135" class="btn btn--green" id="autoCtaWhatsapp" data-i18n="common.whatsapp">${esc(t.wa)}</a>
+        <a href="https://wa.me/${['en', 'ru', 'ar'].includes(loc.code) ? '905010676486' : '989305880135'}" class="btn btn--green" id="autoCtaWhatsapp" data-i18n="common.whatsapp">${esc(t.wa)}</a>
         <a href="${p}/pages/products#supply" class="btn btn--yellow" data-i18n="autoMotoPage.cta.btnServices">${esc(t.btnCatalog)}</a>
       </div>
     </div>
@@ -615,7 +615,7 @@ ${alts}
       <span data-i18n="autoMotoPage.sticky.hint">${esc(t.stickyHint)}</span>
     </div>
     <div class="auto-sticky-cta__actions">
-      <a href="https://wa.me/989305880135" class="btn btn--green" id="autoStickyWa" data-i18n="common.whatsapp">${esc(t.wa)}</a>
+      <a href="https://wa.me/${['en', 'ru', 'ar'].includes(loc.code) ? '905010676486' : '989305880135'}" class="btn btn--green" id="autoStickyWa" data-i18n="common.whatsapp">${esc(t.wa)}</a>
       <a href="${p}/pages/contact?service=auto-moto&product=Auto-Moto" class="btn btn--yellow auto-btn-inquiry" data-i18n="common.contact">${esc(t.contact)}</a>
     </div>
   </div>
