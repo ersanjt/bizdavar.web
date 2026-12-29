@@ -498,7 +498,10 @@ window.BIZDAVAR_INTEL = {
       { type: 'jooyeshgar', label: 'پروفایل B2B جویشگر — ایران', url: 'https://www.jooyeshgar.com/company/det-29884' },
       { type: 'portfolio', label: 'نمونه‌کارهای منتشرشده', url: 'pages/portfolio.html' }
     ],
+    // Client work: what was delivered, in our words. A client's own words go in only with their consent.
     highlights: [
+      { category: 'مشتری — کلینیک زیبایی', name: 'NIK Aesthetic', text: 'طراحی وبسایت، سئو و بهینه‌سازی برای جستجوی هوش مصنوعی (GEO) برای کلینیک زیبایی نیک استتیک.', logo: 'assets/images/partners/nikaesthetic.png', url: 'https://nikaesthetic.com', source: 'nikaesthetic.com' },
+      { category: 'مشتری — چاپ و بسته‌بندی', name: 'Hatef Print', text: 'تامین تجهیزات و طراحی اتوماسیون اداری برای مجتمع چاپ و بسته‌بندی هاتف.', logo: 'assets/images/partners/hatef-print.png', url: 'https://www.hatefprint.com/', source: 'hatefprint.com' },
       {
         category: 'نمایشگاه و فناوری',
         text: 'واحد فناور «ایمن سهند پدیده» (پارک علم و فناوری دانشگاه تبریز) — معرفی «دستگاه هوشمند ضدعفونی دست» در فهرست واحدهای RINOTEX 1400؛ طراحی و تولید توسط تیم بیزدوار (دی ۱۳۹۸ — شهریور ۱۴۰۱).',
@@ -556,7 +559,7 @@ window.BIZDAVAR_INTEL = {
       {
         category: 'صنعت',
         text: 'مدیریت تامین تجهیزات صنعتی — از پمپ آتش‌نشانی معادن گل‌گهر تا تجهیزات ابزار دقیق بین‌المللی.',
-        source: 'سوابق Sanatm و Europe Gayrimenkul',
+        source: 'سوابق حرفه‌ای بنیان‌گذار',
         year: '2015–2024'
       }
     ],

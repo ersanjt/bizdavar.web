@@ -1068,9 +1068,10 @@
           ${I.socialProof.highlights.map(h => `
             <article class="intel-proof-card">
               <span class="intel-proof-card__cat">${h.category}</span>
+              ${h.logo ? `<img src="/${h.logo}" alt="${h.name}" width="120" height="48" loading="lazy" style="width:auto;max-width:120px;height:48px;object-fit:contain;margin:0.6rem 0">` : ''}
               <p>${h.text}</p>
               <footer>
-                <cite>${h.source}</cite>
+                <cite>${h.url ? `<a href="${h.url}" target="_blank" rel="noopener" dir="ltr">${h.source}</a>` : h.source}</cite>
                 ${h.year ? `<span class="intel-proof-card__year">${h.year}</span>` : ''}
               </footer>
             </article>
