@@ -11775,3 +11775,13 @@ html[dir="ltr"] body[data-page="home"] .service-card--media::before {
     transform: none;
   }
 }
+
+/* Hero link colours must not hide the yellow quote chip */
+.page-hero a.intent-nav__chip--cta,
+.page-hero a.intent-nav__chip--cta:hover { color: var(--navy, #16163f); }
+
+/* The privacy tick keeps its natural size and the sentence stays one line of text */
+.form-group .form-checkbox,
+.form-checkbox { display: block; line-height: 1.7; }
+.form-group .form-checkbox input[type="checkbox"],
+.form-checkbox input[type="checkbox"] { width: 1.15rem; height: 1.15rem; min-height: 0; margin: 0; padding: 0; vertical-align: -0.2em; }

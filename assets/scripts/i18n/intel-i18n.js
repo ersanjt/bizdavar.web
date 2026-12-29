@@ -415,6 +415,8 @@
         { type: 'portfolio', label: 'Yayınlanan portfolyo', url: 'pages/portfolio.html' }
       ],
       highlights: [
+        { category: 'Müşteri — estetik klinik', name: 'NIK Aesthetic', text: 'NIK Aesthetic kliniği için web sitesi tasarımı, SEO ve yapay zekâ aramaları için optimizasyon (GEO).', logo: 'assets/images/partners/nikaesthetic.png', url: 'https://nikaesthetic.com', source: 'nikaesthetic.com' },
+        { category: 'Müşteri — baskı ve ambalaj', name: 'Hatef Print', text: 'Hatef Print matbaa ve ambalaj tesisi için ekipman tedariki ve ofis otomasyonu tasarımı.', logo: 'assets/images/partners/hatef-print.png', url: 'https://www.hatefprint.com/', source: 'hatefprint.com' },
         { category: 'Fuar ve teknoloji', text: '“Imen Sahand Padideh” teknopark birimi (Tebriz Üniversitesi) — RINOTEX 1400’de akıllı el dezenfektanı; tasarım ve üretim Bizdavar ekibi (2019–2022).', source: 'RINOTEX — Rabe Rashidi', year: '2021' },
         { category: 'Fuar ve teknoloji', text: '“Middle East Development Technology Processors” (Bizdavar) 9. RINOTEX 1400 — ICT zonunda 12 m² stant.', source: 'RINOTEX — Rabe Rashidi', year: '2021' },
         { category: 'Ürün ve inovasyon', text: 'IRIB — Tebriz Üniversitesi fuarından video haber; valinin katılımıyla Bizdavar ürünleri tanıtıldı.', source: 'IRIB Haber Ajansı', year: '2020' },
@@ -424,7 +426,7 @@
         { category: 'Dijital pazarlama', text: 'Yenilikçi dijital pazarlama stratejileriyle müşteri dönüşüm oranları belirgin şekilde arttı.', source: 'Kurucu LinkedIn gönderisi', year: '2024' },
         { category: 'Uygulama deneyimi', text: '11 ülkede 100+ web ve platform projesi — startup’tan fintech ve endüstri markalarına.', source: 'LinkedIn — Ersan J. Tabrizi', year: '2025' },
         { category: 'Fintech', text: 'ZedPay ekosistemi için ödeme platformları, yönetim panelleri ve Cloudflare güvenlik entegrasyonu.', source: 'Doğrulanmış profesyonel geçmiş', year: '2023–2025' },
-        { category: 'Endüstri', text: 'Endüstriyel ekipman tedarik yönetimi — Golgohar maden pompalarından uluslararası enstrümantasyona.', source: 'Sanati ve Europe Gayrimenkul geçmişi', year: '2015–2024' }
+        { category: 'Endüstri', text: 'Endüstriyel ekipman tedarik yönetimi — Golgohar maden pompalarından uluslararası enstrümantasyona.', source: 'Kurucunun profesyonel geçmişi', year: '2015–2024' }
       ],
       trustSignals: [
         'Şeffaf iletişim: info@bizdavar.com',
@@ -755,6 +757,8 @@
         { type: 'portfolio', label: 'Published portfolio', url: 'pages/portfolio.html' }
       ],
       highlights: [
+        { category: 'Client — aesthetic clinic', name: 'NIK Aesthetic', text: 'Website design, SEO and optimisation for AI search (GEO) for the NIK Aesthetic clinic.', logo: 'assets/images/partners/nikaesthetic.png', url: 'https://nikaesthetic.com', source: 'nikaesthetic.com' },
+        { category: 'Client — print and packaging', name: 'Hatef Print', text: 'Equipment supply and office automation design for the Hatef Print printing and packaging plant.', logo: 'assets/images/partners/hatef-print.png', url: 'https://www.hatefprint.com/', source: 'hatefprint.com' },
         { category: 'Exhibitions & technology', text: '“Imen Sahand Padideh” tech-park unit (Tabriz University) — smart hand sanitizer at RINOTEX 1400; design and production by Bizdavar (2019–2022).', source: 'RINOTEX — Rabe Rashidi', year: '2021' },
         { category: 'Exhibitions & technology', text: '“Middle East Development Technology Processors” (Bizdavar) at 9th RINOTEX 1400 — 12 m² booth in ICT zone.', source: 'RINOTEX — Rabe Rashidi', year: '2021' },
         { category: 'Products & innovation', text: 'IRIB video report from Tabriz University exhibition — Bizdavar devices with provincial governor attendance.', source: 'IRIB News Agency', year: '2020' },
@@ -764,7 +768,7 @@
         { category: 'Digital marketing', text: 'Modern digital marketing strategies have measurably increased client conversion rates.', source: 'Founder LinkedIn post', year: '2024' },
         { category: 'Delivery experience', text: '100+ web and platform projects in 11 countries — from startups to fintech and industrial brands.', source: 'LinkedIn — Ersan J. Tabrizi', year: '2025' },
         { category: 'Fintech', text: 'Payment platforms, admin dashboards and Cloudflare security integration for the ZedPay ecosystem.', source: 'Verified professional record', year: '2023–2025' },
-        { category: 'Industry', text: 'Industrial equipment supply management — from Golgohar mine fire pumps to international instrumentation.', source: 'Sanatm and Europe Gayrimenkul record', year: '2015–2024' }
+        { category: 'Industry', text: 'Industrial equipment supply management — from Golgohar mine fire pumps to international instrumentation.', source: 'Founder’s professional record', year: '2015–2024' }
       ],
       trustSignals: [
         'Transparent contact: info@bizdavar.com',

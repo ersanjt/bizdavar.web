@@ -841,7 +841,7 @@ function buildProductPages() {
     <div id="relatedLinks"></div>
   </main>
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
-  <script src="/assets/scripts/site-loader.js?v=20261229d"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261230b"></script>
   <script src="/assets/scripts/page-boot/blue-print-product.js?v=20261028a"></script>
 </body>
 </html>
@@ -978,7 +978,7 @@ function buildHub() {
     <div id="geoStrip"></div>
     <div id="relatedLinks"></div>
   </main>
-  <script src="/assets/scripts/site-loader.js?v=20261229d" data-after-seo="i18n/supply-catalog-i18n.js" data-after-page-i18n="lib/supply-brand-page.js,config/blue-print-products.js" data-before-main="blue-print-page.js"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261230b" data-after-seo="i18n/supply-catalog-i18n.js" data-after-page-i18n="lib/supply-brand-page.js,config/blue-print-products.js" data-before-main="blue-print-page.js"></script>
   <script src="/assets/scripts/page-boot/blue-print.js?v=20261028a"></script>
 </body>
 </html>
