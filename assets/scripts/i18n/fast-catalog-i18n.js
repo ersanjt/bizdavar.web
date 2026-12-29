@@ -150,6 +150,7 @@
     brand: {
       eyebrow: 'Bizdavar Group özel ürünü',
       headline: '5 günde profesyonel web sitesi',
+      heroAlt: 'Fast Web Studio masaüstü ve mobil site örneği',
       subtitle: 'Bu hafta yayına geç — İstanbul ekibi, Türkçe destek, $99’dan',
       description: 'Fast Web Studio Türkiye işletmeleri için kurumsal site, mağaza veya landing teslim eder: form, WhatsApp, temel SEO ve Netinode hosting. Panel veya uygulama gerektiğinde aynı Bizdavar ekibi devam eder.'
     },
@@ -211,38 +212,38 @@
       { feature: 'Teslim süresi', basic: '5 gün', store: '5 gün', pro: '5–7 gün' }
     ],
     timeline: [
-      { num: '1', title: '1. gün — Keşif', desc: 'Zoom / Meet veya WhatsApp, logo, marka renkleri, İngilizce metin ve referans siteler.' },
+      { num: '1', title: '1. gün — Keşif', desc: 'Zoom / Meet veya WhatsApp, logo, marka renkleri, metinler ve beğendiğiniz örnek siteler.' },
       { num: '2', title: '2. gün — Tasarım', desc: 'Ana sayfa ve site yapısı. Geliştirmeden önce onayınız.' },
       { num: '3', title: '3. gün — Geliştirme', desc: 'Kodlama, iletişim formu, WhatsApp ve sosyal bağlantılar.' },
       { num: '4', title: '4. gün — Mağaza', desc: 'Mağaza planlarında: ürünler, ödeme geçidi ve test alışverişi.' },
       { num: '5', title: '5. gün — Yayın', desc: 'Yönetim eğitimi, domain transferi ve yayına alma.' }
     ],
     audiences: [
-      { title: 'ABD startup ve SaaS', desc: 'İngilizce tek sayfa, form ve Stripe veya takvim CTA — bu hafta yayında, fatura USD.' },
-      { title: 'AB KOBİ', desc: 'İngilizce kurumsal site (gerekirse yerel dil), fatura EUR, hosting Netinode.' },
-      { title: 'Dolar veya euro satan mağazalar', desc: 'WooCommerce, başlangıç ürünleri ve Stripe/PayPal ödeme.' },
+      { title: 'Yeni kurulan işletmeler', desc: 'Tek sayfalık kurumsal site, iletişim formu ve WhatsApp düğmesi — içerik hazırsa 5 günde yayında.' },
+      { title: 'KOBİ ve hizmet firmaları', desc: 'Hizmetlerinizi anlatan ve teklif talebi toplayan Türkçe kurumsal site; gerekirse ikinci dil eklenir.' },
+      { title: 'Online satışa başlayan mağazalar', desc: 'WooCommerce kurulumu, ilk ürünler, sepet ve yönetim eğitimi.' },
       { title: 'Kapasitesi dolu ajanslar', desc: 'Stüdyonuz doluyken white-label veya ortak markalı 5 günlük teslim.' },
       { title: 'Hosting, SaaS ve platformlar', desc: 'Web hosting, VPS veya panel — netinohost.com gibi; Fast veya özel Bizdavar tasarımı.' }
     ],
     whyChoose: [
       { title: 'Gerçek hız', desc: 'Belirsiz vaat yok — günlük ilerleme Zoom, Meet veya WhatsApp’ta.' },
-      { title: 'İngilizce-öncelikli tasarım', desc: 'LTR arayüz, mobil-öncelikli ve Core Web Vitals — RTL ikinci dil olarak.' },
+      { title: 'Mobil öncelikli tasarım', desc: 'Önce telefon için tasarlanır; hız ve Core Web Vitals dikkate alınır.' },
       { title: 'Bizdavar güvencesi', desc: '11 ülkede 12+ yıl ve 100+ dijital proje.' },
-      { title: 'USD veya EUR fatura', desc: 'Kart, PayPal veya havale — para birimi başlamadan yazılı netleşir.' }
+      { title: 'Net fiyat ve ödeme', desc: 'Kapsam, fiyat ve ödeme yöntemi iş başlamadan yazılı olarak netleşir.' }
     ],
     faq: [
       { q: 'Gerçekten 5 günde teslim ediyor musunuz?', a: 'Evet — içerik hazırsa Temel ve Mağaza planları için. Pro planlar 5–7 gün sürebilir. Başlamadan önce WhatsApp\'ta net süre onaylanır.' },
       { q: 'Hosting ve domain fiyata dahil mi?', a: `Tasarım ve kurulum ayrıdır. Domain ve hosting için ${ni('Netinode Shop', true)} (Bizdavar altyapısı) veya ${ni('netinode.net')} — rehberlik de ederiz.` },
       { q: 'Siteyi sonra genişletebilir miyim?', a: 'Evet. Temel ile başlayıp Mağaza veya Pro\'ya yükseltebilirsiniz. Bizdavar aynı projeyi sürdürür — hatta <a href="custom-web-app">özel web & uygulama</a>ya.' },
       { q: 'Ödeme nasıl yapılır?', a: 'Genelde %50 peşin, %50 teslimden önce — havale, kart veya uluslararası yöntemler. Detaylar WhatsApp\'ta netleşir.' },
-      { q: 'İran dışındaki işletmelerle çalışıyor musunuz?', a: 'Evet — Türkiye, İran, BAE ve Avrupa\'da siteler kuruldu. Türkçe, Farsça ve İngilizce danışmanlık.' },
+      { q: 'Hangi ülkelerdeki işletmelerle çalışıyorsunuz?', a: 'Evet — Türkiye, İran, BAE ve Avrupa\'da siteler kuruldu. Türkçe, Farsça ve İngilizce danışmanlık.' },
       { q: 'Fast ile özel proje arasındaki fark nedir?', a: 'Fast sabit fiyatlı hızlı lansman içindir. Büyük projeler <a href="custom-web-app">özel web & uygulama</a> veya <a href="services#web-design">web tasarım hizmetlerimiz</a> üzerinden yürür.' },
       { q: 'Mobil uygulama da yapıyor musunuz?', a: 'Evet — uygulama, PWA ve özel paneller <a href="custom-web-app">özel web & uygulama</a> sayfasında.' },
       { q: 'İçerik ve fotoğrafları kim verir?', a: 'Metin ve logoyu siz gönderirsiniz; yapı, tasarım ve geliştirmeyi biz yaparız. İçerik hazır değilse 5 günlük süre hazır olunca başlar — <a href="articles/website-speed-5-days">5 günlük checklist</a>.' }
     ],
     speedHighlights: [
       { title: 'Ölçülebilir hız', desc: 'Net günlük kilometre taşları — “sonra haber veririz” değil.' },
-      { title: 'Profesyonel tasarım', desc: 'Mobil öncelikli ve net CTA. Farsça sayfalar RTL ve Vazirmatn; İngilizce planlar LTR.' },
+      { title: 'Profesyonel tasarım', desc: 'Mobil öncelikli, sade ve ziyaretçiyi iletişime yönlendiren sayfalar.' },
       { title: 'Teknik uzmanlık', desc: 'Form, WhatsApp, temel SEO, analitik ve yönetim eğitimi.' },
       { title: 'Yola devam', desc: 'Fast’ten mağaza, çok dil, panel veya uygulamaya — aynı ekip.' }
     ],

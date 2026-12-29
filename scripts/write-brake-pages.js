@@ -57,7 +57,7 @@ ${alts}
     <div id="geoStrip"></div>
     <div id="relatedLinks"></div>
   </main>
-  <script src="/assets/scripts/site-loader.js?v=20261028c" data-before-main="brakes-page.js"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261229b" data-before-main="brakes-page.js"></script>
   ${bootTag(`bizdavarPageInit(function () {
       injectPageSeo('carParts', {
         canonical: '${canonical}',
