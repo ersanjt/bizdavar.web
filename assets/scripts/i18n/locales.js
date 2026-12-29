@@ -1532,7 +1532,7 @@ window.BIZDAVAR_LOCALES = {
       catalogCount: '{count} products in catalog',
       catalogBrandAll: 'All brands',
       quotePrice: 'Request price',
-      priceIranLabel: 'Iran delivery',
+      priceIranLabel: 'International delivery',
       priceSellLabel: 'Catalog price',
       techConsultCta: 'Request technical consulting',
       navTrust: 'Why Bizdavar',
@@ -1563,7 +1563,7 @@ window.BIZDAVAR_LOCALES = {
       stockIn: 'In stock',
       stockOut: 'Out of stock',
       stockAsk: 'Quote required',
-      deliveryIranValue: 'Iran',
+      deliveryIranValue: 'International',
       currencyUsd: 'USD',
       priceQuoteValue: 'Quote'
     },
