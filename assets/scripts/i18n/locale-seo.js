@@ -7,8 +7,8 @@
   const seoByLang = {
     fa: {
       home: {
-        seoTitle: 'بیزدوار گروپ | طراحی سایت، بازاریابی دیجیتال و تامین صنعتی',
-        seoDescription: 'طراحی سایت، بازاریابی دیجیتال و تامین صنعتی. مشاوره رایگان — در سراسر جهان.',
+        seoTitle: 'بیزدوار گروپ | تامین تجهیزات صنعتی، ابزار دقیق و طراحی سایت',
+        seoDescription: 'تامین تجهیزات صنعتی و ابزار دقیق VEGA، Prosense و Gamak، در کنار طراحی سایت و بازاریابی دیجیتال. استعلام قیمت و مشاوره رایگان.',
         seoKeywords: 'بیزدوار, Bizdavar Group, طراحی سایت, بازاریابی دیجیتال, FXGuard, VEGA, UWT, Prosense, Liqui Moly, Fast Web Studio'
       },
       about: {
