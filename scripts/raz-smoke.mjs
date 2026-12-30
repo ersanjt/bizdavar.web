@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {randomBytes} from "node:crypto";
 const tok=()=>randomBytes(32).toString("hex");
-const base=new URL(process.argv[2]||"https://bizdavar.com/games/spy/");
+const base=new URL(process.argv[2]||"https://play.bizdavar.com/spy/");
 async function call(b,status=200){
  const r=await fetch(new URL("rooms.php",base),{method:"POST",headers:{"content-type":"application/json","origin":base.origin},body:JSON.stringify(b)});
  assert.equal(r.status,status);assert.match(r.headers.get("cache-control")||"",/no-store/);return r.json();
@@ -28,5 +28,5 @@ if(base.hostname==="127.0.0.1"){
  assert.equal((await call({action:"state",code:h.code,token:g.token})).phase,"lobby");
  await call({action:"config",code:h.code,token:h.token,spies:1});
  console.log("PASS: authenticated write cap, isolated token, read-only polling");
- const payload={id:randomBytes(16).toString("hex"),event:"started",language:"fa",players:6,difficulty:"hard",category:"food"};for(let i=0;i<2;i++){const r=await fetch(new URL("metrics.php",base),{method:"POST",headers:{"content-type":"application/json","origin":"https://bizdavar.com"},body:JSON.stringify(payload)});assert.equal(r.status,204)}}
+ const payload={id:randomBytes(16).toString("hex"),event:"started",language:"fa",players:6,difficulty:"hard",category:"food"};for(let i=0;i<2;i++){const r=await fetch(new URL("metrics.php",base),{method:"POST",headers:{"content-type":"application/json","origin":"https://play.bizdavar.com"},body:JSON.stringify(payload)});assert.equal(r.status,204)}}
 console.log("PASS: pages, six clients, privacy, 5 rounds, words, concurrency, authorization, votes, reconnect and leave");

@@ -1,5 +1,5 @@
 /* Bizdavar Play character universe. Original art atlas, 3 columns × 2 rows. */
-.character{display:block;flex:none;aspect-ratio:1;background-image:url('/games/spy/universe-v22.webp');background-repeat:no-repeat;background-size:300% 200%;background-position:0 0;background-color:#073128;border-radius:18px;overflow:hidden;isolation:isolate}
+.character{display:block;flex:none;aspect-ratio:1;background-image:url('/spy/universe-v22.webp');background-repeat:no-repeat;background-size:300% 200%;background-position:0 0;background-color:#073128;border-radius:18px;overflow:hidden;isolation:isolate}
 .char-bizi{background-position:0 0}.char-spy{background-position:50% 0}.char-mafia{background-position:100% 0}.char-mime{background-position:0 100%}.char-quiz{background-position:50% 100%}.char-truth{background-position:100% 100%}
 body[data-game] .tile{position:relative;padding:0 0 20px;min-height:0;overflow:hidden;border:1px solid #49665a;box-shadow:0 12px 24px #0002;background:linear-gradient(140deg,var(--tile,#253d39),#142625 82%)}
 body[data-game] .tile .character{width:100%;border-radius:0;aspect-ratio:1;background-size:300% 200%;border-bottom:1px solid #ffffff14}

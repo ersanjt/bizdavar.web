@@ -19,6 +19,7 @@ jobs:
         run: php -v && php -m | grep -i pdo_sqlite
       - name: Validate syntax
         run: |
+          php -l games/spy/origin-lib.php
           php -l games/spy/rooms.php
           php -l games/spy/metrics.php
           php -l games/spy/account.php

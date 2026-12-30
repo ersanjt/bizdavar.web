@@ -7,7 +7,7 @@ const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.clas
 function button(label,fn,cls){const b=el("button",cls,label);b.type="button";b.onclick=fn;return b}
 const list=c=>el("ul","profile-list");
 async function api(action,extra={}){
- const r=await fetch("/games/spy/account.php",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({action,...extra}),cache:"no-store"});
+ const r=await fetch("/spy/account.php",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({action,...extra}),cache:"no-store"});
  if(!r.ok)throw Error("request");
  return r.json();
 }
@@ -17,7 +17,7 @@ function field(form,label,type,name,auto){const l=el("label","",label),v=el("inp
 let googleEnabled=false;
 const G={en:["Continue with Google","Confirm deletion with Google","Google sign-in was cancelled or unavailable."],fa:["ورود با گوگل","تأیید حذف حساب با گوگل","ورود گوگل لغو شد یا در دسترس نیست."],tr:["Google ile devam et","Google ile silmeyi onayla","Google girişi iptal edildi veya kullanılamıyor."],ru:["Войти через Google","Подтвердить удаление через Google","Вход через Google отменён или недоступен."]}[document.documentElement.lang];
 function googleForm(mode){
- const f=el("form","google-form");f.method="POST";f.action="/games/spy/google-login.php";
+ const f=el("form","google-form");f.method="POST";f.action="/spy/google-login.php";
  for(const [name,value] of [["locale",document.documentElement.lang],["mode",mode]]){const x=el("input");x.type="hidden";x.name=name;x.value=value;f.append(x)}
  const b=el("button","google-button",G[mode==="delete"?1:0]);b.type="submit";f.append(b);
  f.onsubmit=async e=>{e.preventDefault();b.disabled=true;try{const r=await fetch(f.action,{method:"POST",credentials:"same-origin",redirect:"error",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f))});if(!r.ok)throw Error();const data=await r.json();const u=new URL(data.url);if(u.origin!=="https://accounts.google.com"||u.pathname!=="/o/oauth2/v2/auth")throw Error();location.assign(u.href)}catch{msg.textContent=G[2];b.disabled=false}};return f;
