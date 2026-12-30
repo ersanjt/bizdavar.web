@@ -147,6 +147,20 @@ AddType 'text/html; charset=UTF-8' .html
   RewriteRule ^(\.github|database|promo-video|scripts|docs)(/|$) - [F,L]
   RewriteRule ^(package\.json|README\.md)$ - [F,L]
 
+  # ── shop.bizdavar.com: the motorcycle shop, same document root ──────────
+  # Main host: every shop URL moves permanently to the shop host.
+  RewriteCond %{HTTP_HOST} ^(www\.)?bizdavar\.com$ [NC]
+  RewriteRule ^pages/motorcycle([/.]|$) https://shop.bizdavar.com%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^(www\.)?bizdavar\.com$ [NC]
+  RewriteRule ^sitemap-motorcycle\.xml$ https://shop.bizdavar.com/sitemap-motorcycle.xml [R=301,L]
+  # Shop host: home is the shop, and anything that is not the shop belongs to the main host.
+  RewriteCond %{HTTP_HOST} ^shop\.bizdavar\.com$ [NC]
+  RewriteRule ^robots\.txt$ robots-shop.txt [END]
+  RewriteCond %{HTTP_HOST} ^shop\.bizdavar\.com$ [NC]
+  RewriteRule ^(index\.html)?$ https://shop.bizdavar.com/pages/motorcycle/ [R=301,L]
+  RewriteCond %{HTTP_HOST} ^shop\.bizdavar\.com$ [NC]
+  RewriteRule !^(assets/|media/|api/|\.well-known/|sitemap-motorcycle\.xml$|robots-shop\.txt$|404\.html$|favicon|((tr|en|ru|ar)/)?pages/motorcycle([/.]|$)) https://bizdavar.com%{REQUEST_URI} [R=301,L]
+
   # PHP API & admin — do not rewrite to .html
   RewriteRule ^api/ - [L]
   RewriteRule ^admin/ - [L]
@@ -179,7 +193,7 @@ AddType 'text/html; charset=UTF-8' .html
   RewriteRule ^index\.html$ / [R=301,L,NC]
 
   # /fa/ prefix → root (Persian is default, no /fa/ in URLs)
-  RewriteRule ^fa/?(.*)$ /$1 [R=301,L]
+  RewriteRule ^fa(?:/(.*))?$ /$1 [R=301,L]
 
   # Geo language on entry: pick the locale from Cloudflare's CF-IPCountry before any Persian
   # HTML loads, instead of the client-side redirect in i18n.js (same map as GEO_MAP there).
@@ -188,7 +202,7 @@ AddType 'text/html; charset=UTF-8' .html
   RewriteCond %{ENV:REDIRECT_STATUS} ^$
   RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
   RewriteCond %{QUERY_STRING} !(^|&)lang= [NC]
-  RewriteCond %{HTTP_REFERER} !^https?://(www\.)?bizdavar\.com [NC]
+  RewriteCond %{HTTP_REFERER} !^https?://((www|shop)\.)?bizdavar\.com [NC]
   RewriteCond %{HTTP_USER_AGENT} !(bot|crawl|spider|slurp|google|bing|yandex|baidu|facebookexternalhit|whatsapp|telegram|skype|discord|preview|chatgpt|anthropic|perplexity|cohere|meta-external) [NC]
   RewriteCond %{HTTP_COOKIE} !(^|;\s*)bd_locale=fa(;|$)
   RewriteRule ^(pages/[^.]*(\.html)?)?$ - [E=BD_GEO:1]
