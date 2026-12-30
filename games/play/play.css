@@ -23,3 +23,5 @@ body[data-game=hub] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .t
 body[data-game] .grid .tile:nth-child(5) .character{grid-row:1/4;margin:0 auto;width:82%}
 .grid .tile:nth-child(5) :is(h2,p,strong){margin:0 0 6px!important;padding:0!important}}
 @media(max-width:380px){body[data-game] .tile h2{font-size:1rem}body[data-game] .tile :is(h2,p,strong){margin-inline:12px}}
+
+.howto{margin:2rem 0;padding:1.25rem 1.5rem;border:1px solid rgba(255,255,255,.14);border-radius:18px}.howto h2{margin:0 0 .75rem;font-size:1.25rem}.howto ol{margin:0;padding-inline-start:1.4rem;line-height:1.8}

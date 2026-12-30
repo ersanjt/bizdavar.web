@@ -867,7 +867,7 @@ window.createSupplyBrandPage = function (cfg) {
 
               <div class="${prefix}-highlight-card__actions">
 
-                <a href="${whatsappUrl((catalog().inquiryTemplate || '').replace('{product}', name))}" class="btn btn--green ${prefix}-btn-wa" target="_blank" rel="noopener noreferrer">${ic('whatsapp', { size: 16, variant: 'white' })} ${t('whatsappShort', 'واتساپ')}</a>
+                <a href="${whatsappUrl((catalog().inquiryTemplate || '').replace('{product}', name))}" class="btn btn--green ${prefix}-btn-wa" target="_blank" rel="noopener noreferrer">${ic('whatsapp', { size: 16, variant: 'white' })} ${t('whatsappShort', document.documentElement.lang === 'fa' ? 'واتساپ' : 'WhatsApp')}</a>
 
                 <a href="${inquiryUrl(name)}" class="btn btn--yellow ${prefix}-btn-inquiry">${t('requestInquiry', 'درخواست استعلام')}</a>
 
@@ -1023,7 +1023,7 @@ window.createSupplyBrandPage = function (cfg) {
                   ${detailBtn}
                   <div class="${prefix}-series-card__actions">
                     <a href="${inquiryUrl(qName)}" class="btn btn--yellow ${prefix}-series-card__cta">${t('inquirySeries', 'استعلام')}</a>
-                    <a href="${whatsappUrl(msg)}" class="btn btn--green ${prefix}-series-card__cta" target="_blank" rel="noopener noreferrer">${t('whatsappShort', 'واتساپ')}</a>
+                    <a href="${whatsappUrl(msg)}" class="btn btn--green ${prefix}-series-card__cta" target="_blank" rel="noopener noreferrer">${t('whatsappShort', document.documentElement.lang === 'fa' ? 'واتساپ' : 'WhatsApp')}</a>
                   </div>
                 </div>
                 ${off ? `<a href="${off}" class="${prefix}-series-card__official" target="_blank" rel="noopener noreferrer">${t('officialCatalog', 'کاتالوگ رسمی')}${arrow()}</a>` : ''}
@@ -1508,7 +1508,7 @@ window.createSupplyBrandPage = function (cfg) {
       el.innerHTML = `
         ${pageLink}
         <a href="${inquiryUrl(name)}" class="btn btn--yellow">${t('inquirySeries', 'استعلام')}</a>
-        <a href="${whatsappUrl(msg)}" class="btn btn--green" target="_blank" rel="noopener noreferrer">${t('whatsappShort', 'واتساپ')}</a>`;
+        <a href="${whatsappUrl(msg)}" class="btn btn--green" target="_blank" rel="noopener noreferrer">${t('whatsappShort', document.documentElement.lang === 'fa' ? 'واتساپ' : 'WhatsApp')}</a>`;
     };
 
     const open = (id) => {
