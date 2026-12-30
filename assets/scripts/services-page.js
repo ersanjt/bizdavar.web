@@ -480,7 +480,7 @@
       { title: 'Web App', desc: 'پنل و سامانه وب' },
       { title: 'Landing', desc: 'لندینگ کمپین' },
       { title: 'RTL / FA', desc: 'فونت و UI فارسی' },
-      { title: 'Fast', desc: 'تحویل از $99' }
+      { title: 'Fast', desc: 'تحویل از $299' }
     ]);
     el.innerHTML = panels.map(p => `
       <div class="service-panel-card">
@@ -1095,8 +1095,7 @@
     { name: 'Kaya One', href: 'pages/kaya-one.html', logo: 'assets/images/partners/kaya-one.svg', shot: 'assets/images/content/site-shots/kaya-one.jpg', tone: 'sand', layout: 'corp' },
     { name: 'SMM Turk', href: 'pages/smm-turk.html', logo: 'assets/images/partners/smm-turk.svg', shot: 'assets/images/content/site-shots/smm-turk.jpg', tone: 'rose', layout: 'panel' },
     { name: 'FXGuard', href: 'pages/fxguard-exchange.html', logo: 'assets/images/partners/fxguard-exchange.svg', shot: 'assets/images/content/site-shots/fxguard-exchange.jpg', tone: 'blue', layout: 'panel' },
-    { name: 'Fast Studio', href: 'pages/fast.html', logo: 'assets/images/partners/fast-studio.png', shot: 'assets/images/content/site-shots/fast-studio.jpg', tone: 'navy', layout: 'corp' },
-    { name: 'Arian Pumps', href: 'https://arianpumps.com', logo: 'assets/images/partners/arian-pumps.png', shot: 'assets/images/content/site-shots/arian-pumps.jpg', tone: 'green', layout: 'corp' }
+    { name: 'Fast Studio', href: 'pages/fast.html', logo: 'assets/images/partners/fast-studio.png', shot: 'assets/images/content/site-shots/fast-studio.jpg', tone: 'navy', layout: 'corp' }
   ];
 
   const APP_SAMPLES = [
@@ -1383,7 +1382,7 @@
 
   window.renderServicesRelatedLinks = function () {
     const links = rawList('servicesPage.relatedLinks', [
-      { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $99' },
+      { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $299' },
       { title: 'محصولات بیزدوار', url: 'products', desc: 'SaaS و برندهای تامین' },
       { title: 'نمونه‌کارها', url: 'portfolio', desc: '۳۵ پروژه و برند' },
       { title: 'تماس', url: 'contact', desc: 'فرم و واتساپ' }

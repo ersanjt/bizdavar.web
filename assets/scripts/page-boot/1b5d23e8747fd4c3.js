@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
         slug: 'pages/supplify-trade'
       });
       renderRelatedLinks(window.BIZDAVAR_I18N?.raw('caseStudy.supplifyTrade.related') || [
-        { title: 'Fast Web Studio', url: 'fast', desc: 'Website design from $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'Website design from $299' },
         { title: 'Portfolio', url: 'portfolio', desc: 'Bizdavar projects' },
         { title: 'Contact', url: 'contact', desc: 'Free consultation' }
       ]);

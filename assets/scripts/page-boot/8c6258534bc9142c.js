@@ -22,7 +22,7 @@ bizdavarPageInit(function () {
       });
       renderRelatedLinks([
         { title: 'خدمات SMM', url: 'services#smm', desc: 'مدیریت شبکه‌های اجتماعی' },
-        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $299' },
         { title: 'نمونه‌کارها', url: 'portfolio', desc: 'پروژه‌های بیزدوار' }
       ]);
       setupWhatsappLinks();

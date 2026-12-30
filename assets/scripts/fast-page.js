@@ -84,11 +84,9 @@
       .toUpperCase();
   }
 
-  function savePercent(oldPrice, price) {
-    const o = Number(oldPrice);
-    const p = Number(price);
-    if (!o || !p || o <= p) return 0;
-    return Math.round(((o - p) / o) * 100);
+  function priceText(plan) {
+    if (plan.currency === 'TRY') return `${Number(plan.price).toLocaleString('tr-TR')} TL`;
+    return `$${plan.price}`;
   }
 
   function planPreview(kind) {
@@ -140,7 +138,7 @@
         <p class="fast-hero__desc">${b.description}</p>
         <div class="fast-hero__stats">
           <div class="fast-hero__stat"><strong>${ui('statDays', '۵ روز')}</strong><span>${ui('statDaysLabel', 'تحویل استاندارد')}</span></div>
-          <div class="fast-hero__stat"><strong>${ui('statPrice', '$99')}</strong><span>${ui('statPriceLabel', 'شروع قیمت')}</span></div>
+          <div class="fast-hero__stat"><strong>${ui('statPrice', '$299')}</strong><span>${ui('statPriceLabel', 'شروع قیمت')}</span></div>
           <div class="fast-hero__stat"><strong>${ui('statProjects', '۱۰۰+')}</strong><span>${ui('statProjectsLabel', 'پروژه بیزدوار')}</span></div>
         </div>
         <div class="fast-hero__actions">
@@ -326,7 +324,7 @@
         <div class="fp-plan__body">
           <p class="fp-plan__sample">${escFast(ui('planSample', 'نمونه'))}: ${escFast(sample.name)}</p>
           <h3 class="fp-plan__name">${escFast(plan.name)}</h3>
-          <p class="fp-plan__price">${plan.oldPrice ? `<del>$${plan.oldPrice}</del>` : ''}<strong>$${plan.price}</strong></p>
+          <p class="fp-plan__price"><strong>${priceText(plan)}</strong></p>
           <ul class="fp-plan__list">${features}</ul>
           ${days}
           <a href="${whatsappHref(id)}" class="fp-plan__cta fast-plan-order" data-plan="${id}">${escFast(ui('orderWa', 'سفارش در واتساپ'))}</a>
@@ -407,7 +405,6 @@
     const el = document.getElementById('fastPlansGrid');
     if (!el) return;
     el.innerHTML = F.plans.map((p) => {
-      const off = savePercent(p.oldPrice, p.price);
       return `
       <article class="fast-plan-card${p.featured ? ' fast-plan-card--featured' : ''}">
         ${p.ribbon ? `<span class="fast-plan-card__ribbon">${p.ribbon}</span>` : ''}
@@ -417,9 +414,7 @@
           <p>${p.subtitle}</p>
         </header>
         <div class="fast-plan-card__price">
-          <span class="fast-plan-card__old">$${p.oldPrice}</span>
-          <span class="fast-plan-card__current">$${p.price}</span>
-          ${off ? `<span class="fast-plan-card__save">${ui('saveOff', '٪{n} تخفیف راه‌اندازی').replace('{n}', off)}</span>` : ''}
+          <span class="fast-plan-card__current">${priceText(p)}</span>
           <span class="fast-plan-card__period">${ui('oneTime', 'پرداخت یک‌باره')}</span>
         </div>
         <ul class="fast-plan-card__features">
@@ -657,9 +652,9 @@
     const fb = {
       description: 'طراحی سایت حرفه‌ای در ۵ روز — پلن‌های شفاف، واتساپ فارسی و پشتیبانی پس از راه‌اندازی.',
       offers: [
-        { name: 'پلن پایه', price: '99' },
-        { name: 'پلن فروشگاهی', price: '199' },
-        { name: 'پلن حرفه‌ای', price: '299' }
+        { name: 'پلن پایه', price: '299' },
+        { name: 'پلن فروشگاهی', price: '599' },
+        { name: 'پلن حرفه‌ای', price: '899' }
       ]
     };
     const schema = window.BIZDAVAR_I18N?.raw('fastPage.schema');

@@ -17,7 +17,6 @@ const SIZE_CHARTS = new Set([
   '/media/catalog/automoto/assets/c5/bdv-am-c56843f5294d6024550c.jpg'
 ]);
 
-const IMAGE_GEO = 'Tabriz, Iran';
 
 function withoutSizeCharts(images) {
   const list = (images || []).filter((src) => src && !SIZE_CHARTS.has(src));
@@ -31,4 +30,4 @@ function shotName(code, title, index) {
   return `${name} — ${word} ${index + 1}`;
 }
 
-module.exports = { SIZE_CHARTS, IMAGE_GEO, withoutSizeCharts, shotName };
+module.exports = { SIZE_CHARTS, withoutSizeCharts, shotName };

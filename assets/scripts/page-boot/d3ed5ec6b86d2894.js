@@ -22,7 +22,7 @@ bizdavarPageInit(function () {
       });
       renderRelatedLinks([
         { title: 'Supplify Trade', url: 'supplify-trade', desc: 'تجارت بین‌المللی امارات' },
-        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $299' },
         { title: 'نمونه‌کارها', url: 'portfolio', desc: 'پروژه‌های بیزدوار' }
       ]);
       setupWhatsappLinks();

@@ -6,7 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const { bootTag } = require('./lib/page-boot-tag');
-const { withoutSizeCharts, shotName, IMAGE_GEO } = require('./lib/moto-gallery');
+const { withoutSizeCharts, shotName } = require('./lib/moto-gallery');
 
 const GALLERY_TAG = bootTag(`document.querySelectorAll('[data-am-gallery]').forEach(function (root) {
       var main = root.querySelector('.am-pdp__main');
@@ -97,7 +97,7 @@ const HUB = {
   },
   tr: {
     title: 'Auto-Moto | motosiklet ve oto parçası | Bizdavar',
-    desc: 'İki ayrı mağaza: motosiklet ekipmanı İran teslim USD, oto parçası yalnızca teklif. Her bölüm yalnız kendi verisini yükler.',
+    desc: 'İki ayrı mağaza: motosiklet ekipmanı Uluslararası teslim USD, oto parçası yalnızca teklif. Her bölüm yalnız kendi verisini yükler.',
     h1: 'Auto-Moto',
     lead: 'Motosiklet ve oto parçası karışmaz. İhtiyacınız olan mağazaya girin.',
     motoTitle: 'Motosiklet mağazası',
@@ -177,7 +177,7 @@ const CAR_H1 = {
 
 const COPY = {
   fa: { shop: 'فروشگاه موتورسیکلت', quote: 'استعلام قیمت', price: 'دلار · تحویل بین‌المللی', back: 'بازگشت به فروشگاه موتور', sku: 'کد کالا', cat: 'دسته', brand: 'برند', type: 'نوع کالا', inStock: 'موجود', outStock: 'ناموجود', ask: 'نیاز به استعلام', note: 'سایز، رنگ و موجودی پیش از سفارش تأیید می‌شود.', home: 'خانه', gallery: 'گالری تصاویر', facts: 'مشخصات' },
-  tr: { shop: 'Motosiklet mağazası', quote: 'Teklif', price: 'USD · İran teslim', back: 'Mağazaya dön', sku: 'Ürün kodu', cat: 'Kategori', brand: 'Marka', type: 'Tür', inStock: 'Stokta', outStock: 'Stok yok', ask: 'Teklif gerekir', note: 'Beden, renk ve üretici teknik özellikleri bu sayfada yoktur; siparişten önce ayrıca doğrulanır.' },
+  tr: { shop: 'Motosiklet mağazası', quote: 'Teklif', price: 'USD · Uluslararası teslim', back: 'Mağazaya dön', sku: 'Ürün kodu', cat: 'Kategori', brand: 'Marka', type: 'Tür', inStock: 'Stokta', outStock: 'Stok yok', ask: 'Teklif gerekir', note: 'Beden, renk ve üretici teknik özellikleri bu sayfada yoktur; siparişten önce ayrıca doğrulanır.' },
   en: { shop: 'Motorcycle shop', quote: 'Request a quote', price: 'USD · International delivery', back: 'Back to the shop', sku: 'Item code', cat: 'Category', brand: 'Brand', type: 'Type', inStock: 'In stock', outStock: 'Out of stock', ask: 'Quote only', note: 'Size, color and the maker’s technical specifications are not stored on this page and are confirmed before the order.' },
   ru: { shop: 'Мотоэкипировка', quote: 'Запросить цену', price: 'USD · международная доставка', back: 'Назад в магазин', sku: 'Код', cat: 'Категория', brand: 'Бренд', type: 'Тип', inStock: 'В наличии', outStock: 'Нет в наличии', ask: 'Только запрос', note: 'Размер, цвет и технические данные производителя на этой странице не указаны и уточняются до заказа.' },
   ar: { shop: 'متجر الدراجة', quote: 'استعلام', price: 'دولار · توصيل دولي', back: 'العودة للمتجر', sku: 'رمز المنتج', cat: 'الفئة', brand: 'العلامة', type: 'النوع', inStock: 'متوفر', outStock: 'غير متوفر', ask: 'استعلام فقط', note: 'المقاس واللون والمواصفات الفنية للمصنّع غير مسجلة هنا وتُؤكد قبل الطلب.' }
@@ -256,7 +256,7 @@ ${alts}
       </div>
     </section>
   </main>
-  <script src="/assets/scripts/site-loader.js?v=20261230e"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261231a"></script>
   ${bootTag(`bizdavarPageInit(function () {
       renderBreadcrumbs([
         { page: 'home', url: 'index' },
@@ -463,12 +463,7 @@ function productHtml(loc, item, catId, images) {
     contentUrl: BASE + src,
     name: shotName(loc.code, title, i),
     caption: desc,
-    representativeOfPage: i === 0,
-    contentLocation: {
-      '@type': 'Place',
-      name: IMAGE_GEO,
-      address: { '@type': 'PostalAddress', addressLocality: 'Tabriz', addressCountry: 'IR' }
-    }
+    representativeOfPage: i === 0
   }));
   const ld = JSON.stringify({
     '@context': 'https://schema.org',
@@ -484,11 +479,10 @@ function productHtml(loc, item, catId, images) {
       priceCurrency: 'USD',
       ...(item.priceUsd != null && item.priceUsd !== '' ? { price: String(item.priceUsd) } : {}),
       availability: availability,
-      areaServed: ['en', 'ru', 'ar'].includes(loc.code) ? 'Worldwide' : { '@type': 'Country', name: 'Iran' },
+      areaServed: 'Worldwide',
       seller: {
         '@type': 'Organization',
-        name: 'Bizdavar',
-        address: { '@type': 'PostalAddress', addressLocality: 'Tabriz', addressCountry: 'IR' }
+        name: 'Bizdavar'
       }
     }
   }).replace(/</g, '\\u003c');
@@ -569,7 +563,7 @@ ${hreflang(item.id)}
     </article>
   </main>
   ${GALLERY_TAG}
-  <script src="/assets/scripts/site-loader.js?v=20261230e"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261231a"></script>
 </body>
 </html>
 `;
@@ -627,7 +621,7 @@ function writeProducts() {
     const xml = (value) => String(value || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     const faTitle = String(row.item.titleFa || '');
     const faDesc = String(row.item.descFa || faTitle).replace(/\s+/g, ' ').trim().slice(0, 220);
-    const imageXml = images.slice(0, 4).map((src, i) => `    <image:image><image:loc>${BASE}${src}</image:loc><image:title>${xml(shotName('fa', faTitle, i))}</image:title><image:caption>${xml(faDesc)}</image:caption><image:geo_location>${IMAGE_GEO}</image:geo_location></image:image>`).join('\n');
+    const imageXml = images.slice(0, 4).map((src, i) => `    <image:image><image:loc>${BASE}${src}</image:loc><image:title>${xml(shotName('fa', faTitle, i))}</image:title><image:caption>${xml(faDesc)}</image:caption></image:image>`).join('\n');
     const blocks = LOCALES.map(l => {
       const pics = l.code === 'fa' && imageXml ? `\n${imageXml}` : '';
       return `  <url>\n    <loc>${BASE}${l.prefix}/pages/motorcycle/${id}</loc>\n    <lastmod>2026-10-30</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n${links}${pics}\n  </url>`;

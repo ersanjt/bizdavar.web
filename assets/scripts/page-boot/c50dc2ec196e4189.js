@@ -11,7 +11,7 @@ bizdavarPageInit(function () {
       });
       injectArticleSchema({
         title: '5 günde İngilizce site — ABD/AB için Fast Studio rehberi',
-        description: 'Fast Web Studio $99 / ~€90’dan: ABD ve AB için İngilizce LTR site — 5 iş günü, Stripe, Zoom/Meet, fatura USD veya EUR.',
+        description: 'Fast Web Studio 15.000 TL’den: ABD ve AB için İngilizce LTR site — 5 iş günü, Stripe, Zoom/Meet, fatura USD veya EUR.',
         date: '2025-05-15',
         dateModified: '2026-08-29',
         slug: 'pages/articles/fast-studio',
@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
       renderBreadcrumbs(crumbs);
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
-            { title: 'Fast Web Studio', url: 'fast', desc: 'Planlar $99 / ~€90’dan' },
+            { title: 'Fast Web Studio', url: 'fast', desc: 'Planlar 15.000 TL’den' },
             { title: 'ABD/AB web tasarım', url: 'website-design-us-eu', desc: 'USD veya EUR fatura' },
             { title: 'Web teklifi', url: 'contact?service=web-design', desc: 'Zoom / Meet veya form' }
           ]);

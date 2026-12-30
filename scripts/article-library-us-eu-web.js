@@ -32,18 +32,18 @@ module.exports = [
       'تصميم مواقع إنجليزية لأمريكا وأوروبا — فاتورة بالدولار أو اليورو'
     ),
     description: loc(
-      'چطور برای مشتری آمریکا و اروپا سایت انگلیسی سفارش بدهید: پلن ۵روزه از ۹۹ دلار، پروژه سفارشی، Stripe، Zoom/Meet و فاکتور USD/EUR.',
-      'ABD ve AB için İngilizce site nasıl sipariş edilir: 5 günde $99’dan, özel proje, Stripe, Zoom/Meet ve USD/EUR fatura.',
-      'How US and EU companies order an English site: 5-day plans from $99 / ~€90, custom builds, Stripe, Zoom/Meet and invoices in USD or EUR.',
-      'Как компаниям США и ЕС заказать английский сайт: тарифы от $99 / ~€90, Stripe, Zoom/Meet и счёт в USD или EUR.',
-      'كيف تطلب شركة أمريكية أو أوروبية موقعاً إنجليزياً: باقات من ٩٩$ / ~€90 وStripe وZoom وفاتورة USD أو EUR.'
+      'چطور برای مشتری آمریکا و اروپا سایت انگلیسی سفارش بدهید: پلن ۵روزه از ۲۹۹ دلار، پروژه سفارشی، Stripe، Zoom/Meet و فاکتور USD/EUR.',
+      'ABD ve AB için İngilizce site nasıl sipariş edilir: 5 günde 15.000 TL’den, özel proje, Stripe, Zoom/Meet ve USD/EUR fatura.',
+      'How US and EU companies order an English site: 5-day plans from $299 / ~€280, custom builds, Stripe, Zoom/Meet and invoices in USD or EUR.',
+      'Как компаниям США и ЕС заказать английский сайт: тарифы от $299 / ~€280, Stripe, Zoom/Meet и счёт в USD или EUR.',
+      'كيف تطلب شركة أمريكية أو أوروبية موقعاً إنجليزياً: باقات من ٢٩٩$ / ~€280 وStripe وZoom وفاتورة USD أو EUR.'
     ),
     keywords: loc(
       'طراحی سایت اروپا, طراحی سایت آمریکا, web design USD, طراحی سایت یورو, Fast Web Studio, بیزدوار',
       'web tasarım Avrupa, web tasarım ABD, USD web tasarım, Fast Web Studio, Bizdavar',
-      'web design US, web design EU, website from $99, EUR web design, Fast Web Studio, Bizdavar',
-      'веб-дизайн США, веб-дизайн ЕС, сайт от $99, Fast Web Studio, Bizdavar',
-      'تصميم مواقع أمريكا, تصميم مواقع أوروبا, موقع من 99 دولار, Fast Web Studio, بيزدوار'
+      'web design US, web design EU, website from $299, EUR web design, Fast Web Studio, Bizdavar',
+      'веб-дизайн США, веб-дизайн ЕС, сайт от $299, Fast Web Studio, Bizdavar',
+      'تصميم مواقع أمريكا, تصميم مواقع أوروبا, موقع من 299 دولار, Fast Web Studio, بيزدوار'
     ),
     tags: loc(
       ['طراحی سایت', 'USD/EUR', 'Fast Studio', 'Stripe', 'GDPR'],
@@ -62,32 +62,32 @@ module.exports = [
     faq: {
       fa: [
         { q: 'برای شرکت آمریکایی یا اروپایی هم سایت می‌سازید؟', a: 'بله — این تمرکز اصلی خدمات وب است. سایت انگلیسی LTR، فاکتور دلار یا یورو، جلسه Zoom/Meet و همپوشانی CET/EST. جزئیات در <a href="/pages/services#intl-markets">صفحه خدمات</a>.' },
-        { q: 'ارزان‌ترین پلن چقدر است؟', a: 'پلن پایه Fast Studio ۹۹ دلار (حدود ۹۰ یورو). فروشگاهی ۱۹۹ و حرفه‌ای ۲۹۹ دلار. جدول در <a href="/pages/fast">Fast Web Studio</a>.' },
+        { q: 'ارزان‌ترین پلن چقدر است؟', a: 'پلن پایه Fast Studio ۲۹۹ دلار (حدود ۲۸۰ یورو). فروشگاهی ۵۹۹ و حرفه‌ای ۸۹۹ دلار. جدول در <a href="/pages/fast">Fast Web Studio</a>.' },
         { q: 'Stripe و PayPal دارید؟', a: 'بله — روی فروشگاه و پلن Pro. هاست بین‌المللی از طریق Netinode.' }
       ],
       tr: [
         { q: 'ABD veya AB şirketi için site yapıyor musunuz?', a: 'Evet — asıl odağımız bu. İngilizce LTR, USD/EUR fatura, Zoom/Meet. Ayrıntı: <a href="/pages/services#intl-markets">hizmetler</a>.' },
-        { q: 'En düşük fiyat?', a: 'Fast Studio temel plan 99$ (~€90). Tablo: <a href="/pages/fast">Fast Web Studio</a>.' },
+        { q: 'En düşük fiyat?', a: 'Fast Studio temel plan 15.000 TL. Tablo: <a href="/pages/fast">Fast Web Studio</a>.' },
         { q: 'Stripe / PayPal?', a: 'Evet — mağaza ve Pro planda. Hosting Netinode.' }
       ],
       en: [
         { q: 'Do you build sites for US and EU companies?', a: 'Yes — that is the core web offer. English LTR, invoices in USD or EUR, Zoom/Meet reviews and CET/EST overlap. See <a href="/pages/services#intl-markets">services</a>.' },
-        { q: 'What is the lowest price?', a: 'Fast Studio Basic is $99 (about €90). Store $199, Pro $299. Plans: <a href="/pages/fast">Fast Web Studio</a>.' },
+        { q: 'What is the lowest price?', a: 'Fast Studio Basic is $299 (about €280). Store $599, Pro $899. Plans: <a href="/pages/fast">Fast Web Studio</a>.' },
         { q: 'Stripe and PayPal?', a: 'Yes — on store builds and the Pro plan. International hosting via Netinode.' }
       ],
       ru: [
         { q: 'Делаете сайты для США и ЕС?', a: 'Да — это основной оффер. Английский LTR, счёт USD/EUR, Zoom/Meet. См. <a href="/pages/services#intl-markets">услуги</a>.' },
-        { q: 'Минимальная цена?', a: 'Basic $99 (~€90). Тарифы: <a href="/pages/fast">Fast Web Studio</a>.' },
+        { q: 'Минимальная цена?', a: 'Basic $299 (~€280). Тарифы: <a href="/pages/fast">Fast Web Studio</a>.' },
         { q: 'Stripe / PayPal?', a: 'Да — магазин и Pro. Хостинг Netinode.' }
       ],
       ar: [
         { q: 'هل تبنون مواقع لأمريكا وأوروبا؟', a: 'نعم — هذا العرض الأساسي. إنجليزي LTR وفاتورة USD/EUR وZoom. التفاصيل: <a href="/pages/services#intl-markets">الخدمات</a>.' },
-        { q: 'أقل سعر؟', a: 'الأساسي ٩٩$ (~€90). الباقات: <a href="/pages/fast">Fast Web Studio</a>.' },
+        { q: 'أقل سعر؟', a: 'الأساسي ٢٩٩$ (~€280). الباقات: <a href="/pages/fast">Fast Web Studio</a>.' },
         { q: 'Stripe وPayPal؟', a: 'نعم في المتجر وPro. الاستضافة عبر Netinode.' }
       ]
     },
     related: [
-      { title: loc('Fast Web Studio', 'Fast Web Studio', 'Fast Web Studio', 'Fast Web Studio', 'Fast Web Studio'), url: '../fast', desc: loc('از ۹۹ دلار / ~€۹۰', '$99 / ~€90’dan', 'From $99 / ~€90', 'от $99 / ~€90', 'من $99 / ~€90') },
+      { title: loc('Fast Web Studio', 'Fast Web Studio', 'Fast Web Studio', 'Fast Web Studio', 'Fast Web Studio'), url: '../fast', desc: loc('از ۲۹۹ دلار / ~€۲۸۰', '15.000 TL’den', 'From $299 / ~€280', 'от $299 / ~€280', 'من $299 / ~€280') },
       { title: loc('خدمات طراحی وب', 'Web tasarım hizmetleri', 'Web design services', 'Услуги веб-дизайна', 'خدمات تصميم الويب'), url: '../services#web-design', desc: loc('سایت سفارشی US/EU', 'Özel US/EU sitesi', 'Custom US/EU websites', 'Сайт US/EU под ключ', 'موقع مخصص US/EU') },
       { title: loc('استعلام پیشنهاد', 'Teklif iste', 'Request a quote', 'Запросить оценку', 'اطلب عرضاً'), url: '../contact?service=web-design', desc: loc('فاکتور USD یا EUR', 'USD veya EUR fatura', 'Invoice in USD or EUR', 'Счёт USD или EUR', 'فاتورة USD أو EUR') }
     ],
@@ -98,7 +98,7 @@ module.exports = [
     body: {
       fa: `
 <p>اگر بازار هدف شما <strong>اروپا یا آمریکاست</strong>، سایت باید انگلیسی، سریع و قابل فاکتور به <strong>دلار یا یورو</strong> باشد — نه فقط یک قالب RTL. بیزدوار همین مسیر را در <a href="/pages/services#web-design">طراحی وب</a> و <a href="/pages/fast">Fast Web Studio</a> می‌فروشد.</p>
-${fig('/assets/images/blog/blog-web-us-eu.webp', 'ماکاپ طراحی سایت شرکتی انگلیسی — Fast Web Studio', 'پلن پایه از ۹۹ دلار / حدود ۹۰ یورو — تحویل ۵ روز کاری.')}
+${fig('/assets/images/blog/blog-web-us-eu.webp', 'ماکاپ طراحی سایت شرکتی انگلیسی — Fast Web Studio', 'پلن پایه از ۲۹۹ دلار / حدود ۲۸۰ یورو — تحویل ۵ روز کاری.')}
 <h2 id="ch-who">برای چه کسب‌وکاری مناسب است؟</h2>
 <ul>
 <li>استارتاپ و SaaS آمریکا که به لندینگ انگلیسی و Stripe نیاز دارند</li>
@@ -106,8 +106,8 @@ ${fig('/assets/images/blog/blog-web-us-eu.webp', 'ماکاپ طراحی سایت
 <li>آژانس‌هایی که ظرفیت طراحی وب ندارند (سرریز / white-label)</li>
 </ul>
 <p>همپوشانی ساعت با CET و EST است؛ بازبینی در Zoom یا Google Meet.</p>
-<h2 id="ch-fast">پلن ۵روزه از ۹۹ دلار</h2>
-<p>Fast Studio سه پلن ثابت دارد: <strong>$99 / $199 / $299</strong>. مناسب سایت شرکتی، فروشگاه کوچک و برند در حال رشد. جدول قیمت در <a href="/pages/fast">صفحه Fast</a>.</p>
+<h2 id="ch-fast">پلن ۵روزه از ۲۹۹ دلار</h2>
+<p>Fast Studio سه پلن ثابت دارد: <strong>$299 / $599 / $899</strong>. مناسب سایت شرکتی، فروشگاه کوچک و برند در حال رشد. جدول قیمت در <a href="/pages/fast">صفحه Fast</a>.</p>
 ${fig('/assets/images/content/related-thumb-fast.svg', 'تحویل سایت شرکتی در پنج روز کاری', 'محتوا و لوگو را روز اول بفرستید تا زمان‌بندی قفل بماند.')}
 <h2 id="ch-custom">چه زمانی پروژه سفارشی بگیرید؟</h2>
 <p>وب‌اپ، پنل، فروشگاه Stripe پیچیده یا چندزبانه از مسیر <a href="/pages/contact?service=web-design">پیشنهاد سفارشی</a> می‌رود — نه پلن ثابت پنج‌روزه.</p>
@@ -115,7 +115,7 @@ ${fig('/assets/images/content/related-thumb-fast.svg', 'تحویل سایت شر
 <p>ارز فاکتور را قبل از شروع مکتوب می‌کنیم (USD یا EUR). درگاه فروشگاه: Stripe یا PayPal. هاست بین‌المللی از <a href="https://netinode.net/" target="_blank" rel="noopener noreferrer">Netinode</a>. شروع: <a href="/pages/contact?service=web-design">فرم پیشنهاد وب</a>.</p>`,
       tr: `
 <p>Hedefiniz <strong>Avrupa veya ABD</strong> ise site İngilizce, hızlı ve <strong>USD veya EUR</strong> faturalı olmalı. Bizdavar bunu <a href="/pages/services#web-design">web tasarım</a> ve <a href="/pages/fast">Fast Web Studio</a> ile satar.</p>
-${fig('/assets/images/blog/blog-web-us-eu.webp', 'İngilizce kurumsal site mockup — Fast Web Studio', 'Temel plan 99$ / ~€90 — 5 iş günü.')}
+${fig('/assets/images/blog/blog-web-us-eu.webp', 'İngilizce kurumsal site mockup — Fast Web Studio', 'Temel plan 15.000 TL — 5 iş günü.')}
 <h2 id="ch-who">Hangi işletmeye uygun?</h2>
 <ul>
 <li>Stripe’lı İngilizce landing isteyen ABD startup / SaaS</li>
@@ -123,8 +123,8 @@ ${fig('/assets/images/blog/blog-web-us-eu.webp', 'İngilizce kurumsal site mocku
 <li>Kapasitesi yetmeyen ajanslar (overflow / white-label)</li>
 </ul>
 <p>CET ve EST örtüşmesi; inceleme Zoom veya Google Meet.</p>
-<h2 id="ch-fast">5 günde $99’dan</h2>
-<p>Fast Studio: <strong>$99 / $199 / $299</strong>. Tablo: <a href="/pages/fast">Fast sayfası</a>.</p>
+<h2 id="ch-fast">5 günde 15.000 TL’den</h2>
+<p>Fast Studio: <strong>$299 / $599 / $899</strong>. Tablo: <a href="/pages/fast">Fast sayfası</a>.</p>
 ${fig('/assets/images/content/related-thumb-fast.svg', 'Beş iş gününde kurumsal site teslimi', 'İçerik ve logoyu 1. gün gönderin.')}
 <h2 id="ch-custom">Özel proje ne zaman?</h2>
 <p>Web app, panel veya karmaşık Stripe mağaza <a href="/pages/contact?service=web-design">özel teklif</a> ile yürür.</p>
@@ -132,7 +132,7 @@ ${fig('/assets/images/content/related-thumb-fast.svg', 'Beş iş gününde kurum
 <p>Para birimi başlamadan yazılı netleşir. Mağaza: Stripe veya PayPal. Hosting: <a href="https://netinode.net/" target="_blank" rel="noopener noreferrer">Netinode</a>. Başlangıç: <a href="/pages/contact?service=web-design">web teklif formu</a>.</p>`,
       en: `
 <p>If your buyers are in the <strong>United States or Europe</strong>, the site should be English-first, fast, and invoiced in <strong>USD or EUR</strong> — not an RTL template with machine translation. Bizdavar sells that path on <a href="/pages/services#web-design">web design</a> and <a href="/pages/fast">Fast Web Studio</a>.</p>
-${fig('/assets/images/blog/blog-web-us-eu.webp', 'English corporate website mockup — Fast Web Studio', 'Basic plan from $99 / about €90 — five business days.')}
+${fig('/assets/images/blog/blog-web-us-eu.webp', 'English corporate website mockup — Fast Web Studio', 'Basic plan from $299 / about €280 — five business days.')}
 <h2 id="ch-who">Who it is for</h2>
 <ul>
 <li>US startups and SaaS that need an English landing and Stripe</li>
@@ -140,8 +140,8 @@ ${fig('/assets/images/blog/blog-web-us-eu.webp', 'English corporate website mock
 <li>Agencies that need overflow or white-label production</li>
 </ul>
 <p>We overlap CET and EST. Reviews happen on Zoom or Google Meet — no on-site travel.</p>
-<h2 id="ch-fast">5-day plans from $99</h2>
-<p>Fast Studio is three fixed prices: <strong>$99 / $199 / $299</strong> for a company site, a small store or a growing brand. See the table on the <a href="/pages/fast">Fast page</a>.</p>
+<h2 id="ch-fast">5-day plans from $299</h2>
+<p>Fast Studio is three fixed prices: <strong>$299 / $599 / $899</strong> for a company site, a small store or a growing brand. See the table on the <a href="/pages/fast">Fast page</a>.</p>
 ${fig('/assets/images/content/related-thumb-fast.svg', 'Corporate website delivered in five business days', 'Send copy and logo on day one so the clock can start.')}
 <h2 id="ch-custom">When to go custom</h2>
 <p>Web apps, admin panels, complex Stripe stores or extra locales go through a <a href="/pages/contact?service=web-design">custom quote</a> — not the five-day SKU.</p>
@@ -149,7 +149,7 @@ ${fig('/assets/images/content/related-thumb-fast.svg', 'Corporate website delive
 <p>We lock invoice currency in writing before kickoff (USD or EUR). Store checkout uses Stripe or PayPal. International hosting is via <a href="https://netinode.net/" target="_blank" rel="noopener noreferrer">Netinode</a>. Start on the <a href="/pages/contact?service=web-design">website quote form</a>.</p>`,
       ru: `
 <p>Если покупатели в <strong>США или Европе</strong>, сайт должен быть на английском, быстрым и со счётом в <strong>USD или EUR</strong>. Этот путь — на <a href="/pages/services#web-design">веб-дизайне</a> и <a href="/pages/fast">Fast Web Studio</a>.</p>
-${fig('/assets/images/blog/blog-web-us-eu.webp', 'Макет английского корпоративного сайта — Fast Web Studio', 'Базовый тариф от $99 / ~€90 — 5 рабочих дней.')}
+${fig('/assets/images/blog/blog-web-us-eu.webp', 'Макет английского корпоративного сайта — Fast Web Studio', 'Базовый тариф от $299 / ~€280 — 5 рабочих дней.')}
 <h2 id="ch-who">Для кого</h2>
 <ul>
 <li>Стартапы и SaaS США — английский лендинг и Stripe</li>
@@ -157,8 +157,8 @@ ${fig('/assets/images/blog/blog-web-us-eu.webp', 'Макет английско�
 <li>Агентства без свободной ёмкости (overflow / white-label)</li>
 </ul>
 <p>Пересечение CET и EST; ревью в Zoom или Google Meet.</p>
-<h2 id="ch-fast">5 дней от $99</h2>
-<p>Fast Studio: <strong>$99 / $199 / $299</strong>. Таблица на <a href="/pages/fast">странице Fast</a>.</p>
+<h2 id="ch-fast">5 дней от $299</h2>
+<p>Fast Studio: <strong>$299 / $599 / $899</strong>. Таблица на <a href="/pages/fast">странице Fast</a>.</p>
 ${fig('/assets/images/content/related-thumb-fast.svg', 'Корпоративный сайт за пять рабочих дней', 'Тексты и логотип — в день 1.')}
 <h2 id="ch-custom">Когда индивидуальный проект</h2>
 <p>Web app, панель или сложный магазин Stripe — через <a href="/pages/contact?service=web-design">индивидуальную оценку</a>.</p>
@@ -166,7 +166,7 @@ ${fig('/assets/images/content/related-thumb-fast.svg', 'Корпоративны
 <p>Валюту фиксируем письменно до старта. Магазин: Stripe или PayPal. Хостинг: <a href="https://netinode.net/" target="_blank" rel="noopener noreferrer">Netinode</a>. Старт: <a href="/pages/contact?service=web-design">форма оценки сайта</a>.</p>`,
       ar: `
 <p>إذا كان عملاؤكم في <strong>أمريكا أو أوروبا</strong> فالموقع يجب أن يكون بالإنجليزية وسريعاً وبفاتورة <strong>USD أو EUR</strong>. هذا المسار على <a href="/pages/services#web-design">تصميم الويب</a> و<a href="/pages/fast">Fast Web Studio</a>.</p>
-${fig('/assets/images/blog/blog-web-us-eu.webp', 'نموذج موقع شركات إنجليزي — Fast Web Studio', 'الباقة الأساسية من ٩٩$ / نحو ٩٠€ — خمسة أيام عمل.')}
+${fig('/assets/images/blog/blog-web-us-eu.webp', 'نموذج موقع شركات إنجليزي — Fast Web Studio', 'الباقة الأساسية من ٢٩٩$ / نحو ٢٨٠€ — خمسة أيام عمل.')}
 <h2 id="ch-who">لمن</h2>
 <ul>
 <li>شركات ناشئة وSaaS أمريكية تحتاج لاندينغ إنجليزي وStripe</li>
@@ -174,8 +174,8 @@ ${fig('/assets/images/blog/blog-web-us-eu.webp', 'نموذج موقع شركات
 <li>وكالات بلا سعة (overflow / white-label)</li>
 </ul>
 <p>تداخل CET وEST؛ المراجعة عبر Zoom أو Google Meet.</p>
-<h2 id="ch-fast">٥ أيام من ٩٩$</h2>
-<p>Fast Studio: <strong>$99 / $199 / $299</strong>. الجدول في <a href="/pages/fast">صفحة Fast</a>.</p>
+<h2 id="ch-fast">٥ أيام من ٢٩٩$</h2>
+<p>Fast Studio: <strong>$299 / $599 / $899</strong>. الجدول في <a href="/pages/fast">صفحة Fast</a>.</p>
 ${fig('/assets/images/content/related-thumb-fast.svg', 'تسليم موقع شركات خلال خمسة أيام عمل', 'أرسلوا النصوص والشعار في اليوم الأول.')}
 <h2 id="ch-custom">متى المشروع المخصص</h2>
 <p>الويب آب واللوحة والمتجر المعقد عبر <a href="/pages/contact?service=web-design">عرض مخصص</a>.</p>

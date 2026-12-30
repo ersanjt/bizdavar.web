@@ -5,7 +5,7 @@
   const serviceBlocks = {
     fa: [
       { title: 'بازاریابی دیجیتال', subtitle: 'Digital Marketing · استراتژی و اجرای کمپین', body: 'در بیزدوار گروپ، با اجرای استراتژی‌های نوین بازاریابی دیجیتال، نرخ تبدیل مشتریان را به‌طور قابل‌توجهی افزایش می‌دهیم. مطلب مرتبط: <a href="articles/digital-marketing">چگونه دیجیتال مارکتینگ فروش را افزایش می‌دهد؟</a>', tags: ['Google Ads', 'سئو', 'CRO', 'اتوماسیون'], checks: ['تحلیل رقبا و بازار هدف', 'کمپین‌های تبلیغاتی Google و شبکه‌های اجتماعی', 'بهینه‌سازی نرخ تبدیل (CRO)', 'اتوماسیون بازاریابی و ایمیل مارکتینگ', 'گزارش‌دهی و تحلیل عملکرد'], cta: 'درخواست مشاوره' },
-      { title: 'طراحی و توسعه وب', subtitle: 'Web Design · Fast Web Studio', body: 'طراحی سایت شرکتی، فروشگاه اینترنتی، لندینگ پیج و پنل‌های اختصاصی با تحویل سریع از طریق <a href="fast">Fast Web Studio</a>.', tags: ['ریسپانسیو', 'WooCommerce', 'سئو پایه', '۵ روز تحویل'], checks: ['طراحی ریسپانسیو با فونت فارسی Vazirmatn', 'فروشگاه WooCommerce و درگاه پرداخت', 'سئو پایه و بهینه‌سازی سرعت', 'اتصال واتساپ و <a href="contact">فرم تماس</a>', 'آموزش مدیریت و پشتیبانی', '<a href="https://arianpumps.com" target="_blank" rel="noopener noreferrer">Arian Pumps</a> — نمونه‌کار طراحی وب B2B'], cta: 'مشاهده پلن‌های Fast Studio' },
+      { title: 'طراحی و توسعه وب', subtitle: 'Web Design · Fast Web Studio', body: 'طراحی سایت شرکتی، فروشگاه اینترنتی، لندینگ پیج و پنل‌های اختصاصی با تحویل سریع از طریق <a href="fast">Fast Web Studio</a>.', tags: ['ریسپانسیو', 'WooCommerce', 'سئو پایه', '۵ روز تحویل'], checks: ['طراحی ریسپانسیو با فونت فارسی Vazirmatn', 'فروشگاه WooCommerce و درگاه پرداخت', 'سئو پایه و بهینه‌سازی سرعت', 'اتصال واتساپ و <a href="contact">فرم تماس</a>', 'آموزش مدیریت و پشتیبانی', '<a href="https://nikaesthetic.com" target="_blank" rel="noopener noreferrer">NIK Aesthetic</a> — نمونه‌کار طراحی وب B2B'], cta: 'مشاهده پلن‌های Fast Studio' },
       { title: 'مدیریت شبکه‌های اجتماعی (SMM)', subtitle: 'Social Media · محتوا و تبلیغات', body: 'تولید محتوا، مدیریت صفحات، تبلیغات هدفمند در <a href="https://www.instagram.com/bizdavar" target="_blank" rel="noopener noreferrer me">اینستاگرام</a>، <a href="https://www.linkedin.com/in/ersanjt" target="_blank" rel="noopener noreferrer me">لینکدین</a> و سایر پلتفرم‌ها.', tags: ['تقویم محتوا', 'Paid Social', 'طراحی گرافیک'], checks: ['تقویم محتوایی ماهانه', 'طراحی گرافیک و ویدیو', 'مدیریت تبلیغات Paid Social', 'گزارش رشد و تعامل'], cta: 'شروع همکاری SMM' }
     ],
     tr: [
@@ -15,7 +15,7 @@
     ],
     en: [
       { title: 'Digital marketing', subtitle: 'Digital Marketing · Strategy and campaign delivery', body: 'Bizdavar Group runs English-first campaigns for US and EU buyers — billed in USD or EUR. Related: <a href="articles/digital-marketing-us-eu">digital marketing for US and EU</a>.', tags: ['Google Ads', 'SEO', 'CRO', 'Automation'], checks: ['Competitor and audience analysis', 'Google and social media campaigns', 'Conversion rate optimization (CRO)', 'Marketing automation and email', 'Performance reporting and analysis'], cta: 'Request consulting' },
-      { title: 'Web design and development', subtitle: 'Web Design · Corporate, e-commerce and landing pages', body: 'English sites for US and EU from $99 / ~€90, invoiced in USD or EUR. See <a href="articles/website-design-us-eu">US/EU website design</a> and <a href="fast">Fast Web Studio</a>.', tags: ['WordPress', 'WooCommerce', 'Landing', 'SEO'], checks: ['Responsive UI/UX design', 'Corporate or e-commerce implementation', 'Contact form, WhatsApp and social links', 'Speed, security and SSL optimization', 'Website management training'], cta: 'View web design plans' },
+      { title: 'Web design and development', subtitle: 'Web Design · Corporate, e-commerce and landing pages', body: 'English sites for US and EU from $299 / ~€280, invoiced in USD or EUR. See <a href="articles/website-design-us-eu">US/EU website design</a> and <a href="fast">Fast Web Studio</a>.', tags: ['WordPress', 'WooCommerce', 'Landing', 'SEO'], checks: ['Responsive UI/UX design', 'Corporate or e-commerce implementation', 'Contact form, WhatsApp and social links', 'Speed, security and SSL optimization', 'Website management training'], cta: 'View web design plans' },
       { title: 'SMM management', subtitle: 'Social Media Management · Content, ads and growth', body: 'Content calendar, post design, captions, campaigns and growth reporting for brands that want a professional social media presence.', tags: ['Instagram', 'LinkedIn', 'Content', 'Ads'], checks: ['Content strategy and publishing calendar', 'Post and story design', 'Persian, Turkish and English copywriting', 'Targeted ads and campaigns', 'Monthly reporting and improvement ideas'], cta: 'Start SMM cooperation' }
     ]
   };
@@ -23,7 +23,7 @@
   const servicesPanels = {
     fa: {
       webSub: 'طراحی سایت حرفه‌ای در ۵ روز',
-      webPrice: 'از $99',
+      webPrice: 'از $299',
       smmSub: 'مدیریت حرفه‌ای شبکه‌های اجتماعی',
       dmImgAlt: 'بازاریابی دیجیتال و شبکه جهانی — بیزدوار',
       webImgAlt: 'موکاپ طراحی وب — Fast Web Studio',
@@ -38,7 +38,7 @@
     },
     tr: {
       webSub: '5 günde profesyonel web sitesi',
-      webPrice: '$99\'dan itibaren',
+      webPrice: '$299\'dan itibaren',
       smmSub: 'Profesyonel sosyal medya yönetimi',
       dmImgAlt: 'Dijital pazarlama ve küresel ağ — Bizdavar',
       webImgAlt: 'Web tasarım mockup — Fast Web Studio',
@@ -53,7 +53,7 @@
     },
     en: {
       webSub: 'Professional website design in 5 days',
-      webPrice: 'From $99',
+      webPrice: 'From $299',
       smmSub: 'Professional social media management',
       dmImgAlt: 'Digital marketing and global network — Bizdavar',
       webImgAlt: 'Web design mockup — Fast Web Studio',
@@ -70,19 +70,19 @@
 
   const servicesRelatedLinks = {
     fa: [
-      { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $99', thumb: 'assets/images/content/related-thumb-fast.svg' },
+      { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $299', thumb: 'assets/images/content/related-thumb-fast.svg' },
       { title: 'محصولات بیزدوار', url: 'products', desc: 'SaaS، سخت‌افزار و برندهای تامین', thumb: 'assets/images/content/related-thumb-portfolio.svg' },
       { title: 'نمونه‌کارها', url: 'portfolio', desc: '۳۵ پروژه و برند', thumb: 'assets/images/content/related-thumb-portfolio.svg' },
       { title: 'وبلاگ تخصصی', url: 'blog', desc: 'راهنما و مقالات', thumb: 'assets/images/content/related-thumb-blog.svg' }
     ],
     tr: [
-      { title: 'Fast Web Studio', url: 'fast', desc: '$99\'dan web tasarım', thumb: 'assets/images/content/related-thumb-fast.svg' },
+      { title: 'Fast Web Studio', url: 'fast', desc: '$299\'dan web tasarım', thumb: 'assets/images/content/related-thumb-fast.svg' },
       { title: 'Bizdavar ürünleri', url: 'products', desc: 'SaaS, donanım ve tedarik markaları', thumb: 'assets/images/content/related-thumb-portfolio.svg' },
       { title: 'Portfolyo', url: 'portfolio', desc: '35 proje ve marka', thumb: 'assets/images/content/related-thumb-portfolio.svg' },
       { title: 'Blog', url: 'blog', desc: 'Rehberler ve makaleler', thumb: 'assets/images/content/related-thumb-blog.svg' }
     ],
     en: [
-      { title: 'Fast Web Studio', url: 'fast', desc: 'Website design from $99', thumb: 'assets/images/content/related-thumb-fast.svg' },
+      { title: 'Fast Web Studio', url: 'fast', desc: 'Website design from $299', thumb: 'assets/images/content/related-thumb-fast.svg' },
       { title: 'Bizdavar products', url: 'products', desc: 'SaaS, hardware and supply brands', thumb: 'assets/images/content/related-thumb-portfolio.svg' },
       { title: 'Portfolio', url: 'portfolio', desc: '35 projects and brands', thumb: 'assets/images/content/related-thumb-portfolio.svg' },
       { title: 'Blog', url: 'blog', desc: 'Guides and articles', thumb: 'assets/images/content/related-thumb-blog.svg' }
@@ -91,21 +91,21 @@
 
   const fastRelatedLinks = {
     fa: [
-      { title: 'طراحی سایت اروپا و آمریکا', url: 'articles/website-design-us-eu', desc: 'از ۹۹ دلار / فاکتور یورو' },
+      { title: 'طراحی سایت اروپا و آمریکا', url: 'articles/website-design-us-eu', desc: 'از ۲۹۹ دلار / فاکتور یورو' },
       { title: 'مقاله Fast Studio', url: 'articles/fast-studio', desc: 'راهنمای سفارش' },
       { title: 'چک‌لیست ۵ روزه', url: 'articles/website-speed-5-days', desc: 'آماده‌سازی محتوا' },
       { title: 'وب و اپ اختصاصی', url: 'custom-web-app', desc: 'پروژه سفارشی' },
       { title: 'نمونه‌کارها', url: 'portfolio', desc: 'پروژه‌های بیزدوار' }
     ],
     tr: [
-      { title: 'ABD/AB web tasarım', url: 'articles/website-design-us-eu', desc: '$99’dan / EUR fatura' },
+      { title: 'ABD/AB web tasarım', url: 'articles/website-design-us-eu', desc: '5 iş günü, USD veya EUR fatura' },
       { title: 'Fast Studio makalesi', url: 'articles/fast-studio', desc: 'Sipariş rehberi' },
       { title: '5 günlük checklist', url: 'articles/website-speed-5-days', desc: 'İçerik hazırlığı' },
       { title: 'Özel web & uygulama', url: 'custom-web-app', desc: 'Özel proje' },
       { title: 'Portfolyo', url: 'portfolio', desc: 'Bizdavar projeleri' }
     ],
     en: [
-      { title: 'US & EU website design', url: 'articles/website-design-us-eu', desc: 'From $99 / EUR invoice' },
+      { title: 'US & EU website design', url: 'articles/website-design-us-eu', desc: 'From $299 / EUR invoice' },
       { title: 'Fast Studio article', url: 'articles/fast-studio', desc: 'Ordering guide' },
       { title: '5-day checklist', url: 'articles/website-speed-5-days', desc: 'Content prep' },
       { title: 'Custom web & app', url: 'custom-web-app', desc: 'Custom project' },
@@ -117,25 +117,25 @@
     fa: {
       description: 'سایت انگلیسی LTR برای آمریکا و اروپا در ۵ روز — فاکتور USD یا EUR، Stripe، Zoom/Meet؛ فارسی/RTL زبان دوم.',
       offers: [
-        { name: 'پلن پایه', price: '99' },
-        { name: 'پلن فروشگاهی', price: '199' },
-        { name: 'پلن حرفه‌ای', price: '299' }
+        { name: 'پلن پایه', price: '299' },
+        { name: 'پلن فروشگاهی', price: '599' },
+        { name: 'پلن حرفه‌ای', price: '899' }
       ]
     },
     tr: {
-      description: 'Türkiye’deki işletmeler için 5 günde kurumsal site veya mağaza — Türkçe destek, WhatsApp, temel SEO. $99’dan.',
+      description: 'Türkiye’deki işletmeler için 5 günde kurumsal site veya mağaza — Türkçe destek, WhatsApp, temel SEO. 15.000 TL’den.',
       offers: [
-        { name: 'Temel plan', price: '99' },
-        { name: 'Mağaza planı', price: '199' },
-        { name: 'Pro plan', price: '299' }
+        { name: 'Temel plan', price: '15000', currency: 'TRY' },
+        { name: 'Mağaza planı', price: '30000', currency: 'TRY' },
+        { name: 'Pro plan', price: '45000', currency: 'TRY' }
       ]
     },
     en: {
       description: 'English LTR websites for the US and EU in 5 days — billed in USD or EUR, Stripe, Zoom/Meet. Persian/RTL is a second locale.',
       offers: [
-        { name: 'Basic plan', price: '99' },
-        { name: 'Store plan', price: '199' },
-        { name: 'Pro plan', price: '299' }
+        { name: 'Basic plan', price: '299' },
+        { name: 'Store plan', price: '599' },
+        { name: 'Pro plan', price: '899' }
       ]
     }
   };
@@ -182,7 +182,7 @@
   const fastPageUi = {
     fa: {
       statDays: '۵ روز', statDaysLabel: 'تحویل استاندارد',
-      statPrice: '$99', statPriceLabel: 'شروع قیمت',
+      statPrice: '$299', statPriceLabel: 'شروع قیمت',
       statProjects: '۱۰۰+', statProjectsLabel: 'پروژه بیزدوار',
       viewPlans: 'مشاهده پلن‌ها', consultWa: 'مشاوره در واتساپ',
       btnDevConsult: 'برنامه‌نویسی تخصصی و مشاوره — تماس بگیرید',
@@ -196,13 +196,13 @@
     },
     tr: {
       statDays: '5 gün', statDaysLabel: 'Standart teslimat',
-      statPrice: '$99', statPriceLabel: 'Başlangıç fiyatı',
+      statPrice: '15.000 TL', statPriceLabel: 'Başlangıç fiyatı',
       statProjects: '100+', statProjectsLabel: 'Bizdavar projesi',
       viewPlans: 'Planları gör', consultWa: 'WhatsApp veya Zoom',
       btnDevConsult: 'Özel yazılım ve danışmanlık — iletişime geçin',
       navPlans: 'Planlar', navCompare: 'Karşılaştır', navTimeline: '5 günlük yol', navShowcase: 'Örnek işler', navFaq: 'SSS',
       navSpeed: 'Hız', navScope: 'Hizmetler', navWhy: 'Neden Fast', navGuides: 'Rehber', btnCustomApp: 'Özel web & uygulama', readGuide: 'Devamını oku',
-      oneTime: 'Tek seferlik ödeme', orderWa: 'WhatsApp sipariş', orContact: 'veya iletişim formu',
+      oneTime: '+ KDV · tek seferlik ödeme', orderWa: 'WhatsApp sipariş', orContact: 'veya iletişim formu',
       compareFeature: 'Özellikler', compareBasic: 'Temel', compareStore: 'Mağaza', comparePro: 'Pro',
       viewCase: 'Görüntüle', navAria: 'Fast Web Studio bölümleri',
       saveOff: '%{n} kurulum indirimi',
@@ -210,7 +210,7 @@
     },
     en: {
       statDays: '5 days', statDaysLabel: 'Standard delivery',
-      statPrice: '$99', statPriceLabel: 'Starting price',
+      statPrice: '$299', statPriceLabel: 'Starting price',
       statProjects: '100+', statProjectsLabel: 'Bizdavar projects',
       viewPlans: 'View plans', consultWa: 'WhatsApp or Zoom',
       btnDevConsult: 'Custom development & consulting — contact us',
@@ -349,7 +349,7 @@
         },
         geoText: 'مقالات تخصصی برای کسب‌وکارها — بازاریابی دیجیتال، سئو، طراحی وب چندزبانه و تامین تجهیزات صنعتی VEGA.',
         related: [
-          { title: 'طراحی سایت US/EU', desc: 'از ۹۹ دلار / فاکتور یورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
+          { title: 'طراحی سایت US/EU', desc: 'از ۲۹۹ دلار / فاکتور یورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
           { title: 'Ads آمریکا و اروپا', desc: 'Google، Meta، LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
           { title: 'کاتالوگ VEGA', desc: 'سنسور سطح و فشار', titleKey: 'blogPage.related.2.title', descKey: 'blogPage.related.2.desc' },
           { title: 'تماس و استعلام', desc: 'مشاوره رایگان', titleKey: 'blogPage.related.3.title', descKey: 'blogPage.related.3.desc' }
@@ -395,7 +395,7 @@
         cta: { title: 'پروژه اختصاصی را شروع کنیم؟', desc: 'نیاز را بگویید — معماری و برآورد شفاف می‌دهیم.', form: 'فرم تماس', wa: 'واتساپ', portfolio: 'نمونه‌کارها' },
         geoText: 'طراحی وب‌اپ و اپلیکیشن اختصاصی برای کسب‌وکارهای ایران، ترکیه و بازار بین‌المللی — تیم بیزدوار گروپ.'
       },
-      fastPage: { sections: { for: { eyebrow: 'مخاطب', title: 'Fast برای چه کسب‌وکاری مناسب است؟', desc: 'استارتاپ و SMB آمریکا و اروپا با سایت انگلیسی LTR — یا فروشگاه Stripe؛ فارسی/RTL زبان دوم است.' }, speed: { eyebrow: 'سرعت حرفه‌ای', title: 'چطور سریع و تخصصی کار می‌کنیم؟', desc: 'وعده مبهم نیست — زمان‌بندی روزانه، طراحی مدرن و ادامه مسیر تا وب‌اپ.' }, scope: { eyebrow: 'دامنه خدمات', title: 'سایت، فروشگاه، وب‌اپ و اپلیکیشن', desc: 'از پلن ثابت Fast شروع کنید؛ برای پروژه سفارشی به <a href="custom-web-app">صفحه وب و اپ</a> بروید.' }, deliverables: { eyebrow: 'خروجی تحویل', title: 'چه چیزی واقعاً تحویل می‌گیرید؟', desc: 'سایت آماده فروش/لید — نه فقط یک قالب خام.' }, guides: { eyebrow: 'راهنما و بلاگ', title: 'مطالب تخصصی طراحی وب و اپ', desc: 'قبل از سفارش بخوانید — یا از <a href="blog">وبلاگ بیزدوار</a> شروع کنید.' },  plans: { eyebrow: 'پلن‌های قیمت', title: 'پلن مناسب کسب‌وکار خود را انتخاب کنید', desc: 'قیمت ثابت، بدون هزینه پنهان — سفارش از واتساپ یا <a href="contact">فرم تماس</a>.' }, compare: { eyebrow: 'مقایسه پلن‌ها', title: 'چه چیزی در هر پلن می‌گیرید؟', desc: 'برای انتخاب بین پلن‌ها — این جدول را ببینید یا در واتساپ بپرسید.' }, timeline: { eyebrow: 'مسیر اجرا', title: '۵ روز تا آنلاین شدن — مرحله به مرحله', desc: 'هر روز هدف مشخص دارد و در واتساپ گزارش پیشرفت می‌دهیم.' }, why: { eyebrow: 'چرا Fast؟', title: 'چرا Fast Web Studio؟', desc: 'محصولی از <a href="about">بیزدوار گروپ</a> — نه آژانس عمومی با وعده‌های مبهم.' }, showcase: { eyebrow: 'نمونه‌کارها', title: 'سایت‌هایی که با بیزدوار ساخته شده‌اند', desc: 'نمونه پروژه‌های طراحی وب — <a href="portfolio">مشاهده همه نمونه‌کارها</a>' }, faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج قبل از سفارش', desc: '' } }, cta: { title: 'آماده راه‌اندازی سایت هستید؟', desc: 'مشاوره رایگان در واتساپ — پلن مناسب را در ۲ دقیقه پیشنهاد می‌دهیم.', btnWa: 'شروع در واتساپ', btnForm: 'فرم تماس', btnCustom: 'پروژه اختصاصی', btnDevConsult: 'برنامه‌نویسی تخصصی و مشاوره — تماس بگیرید' }, devCta: { title: 'نیاز به برنامه‌نویسی تخصصی دارید؟', desc: 'فراتر از پلن‌های Fast — پروژه سفارشی، CRM، فروشگاه پیشرفته و مشاوره فنی.', btn: 'برنامه‌نویسی تخصصی و مشاوره — تماس بگیرید' }, sticky: { label: 'سفارش Fast — از $99' }, geoText: 'طراحی سایت برای کسب‌وکارهای ایران، ترکیه و بازارهای بین‌المللی — تحویل ۵ روزه، واتساپ فارسی و پشتیبانی پس از راه‌اندازی.' },
+      fastPage: { sections: { for: { eyebrow: 'مخاطب', title: 'Fast برای چه کسب‌وکاری مناسب است؟', desc: 'استارتاپ و SMB آمریکا و اروپا با سایت انگلیسی LTR — یا فروشگاه Stripe؛ فارسی/RTL زبان دوم است.' }, speed: { eyebrow: 'سرعت حرفه‌ای', title: 'چطور سریع و تخصصی کار می‌کنیم؟', desc: 'وعده مبهم نیست — زمان‌بندی روزانه، طراحی مدرن و ادامه مسیر تا وب‌اپ.' }, scope: { eyebrow: 'دامنه خدمات', title: 'سایت، فروشگاه، وب‌اپ و اپلیکیشن', desc: 'از پلن ثابت Fast شروع کنید؛ برای پروژه سفارشی به <a href="custom-web-app">صفحه وب و اپ</a> بروید.' }, deliverables: { eyebrow: 'خروجی تحویل', title: 'چه چیزی واقعاً تحویل می‌گیرید؟', desc: 'سایت آماده فروش/لید — نه فقط یک قالب خام.' }, guides: { eyebrow: 'راهنما و بلاگ', title: 'مطالب تخصصی طراحی وب و اپ', desc: 'قبل از سفارش بخوانید — یا از <a href="blog">وبلاگ بیزدوار</a> شروع کنید.' },  plans: { eyebrow: 'پلن‌های قیمت', title: 'پلن مناسب کسب‌وکار خود را انتخاب کنید', desc: 'قیمت ثابت، بدون هزینه پنهان — سفارش از واتساپ یا <a href="contact">فرم تماس</a>.' }, compare: { eyebrow: 'مقایسه پلن‌ها', title: 'چه چیزی در هر پلن می‌گیرید؟', desc: 'برای انتخاب بین پلن‌ها — این جدول را ببینید یا در واتساپ بپرسید.' }, timeline: { eyebrow: 'مسیر اجرا', title: '۵ روز تا آنلاین شدن — مرحله به مرحله', desc: 'هر روز هدف مشخص دارد و در واتساپ گزارش پیشرفت می‌دهیم.' }, why: { eyebrow: 'چرا Fast؟', title: 'چرا Fast Web Studio؟', desc: 'محصولی از <a href="about">بیزدوار گروپ</a> — نه آژانس عمومی با وعده‌های مبهم.' }, showcase: { eyebrow: 'نمونه‌کارها', title: 'سایت‌هایی که با بیزدوار ساخته شده‌اند', desc: 'نمونه پروژه‌های طراحی وب — <a href="portfolio">مشاهده همه نمونه‌کارها</a>' }, faq: { eyebrow: 'سوالات متداول', title: 'پرسش‌های رایج قبل از سفارش', desc: '' } }, cta: { title: 'آماده راه‌اندازی سایت هستید؟', desc: 'مشاوره رایگان در واتساپ — پلن مناسب را در ۲ دقیقه پیشنهاد می‌دهیم.', btnWa: 'شروع در واتساپ', btnForm: 'فرم تماس', btnCustom: 'پروژه اختصاصی', btnDevConsult: 'برنامه‌نویسی تخصصی و مشاوره — تماس بگیرید' }, devCta: { title: 'نیاز به برنامه‌نویسی تخصصی دارید؟', desc: 'فراتر از پلن‌های Fast — پروژه سفارشی، CRM، فروشگاه پیشرفته و مشاوره فنی.', btn: 'برنامه‌نویسی تخصصی و مشاوره — تماس بگیرید' }, sticky: { label: 'سفارش Fast — از $299' }, geoText: 'طراحی سایت برای کسب‌وکارهای ایران، ترکیه و بازارهای بین‌المللی — تحویل ۵ روزه، واتساپ فارسی و پشتیبانی پس از راه‌اندازی.' },
       vegaPage: { sections: {
         trust: { eyebrow: 'چرا از بیزدوار بخرید؟', title: 'تامین مطمئن VEGA برای واحد فنی و خرید شما', desc: 'ما فقط کاتالوگ نشان نمی‌دهیم — همراه شما از انتخاب مدل تا تحویل در سراسر جهان هستیم.' },
         buy: { eyebrow: 'مسیر خرید', title: 'از استعلام تا تحویل — ۵ مرحله شفاف', desc: 'بدون پیچیدگی — هر مرحله را می‌دانید و در هر قدم در ارتباط هستید.' },
@@ -533,7 +533,7 @@
           items: [
             { title: 'Ücretsiz araçlar', url: '/pages/tools', desc: 'Kayıtsız 7 araç' },
             { title: 'Site hız testi', url: '/pages/website-speed-test', desc: 'PageSpeed ve Core Web Vitals' },
-            { title: 'ABD/AB web tasarım', url: '/pages/articles/website-design-us-eu', desc: '$99’dan / EUR fatura' },
+            { title: 'ABD/AB web tasarım', url: '/pages/articles/website-design-us-eu', desc: '5 iş günü, USD veya EUR fatura' },
             { title: 'ABD/AB reklam', url: '/pages/articles/digital-marketing-us-eu', desc: 'Google, Meta, LinkedIn' },
             { title: 'Fast Studio', url: '/pages/fast', desc: '5 günde kurumsal site' },
             { title: 'Hizmetler', url: '/pages/services', desc: 'Web, Ads ve uygulama' },
@@ -551,7 +551,7 @@
           digitalTitle: 'Pazarlama ve SEO',
           digitalDesc: 'Kampanya, SEO ve SMM — ABD/AB bütçesi USD veya EUR.',
           webTitle: 'Web tasarım',
-          webDesc: '5 günde kurumsal site veya mağaza — $99’dan, Türkçe destek.',
+          webDesc: '5 günde kurumsal site veya mağaza — 15.000 TL’den, Türkçe destek.',
           industrialTitle: 'VEGA satın al',
           industrialDesc: 'Sipariş kodu, proforma ve sahaya lojistik.',
           prosenseTitle: 'Prosense dedektör',
@@ -583,7 +583,7 @@
         },
         geoText: 'İşletmeler için yazılar — dijital pazarlama, SEO, çok dilli web ve VEGA endüstriyel tedariki.',
         related: [
-          { title: 'ABD/AB web tasarım', desc: '$99’dan / EUR fatura', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
+          { title: 'ABD/AB web tasarım', desc: '5 iş günü, USD veya EUR fatura', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
           { title: 'ABD/AB reklam', desc: 'Google, Meta, LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
           { title: 'VEGA kataloğu', desc: 'Seviye ve basınç sensörü', titleKey: 'blogPage.related.2.title', descKey: 'blogPage.related.2.desc' },
           { title: 'İletişim', desc: 'Ücretsiz danışmanlık', titleKey: 'blogPage.related.3.title', descKey: 'blogPage.related.3.desc' }
@@ -629,7 +629,7 @@
         cta: { title: 'Özel projeye başlayalım mı?', desc: 'İhtiyacı yazın — net mimari ve tahmin.', form: 'İletişim formu', wa: 'WhatsApp', portfolio: 'Portfolyo' },
         geoText: 'İstanbul ekibinden Türkçe özel web, içerik ve yapay zeka destekli sistem. Teklif: +90 501 067 6486. Teknik saha işleri Tebriz’de.'
       },
-      fastPage: { sections: { for: { eyebrow: 'Kimler için', title: 'Fast Web Studio kimler için uygun?', desc: 'Türkiye’deki yeni işletmeler, KOBİ’ler ve mağazalar: Türkçe site, WhatsApp ve İstanbul ekibi. İkinci dil eklenebilir.' }, speed: { eyebrow: 'Profesyonel hız', title: 'Nasıl hızlı ve uzman çalışıyoruz?', desc: 'Belirsiz vaat yok — günlük plan, modern tasarım ve web app yolu.' }, scope: { eyebrow: 'Hizmet kapsamı', title: 'Site, mağaza, web app ve uygulama', desc: 'Sabit fiyatlı Fast ile başlayın; özel proje için <a href="custom-web-app">web & app</a>.' }, deliverables: { eyebrow: 'Teslimat', title: 'Gerçekte ne teslim alırsınız?', desc: 'Satış/lead için hazır site — ham şablon değil.' }, guides: { eyebrow: 'Rehber ve blog', title: 'Web ve uygulama yazıları', desc: 'Sipariş öncesi okuyun — veya <a href="blog">Bizdavar blog</a>.' },  plans: { eyebrow: 'Fiyat planları', title: 'İşletmeniz için doğru planı seçin', desc: 'Sabit fiyat, gizli maliyet yok — WhatsApp veya <a href="contact">iletişim formu</a> ile sipariş.' }, compare: { eyebrow: 'Plan karşılaştırması', title: 'Her planda neler var?', desc: 'Plan seçmek için tabloyu inceleyin veya WhatsApp’tan sorun.' }, timeline: { eyebrow: 'Uygulama yolu', title: '5 günde yayına — adım adım', desc: 'Her gün net hedef ve WhatsApp üzerinden ilerleme raporu.' }, why: { eyebrow: 'Neden Fast?', title: 'Neden Fast Web Studio?', desc: '<a href="about">Bizdavar Group</a> ürünü — belirsiz vaatler veren genel bir ajans değil.' }, showcase: { eyebrow: 'Örnek işler', title: 'Bizdavar ile yapılan web siteleri', desc: 'Web tasarım örnekleri — <a href="portfolio">tüm portfolyoyu gör</a>' }, faq: { eyebrow: 'SSS', title: 'Sipariş öncesi sık sorulanlar', desc: '' } }, cta: { title: 'Web sitenizi başlatmaya hazır mısınız?', desc: 'WhatsApp’ta ücretsiz danışmanlık — uygun planı 2 dakikada önerelim.', btnWa: 'WhatsApp’ta başla', btnForm: 'İletişim formu', btnCustom: 'Özel proje', btnDevConsult: 'Özel yazılım ve danışmanlık — iletişime geçin' }, devCta: { title: 'Özel yazılım geliştirme mi istiyorsunuz?', desc: 'Fast planlarının ötesinde — özel proje, CRM, gelişmiş mağaza ve teknik danışmanlık.', btn: 'Özel yazılım ve danışmanlık — iletişime geçin' }, sticky: { label: 'Fast siparişi — $99\'dan itibaren' }, geoText: 'Türkiye, İran ve uluslararası pazarlardaki işletmeler için web tasarımı — 5 günde teslim, Türkçe WhatsApp danışmanlığı ve lansman sonrası destek.' },
+      fastPage: { sections: { for: { eyebrow: 'Kimler için', title: 'Fast Web Studio kimler için uygun?', desc: 'Türkiye’deki yeni işletmeler, KOBİ’ler ve mağazalar: Türkçe site, WhatsApp ve İstanbul ekibi. İkinci dil eklenebilir.' }, speed: { eyebrow: 'Profesyonel hız', title: 'Nasıl hızlı ve uzman çalışıyoruz?', desc: 'Belirsiz vaat yok — günlük plan, modern tasarım ve web app yolu.' }, scope: { eyebrow: 'Hizmet kapsamı', title: 'Site, mağaza, web app ve uygulama', desc: 'Sabit fiyatlı Fast ile başlayın; özel proje için <a href="custom-web-app">web & app</a>.' }, deliverables: { eyebrow: 'Teslimat', title: 'Gerçekte ne teslim alırsınız?', desc: 'Satış/lead için hazır site — ham şablon değil.' }, guides: { eyebrow: 'Rehber ve blog', title: 'Web ve uygulama yazıları', desc: 'Sipariş öncesi okuyun — veya <a href="blog">Bizdavar blog</a>.' },  plans: { eyebrow: 'Fiyat planları', title: 'İşletmeniz için doğru planı seçin', desc: 'Sabit fiyat, gizli maliyet yok — WhatsApp veya <a href="contact">iletişim formu</a> ile sipariş.' }, compare: { eyebrow: 'Plan karşılaştırması', title: 'Her planda neler var?', desc: 'Plan seçmek için tabloyu inceleyin veya WhatsApp’tan sorun.' }, timeline: { eyebrow: 'Uygulama yolu', title: '5 günde yayına — adım adım', desc: 'Her gün net hedef ve WhatsApp üzerinden ilerleme raporu.' }, why: { eyebrow: 'Neden Fast?', title: 'Neden Fast Web Studio?', desc: '<a href="about">Bizdavar Group</a> ürünü — belirsiz vaatler veren genel bir ajans değil.' }, showcase: { eyebrow: 'Örnek işler', title: 'Bizdavar ile yapılan web siteleri', desc: 'Web tasarım örnekleri — <a href="portfolio">tüm portfolyoyu gör</a>' }, faq: { eyebrow: 'SSS', title: 'Sipariş öncesi sık sorulanlar', desc: '' } }, cta: { title: 'Web sitenizi başlatmaya hazır mısınız?', desc: 'WhatsApp’ta ücretsiz danışmanlık — uygun planı 2 dakikada önerelim.', btnWa: 'WhatsApp’ta başla', btnForm: 'İletişim formu', btnCustom: 'Özel proje', btnDevConsult: 'Özel yazılım ve danışmanlık — iletişime geçin' }, devCta: { title: 'Özel yazılım geliştirme mi istiyorsunuz?', desc: 'Çok dilli kurumsal site 75.000 TL + KDV’den başlar, içerik hazırsa 10 iş günü. CRM, gelişmiş mağaza ve özel panel ayrı tekliftir.', btn: 'Özel yazılım ve danışmanlık — iletişime geçin' }, sticky: { label: 'Fast siparişi — 15.000 TL\'den itibaren' }, geoText: 'Türkiye, İran ve uluslararası pazarlardaki işletmeler için web tasarımı — 5 günde teslim, Türkçe WhatsApp danışmanlığı ve lansman sonrası destek.' },
       vegaPage: { sections: {
         trust: { eyebrow: 'Neden Bizdavar’dan alın?', title: 'Teknik ve satınalma biriminiz için güvenilir VEGA tedariki', desc: 'Sadece katalog göstermiyoruz — model seçiminden teslimata kadar yanınızdayız.' },
         buy: { eyebrow: 'Satınalma yolu', title: 'Tekliften teslimata — 5 net adım', desc: 'Karmaşa yok — her adımı bilir ve her aşamada iletişimde olursunuz.' },
@@ -767,7 +767,7 @@
           items: [
             { title: 'Free tools', url: '/pages/tools', desc: '7 tools, no sign-up' },
             { title: 'Website speed test', url: '/pages/website-speed-test', desc: 'PageSpeed and Core Web Vitals' },
-            { title: 'US/EU websites', url: '/pages/articles/website-design-us-eu', desc: 'From $99 / EUR invoice' },
+            { title: 'US/EU websites', url: '/pages/articles/website-design-us-eu', desc: 'From $299 / EUR invoice' },
             { title: 'US/EU ads', url: '/pages/articles/digital-marketing-us-eu', desc: 'Google, Meta, LinkedIn' },
             { title: 'Fast Studio', url: '/pages/fast', desc: 'English site in 5 days' },
             { title: 'Services', url: '/pages/services', desc: 'Web, ads and apps' },
@@ -785,7 +785,7 @@
           digitalTitle: 'Marketing & SEO',
           digitalDesc: 'Google Ads, Meta and LinkedIn — budgets in USD or EUR.',
           webTitle: 'Web design',
-          webDesc: 'English LTR sites in 5 days — from $99 / ~€90, Stripe and Zoom/Meet.',
+          webDesc: 'English LTR sites in 5 days — from $299 / ~€280, Stripe and Zoom/Meet.',
           industrialTitle: 'Buy VEGA',
           industrialDesc: 'Order code, proforma and logistics to site.',
           prosenseTitle: 'Prosense detectors',
@@ -817,7 +817,7 @@
         },
         geoText: 'Specialized articles for businesses — digital marketing, SEO, multilingual web design and VEGA industrial supply.',
         related: [
-          { title: 'US/EU websites', desc: 'From $99 / EUR invoice', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
+          { title: 'US/EU websites', desc: 'From $299 / EUR invoice', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
           { title: 'US/EU ads', desc: 'Google, Meta, LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
           { title: 'VEGA catalog', desc: 'Level and pressure sensors', titleKey: 'blogPage.related.2.title', descKey: 'blogPage.related.2.desc' },
           { title: 'Contact', desc: 'Website quote or WhatsApp', titleKey: 'blogPage.related.3.title', descKey: 'blogPage.related.3.desc' }
@@ -863,7 +863,7 @@
         cta: { title: 'Ready to start a custom project?', desc: 'Tell us the need — clear architecture and estimate.', form: 'Contact form', wa: 'WhatsApp', portfolio: 'Portfolio' },
         geoText: 'Custom web apps and applications for Iran, Turkey and international markets — Bizdavar Group.'
       },
-      fastPage: { sections: { for: { eyebrow: 'Who it is for', title: 'Who is Fast Web Studio for?', desc: 'US and EU startups and SMBs that need an English LTR site or a Stripe store. A second language can be added later.' }, speed: { eyebrow: 'Professional speed', title: 'How we work fast and specialized', desc: 'No vague promises — daily milestones, modern design, path to web apps.' }, scope: { eyebrow: 'Service scope', title: 'Sites, stores, web apps and applications', desc: 'Start with fixed-price Fast; for custom work see <a href="custom-web-app">web & app</a>.' }, deliverables: { eyebrow: 'Deliverables', title: 'What do you actually get?', desc: 'A site ready for leads/sales — not a raw template.' }, guides: { eyebrow: 'Guides & blog', title: 'Web and app articles', desc: 'Read before ordering — or start from the <a href="blog">Bizdavar blog</a>.' },  plans: { eyebrow: 'Pricing plans', title: 'Choose the right plan for your business', desc: 'Fixed pricing, no hidden costs — order through WhatsApp or the <a href="contact">contact form</a>.' }, compare: { eyebrow: 'Plan comparison', title: 'What do you get in each plan?', desc: 'Use this table to choose a plan or ask us on WhatsApp.' }, timeline: { eyebrow: 'Delivery path', title: '5 days to go live — step by step', desc: 'Each day has a clear goal and progress is reported on WhatsApp.' }, why: { eyebrow: 'Why Fast?', title: 'Why Fast Web Studio?', desc: 'A <a href="about">Bizdavar Group</a> product — not a generic agency with vague promises.' }, showcase: { eyebrow: 'Showcase', title: 'Websites built with Bizdavar', desc: 'Web design examples — <a href="portfolio">view the full portfolio</a>' }, faq: { eyebrow: 'FAQ', title: 'Common questions before ordering', desc: '' } }, cta: { title: 'Ready to launch your website?', desc: 'Free WhatsApp consultation — we suggest the right plan in 2 minutes.', btnWa: 'Start on WhatsApp', btnForm: 'Contact form', btnCustom: 'Custom project', btnDevConsult: 'Custom development & consulting — contact us' }, devCta: { title: 'Need custom development?', desc: 'Beyond Fast plans — custom projects, CRM, advanced stores and technical consulting.', btn: 'Custom development & consulting — contact us' }, sticky: { label: 'Order Fast — from $99' }, geoText: 'Web design for businesses in Iran, Turkey and international markets — 5-day delivery, multilingual WhatsApp support and post-launch assistance.' },
+      fastPage: { sections: { for: { eyebrow: 'Who it is for', title: 'Who is Fast Web Studio for?', desc: 'US and EU startups and SMBs that need an English LTR site or a Stripe store. A second language can be added later.' }, speed: { eyebrow: 'Professional speed', title: 'How we work fast and specialized', desc: 'No vague promises — daily milestones, modern design, path to web apps.' }, scope: { eyebrow: 'Service scope', title: 'Sites, stores, web apps and applications', desc: 'Start with fixed-price Fast; for custom work see <a href="custom-web-app">web & app</a>.' }, deliverables: { eyebrow: 'Deliverables', title: 'What do you actually get?', desc: 'A site ready for leads/sales — not a raw template.' }, guides: { eyebrow: 'Guides & blog', title: 'Web and app articles', desc: 'Read before ordering — or start from the <a href="blog">Bizdavar blog</a>.' },  plans: { eyebrow: 'Pricing plans', title: 'Choose the right plan for your business', desc: 'Fixed pricing, no hidden costs — order through WhatsApp or the <a href="contact">contact form</a>.' }, compare: { eyebrow: 'Plan comparison', title: 'What do you get in each plan?', desc: 'Use this table to choose a plan or ask us on WhatsApp.' }, timeline: { eyebrow: 'Delivery path', title: '5 days to go live — step by step', desc: 'Each day has a clear goal and progress is reported on WhatsApp.' }, why: { eyebrow: 'Why Fast?', title: 'Why Fast Web Studio?', desc: 'A <a href="about">Bizdavar Group</a> product — not a generic agency with vague promises.' }, showcase: { eyebrow: 'Showcase', title: 'Websites built with Bizdavar', desc: 'Web design examples — <a href="portfolio">view the full portfolio</a>' }, faq: { eyebrow: 'FAQ', title: 'Common questions before ordering', desc: '' } }, cta: { title: 'Ready to launch your website?', desc: 'Free WhatsApp consultation — we suggest the right plan in 2 minutes.', btnWa: 'Start on WhatsApp', btnForm: 'Contact form', btnCustom: 'Custom project', btnDevConsult: 'Custom development & consulting — contact us' }, devCta: { title: 'Need custom development?', desc: 'Multilingual company sites start at $1,450 / ~€1,360, in 10 business days once content is ready. CRM, advanced stores and custom panels are quoted separately.', btn: 'Custom development & consulting — contact us' }, sticky: { label: 'Order Fast — from $299' }, geoText: 'Web design for businesses in Iran, Turkey and international markets — 5-day delivery, multilingual WhatsApp support and post-launch assistance.' },
       vegaPage: { sections: {
         trust: { eyebrow: 'Why buy from Bizdavar?', title: 'Reliable VEGA supply for your technical and procurement teams', desc: 'We do more than show a catalog — we are with you from model selection to delivery.' },
         buy: { eyebrow: 'Purchase path', title: 'From quote to delivery — 5 clear steps', desc: 'No complexity — you know every step and stay in touch throughout.' },
@@ -932,7 +932,7 @@
 
   const blogPosts = {
     fa: {
-      'website-design-us-eu': ['طراحی سایت انگلیسی برای اروپا و آمریکا — فاکتور دلار یا یورو', 'پلن ۵روزه از ۹۹ دلار، پروژه سفارشی، Stripe و فاکتور USD/EUR برای مشتری آمریکا و اروپا.', 'طراحی وب'],
+      'website-design-us-eu': ['طراحی سایت انگلیسی برای اروپا و آمریکا — فاکتور دلار یا یورو', 'پلن ۵روزه از ۲۹۹ دلار، پروژه سفارشی، Stripe و فاکتور USD/EUR برای مشتری آمریکا و اروپا.', 'طراحی وب'],
       'digital-marketing-us-eu': ['بازاریابی دیجیتال برای بازار آمریکا و اروپا — بودجه دلار و یورو', 'Google Ads، Meta و LinkedIn برای مخاطب US/EU با فاکتور دلار یا یورو و گزارش GA4.', 'بازاریابی دیجیتال'],
       'buy-gamak-iran': ['خرید الکتروموتور Gamak در ایران — توان، فلنج و استعلام', 'موتور اصل برای پمپ، فن و خط تولید — kW، دور، B3/B5 و پیش‌فاکتور فارسی.', 'تجهیزات صنعتی'],
       'buy-digi-system-iran': ['خرید ترازو و POS Digi System در ایران — فروشگاه و صندوق', 'ترازو و صندوق اصل برای سوپرمارکت ایران — نوع فروشگاه، تعداد صندوق و پیش‌فاکتور فارسی.', 'تجهیزات صنعتی'],
@@ -957,7 +957,7 @@
       'fxguard-exchange': ['طراحی وبسایت صرافی و فینانس', 'نرخ زنده ارز، احراز هویت KYC، کیف پول، OTC و پنل مدیریت — نمونه‌کار بیزدوار.', 'فین‌تک']
     },
     tr: {
-      'website-design-us-eu': ['Avrupa ve ABD için İngilizce web tasarım — USD veya EUR fatura', '5 günde $99’dan, Stripe ve ABD/AB müşteri için USD/EUR fatura.', 'Web tasarım'],
+      'website-design-us-eu': ['Avrupa ve ABD için İngilizce web tasarım — USD veya EUR fatura', '5 günde 15.000 TL’den, Stripe ve ABD/AB müşteri için USD/EUR fatura.', 'Web tasarım'],
       'digital-marketing-us-eu': ['ABD ve AB için dijital pazarlama — USD ve EUR bütçe', 'Google Ads, Meta ve LinkedIn — USD/EUR fatura ve GA4.', 'Dijital pazarlama'],
       'buy-gamak-iran': ['İran’da Gamak motor — kW, flanş, teklif', 'Pompa ve hat için orijinal motor — Farsça proforma.', 'Endüstriyel ekipman'],
       'buy-digi-system-iran': ['İran’da Digi System terazi ve POS', 'Orijinal terazi ve kasa — Farsça proforma.', 'Endüstriyel ekipman'],
@@ -982,7 +982,7 @@
       'fxguard-exchange': ['Döviz bürosu ve finans web sitesi tasarımı', 'Canlı kur, KYC, cüzdan, OTC ve yönetim paneli — Bizdavar örneği.', 'Fintech']
     },
     en: {
-      'website-design-us-eu': ['English website design for US and EU businesses — billed in USD or EUR', '5-day plans from $99 / ~€90, Stripe, Zoom/Meet and invoices in dollars or euros.', 'Web design'],
+      'website-design-us-eu': ['English website design for US and EU businesses — billed in USD or EUR', '5-day plans from $299 / ~€280, Stripe, Zoom/Meet and invoices in dollars or euros.', 'Web design'],
       'digital-marketing-us-eu': ['Digital marketing for US and EU markets — budgets in USD and EUR', 'Google Ads, Meta and LinkedIn with USD/EUR billing and GA4 reporting.', 'Digital marketing'],
       'buy-gamak-iran': ['Buy Gamak motors in Iran — kW, flange, quote', 'Genuine motors for pumps and lines — Persian proforma.', 'Industrial equipment'],
       'buy-digi-system-iran': ['Buy Digi System scales and POS in Iran', 'Genuine scales and checkout — Persian proforma.', 'Industrial equipment'],

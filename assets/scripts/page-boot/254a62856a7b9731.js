@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
         slug: 'pages/supplify-trade'
       });
       renderRelatedLinks(window.BIZDAVAR_I18N?.raw('caseStudy.supplifyTrade.related') || [
-        { title: 'Fast Web Studio', url: 'fast', desc: 'Web tasarım, 99 dolardan' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'Web tasarım, 15.000 TL’den' },
         { title: 'Portfolyo', url: 'portfolio', desc: 'Bizdavar projeleri' },
         { title: 'İletişim', url: 'contact', desc: 'Ücretsiz danışmanlık' }
       ]);

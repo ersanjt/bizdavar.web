@@ -22,7 +22,7 @@ bizdavarPageInit(function () {
       });
       renderRelatedLinks([
         { title: 'CRM واتساپ', url: 'fxguard', desc: 'اسکریپت اختصاصی بیزدوار' },
-        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $299' },
         { title: 'نمونه‌کارها', url: 'portfolio', desc: 'پروژه‌های بیزدوار' }
       ]);
       setupWhatsappLinks();

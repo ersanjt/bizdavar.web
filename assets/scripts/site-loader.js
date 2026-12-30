@@ -115,7 +115,7 @@
   if (!el) return;
 
   var BASE = '/assets/scripts/';
-  var ASSET_VER = '20261230e';
+  var ASSET_VER = '20261231a';
 
   // Inline page boots run before deferred chain scripts; queue until bootstrap.js.
   window.bizdavarPageInit = window.bizdavarPageInit || function (fn) {
@@ -170,6 +170,8 @@
     i18nPacks.push('i18n/articles-body-i18n.js');
     if (loc === 'ru' || loc === 'ar') i18nPacks.push('i18n/articles-body-ru-ar.js');
   }
+
+  if (loc === 'ru' || loc === 'ar') i18nPacks.push('i18n/phrases.' + loc + '.js');
 
   if (document.querySelector('.am-pdp')) beforeMain.push('auto-moto-pdp.js');
 
