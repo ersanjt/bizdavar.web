@@ -1,6 +1,11 @@
 # Locale tree — extensionless URLs + fallback to shared /pages/*.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Games host — this file replaces the root rules for /tr/, so they are repeated here.
+  RewriteCond %{HTTP_HOST} ^play\.bizdavar\.com$ [NC]
+  RewriteRule ^$ /games/play/tr/index.html [END]
+  RewriteCond %{HTTP_HOST} ^play\.bizdavar\.com$ [NC]
+  RewriteRule ^ - [R=404,L]
   # Retired: we no longer sell sensors, detectors or trackers to Iran or Russia.
   RewriteRule ^pages/articles/(?:buy-vegapuls-iran|vega-quote-iran|vega-supply-iran)(?:\.html)?/?$ https://bizdavar.com/tr/pages/vega [R=301,L]
   RewriteRule ^pages/articles/(?:buy-prosense-iran)(?:\.html)?/?$ https://bizdavar.com/tr/pages/prosense [R=301,L]
