@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {randomBytes} from 'node:crypto';
-const base=new URL(process.argv[2]||'http://127.0.0.1:8079/'),origin='https://bizdavar.com',suffix=randomBytes(4).toString('hex'),password='Social_test_password_23!';
+const base=new URL(process.argv[2]||'http://127.0.0.1:8079/'),origin='https://play.bizdavar.com',suffix=randomBytes(4).toString('hex'),password='Social_test_password_23!';
 async function call(path,body,cookie='',expected=200,from=origin){
  const r=await fetch(new URL(path,base),{method:'POST',headers:{'content-type':'application/json',origin:from,...(cookie?{cookie}:{})},body:JSON.stringify(body)});
  const data=await r.json();assert.equal(r.status,expected,path+' '+body.action+' '+JSON.stringify(data));assert.match(r.headers.get('cache-control')||'',/no-store/);return{data,cookie:r.headers.get('set-cookie')?.split(';')[0]||''}

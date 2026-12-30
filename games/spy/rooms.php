@@ -6,6 +6,7 @@ header('Cache-Control: private, no-store, max-age=0');
 header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors', '0');
+require_once __DIR__.'/origin-lib.php';
 require_once __DIR__.'/metrics-lib.php';
 require_once __DIR__.'/play-lib.php';
 function reply(array $v, int $status=200): void {
@@ -110,8 +111,7 @@ try{
     if(($_SERVER['REQUEST_METHOD']??'')!=='POST'){header('Allow: POST');fail('method',405);}
     // Only the same HTTPS site can use browser credentials. No CORS.
     $origin=$_SERVER['HTTP_ORIGIN']??'';
-    $allowed=['https://bizdavar.com'];
-    if($origin!==''&&!in_array($origin,$allowed,true))fail('origin',403);
+    if($origin!==''&&!play_origin_ok())fail('origin',403);
     if(stripos($_SERVER['CONTENT_TYPE']??'','application/json')!==0)fail('invalid',415);
     if((int)($_SERVER['CONTENT_LENGTH']??0)>4096)fail('too_large',413);
     $raw=file_get_contents('php://input',false,null,0,4097);

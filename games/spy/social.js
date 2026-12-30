@@ -17,13 +17,13 @@ const errorMessage=e=>e.message==='unavailable'?unavailable:words.failed;
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
 const button=(label,fn)=>{const b=el('button',label,'social-button');b.type='button';b.addEventListener('click',fn);return b};
 const link=(label,url)=>{const a=el('a',label,'social-button');a.href=url;return a};
-const raz='/games/spy/'+(lang==='en'?'':lang);
-const gameUrl=(game,code)=>((!game||game==='spy')?raz:'/games/play/'+(['mafia','quiz','mime','truth'].includes(game)?game:'quiz')+'/'+(lang==='en'?'':lang+'/'))+'?room='+encodeURIComponent(code);
+const raz='/spy/'+(lang==='en'?'':lang);
+const gameUrl=(game,code)=>((!game||game==='spy')?raz:'/'+(['mafia','quiz','mime','truth'].includes(game)?game:'quiz')+'/'+(lang==='en'?'':lang+'/'))+'?room='+encodeURIComponent(code);
 const gameName=g=>({spy:'RĀZ',mafia:L('Mafia','مافیا','Mafya','Мафия'),quiz:L('Quiz','دانستنی‌ها','Bilgi','Викторина'),mime:L('Charades','پانتومیم','Sessiz sinema','Пантомима'),truth:L('Truth or dare','جرئت یا حقیقت','Doğruluk veya cesaret','Правда или действие')})[g]||g;
 const heading=el('div',null,'social-heading');heading.append(el('h2',words.title),el('p',words.intro));host.append(heading);
 const message=el('p','','social-message');message.setAttribute('role','status');host.append(message);
 const content=el('div',null,'social-content');host.append(content);let state=null,busy=false,signature='',form=null,lastRoom='';
-async function api(action,args={}){const r=await fetch('/games/spy/social.php',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,...args})});let x;try{x=await r.json()}catch{throw Error('network')}if(!r.ok)throw Error(r.status>=500?'unavailable':x.error||'network');return x}
+async function api(action,args={}){const r=await fetch('/spy/social.php',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,...args})});let x;try{x=await r.json()}catch{throw Error('network')}if(!r.ok)throw Error(r.status>=500?'unavailable':x.error||'network');return x}
 function codeValue(){return (form?.code.value||new URL(location.href).searchParams.get('room')||'').trim().toUpperCase()}
 function block(p){return button(words.block,()=>mutate('block',{handle:p.handle}))}
 async function mutate(action,args={}){if(busy)return;busy=true;message.textContent='';try{const x=await api(action,args);if(x.room){location.href=gameUrl(x.game,x.room);return}message.textContent=words.success;await refresh(true)}catch(e){message.textContent=errorMessage(e)}finally{busy=false}}

@@ -1,6 +1,7 @@
 <?php
 // Local CI only, not deployed under public_html.
 if (PHP_SAPI !== 'cli-server' || !in_array($_SERVER['REMOTE_ADDR']??'', ['127.0.0.1','::1'],true)) { http_response_code(404); exit; }
+$_SERVER['HTTP_HOST']='play.bizdavar.com'; // endpoints compare Origin with the host
 $root=realpath(__DIR__.'/../games/spy');
 $path=parse_url($_SERVER['REQUEST_URI'],PHP_URL_PATH);
 if($path==='/google-login.php'){$_SERVER['HTTPS']='on';$_SERVER['DOCUMENT_ROOT']=$root;require $root.'/google-login.php';return true;}

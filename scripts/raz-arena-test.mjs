@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {randomBytes} from 'node:crypto';
-const base=new URL(process.argv[2]||'http://127.0.0.1:8079/'),origin='https://bizdavar.com',suffix=randomBytes(4).toString('hex'),password='Online_arena_qa_24!';
+const base=new URL(process.argv[2]||'http://127.0.0.1:8079/'),origin='https://play.bizdavar.com',suffix=randomBytes(4).toString('hex'),password='Online_arena_qa_24!';
 async function call(path,body,cookie='',expected=200,from=origin){const r=await fetch(new URL(path,base),{method:'POST',headers:{origin:from,'content-type':'application/json',...(cookie?{cookie}:{})},body:JSON.stringify(body)});const data=await r.json();assert.equal(r.status,expected,path+' '+body.action+' '+JSON.stringify(data));assert.match(r.headers.get('cache-control')||'',/no-store/);return {data,cookie:r.headers.get('set-cookie')?.split(';')[0]||''}}
 const a=async(game,action,b={},c='',expected=200,from=origin)=>(await call('arena.php',{game,action,language:'en',...b},c,expected,from)).data;
 await a('quiz','list',{},'',401);await a('quiz','list',{},'',403,'https://attacker.example');

@@ -4,6 +4,7 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: private, no-store, max-age=0');
 header('X-Content-Type-Options: nosniff');header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors','0');
+require_once __DIR__.'/origin-lib.php';
 require_once __DIR__.'/play-lib.php';
 class ArenaError extends RuntimeException {public int $status;function __construct(string $m,int $s=400){parent::__construct($m);$this->status=$s;}}
 function ae(string $m,int $s=400): never {throw new ArenaError($m,$s);}
@@ -11,7 +12,7 @@ function ar(array $data,int $s=200): never {http_response_code($s);echo json_enc
 function astr($v): string {return is_string($v)?$v:'';}
 $db=null;$tx=false;
 try{
- if((($_SERVER['HTTPS']??'')!=='on'&&(int)($_SERVER['SERVER_PORT']??0)!==443)||($_SERVER['HTTP_ORIGIN']??'')!=='https://bizdavar.com')ae('origin',403);
+ if((($_SERVER['HTTPS']??'')!=='on'&&(int)($_SERVER['SERVER_PORT']??0)!==443)||!play_origin_ok())ae('origin',403);
  if(($_SERVER['REQUEST_METHOD']??'')!=='POST')ae('method',405);
  if(stripos($_SERVER['CONTENT_TYPE']??'','application/json')!==0)ae('invalid',415);
  if((int)($_SERVER['CONTENT_LENGTH']??0)>4096)ae('invalid',413);

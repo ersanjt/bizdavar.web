@@ -34,8 +34,8 @@ jobs:
           fi
       - name: Play all four games
         run: |
-          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/play-ci.log 2>&1 &
+          python3 scripts/play-dev-server.py 8765 >/tmp/play-ci.log 2>&1 &
           pid=$!
           trap 'kill "$pid" 2>/dev/null || true' EXIT
-          for i in {1..15}; do curl -fsS http://127.0.0.1:8765/games/play/ >/dev/null && break; sleep 1; done
-          NODE_PATH="$RUNNER_TEMP/play-ui/node_modules" node scripts/play-ui-test.cjs
+          for i in {1..15}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          NODE_PATH="$RUNNER_TEMP/play-ui/node_modules" node scripts/play-ui-new-test.cjs

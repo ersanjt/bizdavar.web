@@ -66,49 +66,26 @@ done
 # Fresh query strings avoid cached HTML. Loopback fallback checks origin without bypassing TLS on the public URL.
 check_page() {
   local path="$1" marker="$2" body="$STAGE/check.html"
-  if curl -fsSL --max-time 25 "https://bizdavar.com${path}?release=$SHA" -o "$body" && grep -Fq "$marker" "$body"; then
+  if curl -fsSL --max-time 25 "https://play.bizdavar.com${path}?release=$SHA" -o "$body" && grep -Fq "$marker" "$body"; then
     echo "PUBLIC PASS $path"
-  elif curl -kfsS --max-time 15 --resolve bizdavar.com:443:127.0.0.1 "https://bizdavar.com${path}?release=$SHA" -o "$body" && grep -Fq "$marker" "$body"; then
+  elif curl -kfsS --max-time 15 --resolve play.bizdavar.com:443:127.0.0.1 "https://play.bizdavar.com${path}?release=$SHA" -o "$body" && grep -Fq "$marker" "$body"; then
     echo "ORIGIN PASS $path (public cache needs review)"
   else
     echo "Verification failed: $path" >&2; return 1
   fi
 }
 for lang in '' fa tr ru; do
-  check_page "/games/spy/$lang" 'account.js?v=25'
-  check_page "/games/spy/$lang" 'characters.js?v=26'
+  check_page "/spy/$lang" 'account.js?v=25'
+  check_page "/spy/$lang" 'characters.js?v=26'
 done
 for game in '' mafia/ mime/ quiz/ truth/; do
   for lang in '' fa/ tr/ ru/; do
-    if [[ -n "$game" ]]; then check_page "/games/play/$game$lang" 'arena-ui.js?v=25'; else check_page "/games/play/$game$lang" 'social.js?v=25'; fi
+    if [[ -n "$game" ]]; then check_page "/$game$lang" 'arena-ui.js?v=25'; else check_page "/$game$lang" 'social.js?v=25'; fi
   done
 done
-check_page "/games/play/" 'characters.js?v=26'
-curl -fsS --max-time 25 -H 'Origin: https://bizdavar.com' -H 'Content-Type: application/json' --data '{"action":"me"}' "https://bizdavar.com/games/spy/account.php?release=$SHA" >"$STAGE/account.json"
+check_page "/" 'characters.js?v=26'
+curl -fsS --max-time 25 -H 'Origin: https://play.bizdavar.com' -H 'Content-Type: application/json' --data '{"action":"me"}' "https://play.bizdavar.com/spy/account.php?release=$SHA" >"$STAGE/account.json"
 "$PHP" -r '$r=json_decode(file_get_contents($argv[1]),true);if(!is_array($r)||!array_key_exists("user",$r)||$r["user"]!==null)exit(1);echo "ACCOUNT API PASS\n";' "$STAGE/account.json"
-# Add URLs to existing sitemap without replacing unrelated site entries.
-if [[ -f "$WEB/sitemap.xml" && ! -L "$WEB/sitemap.xml" ]]; then
-  cp -p "$WEB/sitemap.xml" "$BACKUP/sitemap.xml"
-  python3 - "$WEB/sitemap.xml" "$WEB/games/play/sitemap.xml" "$STAGE/sitemap.xml" <<'PY'
-import sys, xml.etree.ElementTree as E
-from pathlib import Path
-p,game,out=map(Path,sys.argv[1:])
-text=p.read_text(encoding='utf-8')
-ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
-root=E.fromstring(text)
-assert root.tag==ns+'urlset' and '</urlset>' in text
-existing={x.text for x in root.iter(ns+'loc')}
-new=[x.text for x in E.parse(game).getroot().iter(ns+'loc')]
-new += ['https://bizdavar.com/games/spy/'+l for l in ('','fa','tr','ru')]
-missing=[u for u in dict.fromkeys(new) if u not in existing]
-result=text.replace('</urlset>', ''.join('  <url><loc>'+u+'</loc></url>\n' for u in missing)+'</urlset>')
-E.fromstring(result)
-out.write_text(result,encoding='utf-8')
-print('Sitemap added:',len(missing))
-PY
-  chown bizdavar:bizdavar "$STAGE/sitemap.xml"; chmod 644 "$STAGE/sitemap.xml"
-  mv -f "$STAGE/sitemap.xml" "$WEB/sitemap.xml"
-fi
 trap - EXIT
 echo "BIZDAVAR PLAY V26 DEPLOYED: $SHA"
 echo "Private backup: $BACKUP"

@@ -92,6 +92,57 @@ AddType 'text/html; charset=UTF-8' .html
 
   RewriteBase /
 
+  # ── play.bizdavar.com: Bizdavar Play, same document root ─────────────────
+  # /x → games/play/x and /spy/x → games/spy/x. [END] keeps games/spy/.htaccess and the
+  # main-site rules below out of the way. Redirects are cached for one hour so a rollback is quick.
+  RewriteCond %{HTTP_HOST} ^(www\.)?bizdavar\.com$ [NC]
+  RewriteRule ^games/play/(.*?)(?:index\.html)?$ https://play.bizdavar.com/$1 [R=301,L,NE,E=BD_PLAY_MOVED:1]
+  RewriteCond %{HTTP_HOST} ^(www\.)?bizdavar\.com$ [NC]
+  RewriteRule ^(?:games|play)/?$ https://play.bizdavar.com/ [R=301,L,E=BD_PLAY_MOVED:1]
+
+  RewriteCond %{HTTP_HOST} ^play\.bizdavar\.com$ [NC]
+  RewriteRule ^\.well-known/ - [END]
+  RewriteCond %{HTTP_HOST} ^play\.bizdavar\.com$ [NC]
+  RewriteRule ^ - [E=BD_PLAY:1]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://play.bizdavar.com%{REQUEST_URI} [R=301,L,NE]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^games/play/(.*?)(?:index\.html)?$ https://play.bizdavar.com/$1 [R=301,L,NE,E=BD_PLAY_MOVED:1]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^(?:404\.html$|assets/) - [END]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^robots\.txt$ robots-play.txt [END]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^llms\.txt$ games/spy/llms.txt [END]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^favicon\.ico$ games/spy/icon-192-v18.png [END]
+  # Spy
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^spy$ https://play.bizdavar.com/spy/ [R=301,L]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^spy/$ games/spy/index.html [END]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^spy/(fa|tr|ru)/?$ games/spy/$1.html [END]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteCond %{DOCUMENT_ROOT}/games/spy/$1 -f
+  RewriteRule ^spy/([^.].*)$ games/spy/$1 [END]
+  # Game pages and their files
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^((?:mafia|mime|quiz|truth)(?:/(?:fa|tr|ru))?|fa|tr|ru)$ https://play.bizdavar.com/$1/ [R=301,L]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteRule ^((?:(?:mafia|mime|quiz|truth)/)?(?:(?:fa|tr|ru)/)?)$ games/play/$1index.html [END]
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteCond %{DOCUMENT_ROOT}/games/play/$1 -f
+  RewriteRule ^([^/.][^/]*\.(?:css|js|webp|jpg|xml))$ games/play/$1 [END]
+  # Nothing else of the main site is available on this host.
+  RewriteCond %{ENV:BD_PLAY} =1
+  RewriteCond %{REQUEST_URI} !^/games/spy/
+  RewriteRule ^ - [R=404,L]
+  <IfModule mod_headers.c>
+    Header always set Cache-Control "max-age=3600" env=BD_PLAY_MOVED
+  </IfModule>
+
   # Repository files that are not part of the site
   RewriteRule ^(\.github|database|promo-video|scripts|docs)(/|$) - [F,L]
   RewriteRule ^(package\.json|README\.md)$ - [F,L]

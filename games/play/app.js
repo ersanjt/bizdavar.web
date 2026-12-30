@@ -15,7 +15,7 @@ function clear(title,detail=""){clearInterval(timer);track.hidden=true;track.cla
 function button(label,fn,secondary=false){const b=el("button",label,secondary?"secondary":"primary");b.type="button";b.onclick=()=>{if(b.disabled)return;fn()};stage.append(b);return b}
 function select(label,min,max,def,step=1){const wrapper=el("label",label),s=el("select");for(let n=min;n<=max;n+=step){const o=el("option",n.toLocaleString(document.documentElement.lang));o.value=n;o.selected=n===def;s.append(o)}wrapper.append(s);stage.append(wrapper);return s}
 function choices(list,fn){const box=el("div",undefined,"choices");for(const [label,value] of list){const b=el("button",label,"secondary");b.type="button";b.onclick=()=>fn(value);box.append(b)}stage.append(box)}
-const player=i=>L("Player ","بازیکن ","Oyuncu ","Игрок ")+(i+1);
+const player=i=>L("Player ","بازیکن ","Oyuncu ","Игрок ")+(i+1).toLocaleString(document.documentElement.lang);
 const team=i=>L("Team ","تیم ","Takım ","Команда ")+(i? "B":"A");
 const start=L("Start game","شروع بازی","Oyuna başla","Начать игру"),next=L("Next","ادامه","İleri","Далее"),skip=L("Skip","رد کردن","Atla","Пропустить");
 function pass(who,fn){clear(L("Pass the phone","گوشی را تحویل بده","Telefonu ver","Передайте телефон"),who);button(L("I’m ready — reveal","آماده‌ام — نمایش بده","Hazırım — göster","Готов — показать"),fn)}
