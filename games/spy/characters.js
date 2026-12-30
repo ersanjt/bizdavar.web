@@ -1,7 +1,7 @@
 /* Bizdavar Play — original character artwork and local cosmetic preferences. */
 (()=>{"use strict";
 const ids=["spy","mafia","mime","quiz","truth"],names=["RAZ","MIDNIGHT","MIME","BRAIN","TRUTH"],lang=document.documentElement.lang,ix=Math.max(0,["en","fa","tr","ru"].indexOf(lang)),L=(...a)=>a[ix];
-const key="bizdavar:character-avatar",asset="/games/spy/characters/";
+const key="bizdavar:character-avatar";
 function chosen(){try{const id=localStorage.getItem(key);if(ids.includes(id))return id}catch{}return "spy"}
 function avatar(id){const v=document.createElement("span");v.className="bp-avatar char-"+(ids.includes(id)?id:"spy");v.setAttribute("aria-hidden","true");return v}
 function outcome(s,g,p){
@@ -26,12 +26,5 @@ function profile(parent,points){
  const levels=[L("Rookie","تازه‌کار","Yeni oyuncu","Новичок"),L("Bronze","برنزی","Bronz","Бронза"),L("Silver","نقره‌ای","Gümüş","Серебро"),L("Gold","طلایی","Altın","Золото")];
  const icon=document.createElement("span");icon.className="bp-medal-icon bp-tier-"+tier;icon.setAttribute("aria-hidden","true");const label=document.createElement("span");label.textContent=L("Personal milestone","نشان پیشرفت شخصی","Kişisel aşama","Личная веха")+" · "+levels[tier];medal.append(icon,label);wrap.append(portrait,title,note,grid,medal);parent.append(wrap);
 }
-function init(){
- if(document.body.dataset.game==="hub"){
-  const section=document.createElement("section");section.className="bp-lineup";const h=document.createElement("h2");h.textContent=L("Meet the characters","با شخصیت‌های بازی آشنا شو","Karakterlerle tanış","Знакомьтесь с героями");
-  const img=document.createElement("img");img.src=asset+"lineup.webp";img.width=1200;img.height=800;img.loading="lazy";img.decoding="async";img.alt=L("RAZ, MIDNIGHT, MIME, BRAIN and TRUTH","راز، نیمه‌شب، پانتومیم، دانا و حقیقت","RAZ, MIDNIGHT, MIME, BRAIN ve TRUTH","RAZ, MIDNIGHT, MIME, BRAIN и TRUTH");section.append(h,img);document.querySelector("main")?.append(section);
- }
-}
 window.BizCharacters=Object.freeze({chosen,avatar,outcome,reaction,profile});
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
