@@ -1,15 +1,23 @@
 Options -Indexes
-<FilesMatch "^(metrics-lib|play-lib|google-lib|social-lib|arena-lib|arena-bank)\.php$">
+<FilesMatch "^(metrics-lib|play-lib|google-lib|origin-lib|social-lib|arena-lib|arena-bank)\.php$">
 Require all denied
 </FilesMatch>
 DirectoryIndex index.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
-RewriteCond %{HTTP_HOST} !^bizdavar\.com$ [NC]
-RewriteRule ^ https://bizdavar.com%{REQUEST_URI} [R=308,L,NE]
-RewriteCond %{HTTPS} !=on
-RewriteRule ^ https://bizdavar.com%{REQUEST_URI} [R=308,L,NE]
-RewriteRule ^(fa|tr|ru)/?$ $1.html [L]
+# Only direct requests to /games/spy/… reach these rules. The pages moved to play.bizdavar.com/spy/;
+# the API files stay reachable on the old host for pages that were already open.
+RewriteCond %{THE_REQUEST} !\s/+games/spy/ [NC]
+RewriteRule ^ - [END]
+# Google returns to the registered bizdavar.com address; continue where the state cookie lives.
+RewriteCond %{HTTP_HOST} !^play\.bizdavar\.com$ [NC]
+RewriteCond %{REQUEST_METHOD} =GET
+RewriteRule ^google-login\.php$ https://play.bizdavar.com/spy/google-login.php [R=302,L,NE]
+RewriteRule ^sw\.js$ sw-retired.js [END]
+RewriteCond %{HTTP_HOST} ^bizdavar\.com$ [NC]
+RewriteRule \.php$ - [END]
+RewriteRule ^(fa|tr|ru)\.html$ https://play.bizdavar.com/spy/$1 [R=301,L,NE,E=BD_PLAY_MOVED:1]
+RewriteRule ^(.*?)(?:index\.html)?$ https://play.bizdavar.com/spy/$1 [R=301,L,NE,E=BD_PLAY_MOVED:1]
 </IfModule>
 <IfModule mod_headers.c>
 Header always set Referrer-Policy "no-referrer"
@@ -17,10 +25,11 @@ Header always set Referrer-Policy "no-referrer"
 Header always set Cache-Control "private, no-store, max-age=0"
 Header always set X-Robots-Tag "noindex, nofollow"
 </FilesMatch>
-<Files "sw.js">
+<FilesMatch "^sw(-retired)?\.js$">
 Header unset Cache-Control
 Header unset Expires
 Header always unset Expires
 Header always set Cache-Control "no-cache, must-revalidate"
-</Files>
+</FilesMatch>
+Header always set Cache-Control "max-age=3600" env=BD_PLAY_MOVED
 </IfModule>

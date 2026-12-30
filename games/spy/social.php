@@ -4,6 +4,7 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: private, no-store, max-age=0');
 header('X-Content-Type-Options: nosniff');header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors','0');
+require_once __DIR__.'/origin-lib.php';
 require_once __DIR__.'/play-lib.php';require_once __DIR__.'/social-lib.php';
 class SocialError extends RuntimeException {public int $status;function __construct(string $m,int $s=400){parent::__construct($m);$this->status=$s;}}
 function deny(string $m,int $s=400): never {throw new SocialError($m,$s);}
@@ -13,7 +14,7 @@ $db=null;$tx=false;
 try{
  if(($_SERVER['HTTPS']??'')!=='on'&&(int)($_SERVER['SERVER_PORT']??0)!==443)deny('origin',403);
  if(($_SERVER['REQUEST_METHOD']??'')!=='POST')deny('method',405);
- if(($_SERVER['HTTP_ORIGIN']??'')!=='https://bizdavar.com')deny('origin',403);
+ if(!play_origin_ok())deny('origin',403);
  if(stripos($_SERVER['CONTENT_TYPE']??'','application/json')!==0)deny('invalid',415);
  if((int)($_SERVER['CONTENT_LENGTH']??0)>4096)deny('invalid',413);
  $raw=file_get_contents('php://input',false,null,0,4097);if(!is_string($raw)||strlen($raw)>4096)deny('invalid',413);

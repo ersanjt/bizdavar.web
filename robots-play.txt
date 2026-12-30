@@ -1,0 +1,5 @@
+# Bizdavar Play — https://play.bizdavar.com
+User-agent: *
+Allow: /
+
+Sitemap: https://play.bizdavar.com/sitemap.xml

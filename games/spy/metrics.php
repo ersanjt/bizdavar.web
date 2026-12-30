@@ -5,11 +5,12 @@ header('Cache-Control: private, no-store, max-age=0');
 header('X-Robots-Tag: noindex, nofollow');
 header('X-Content-Type-Options: nosniff');
 ini_set('display_errors','0');
+require_once __DIR__.'/origin-lib.php';
 require_once __DIR__.'/metrics-lib.php';
 function stop(int $code): void {http_response_code($code);echo '{}';exit;}
 if(($_SERVER['HTTPS']??'')!=='on'&&(int)($_SERVER['SERVER_PORT']??0)!==443)stop(403);
 if(($_SERVER['REQUEST_METHOD']??'')!=='POST')stop(405);
-if(($_SERVER['HTTP_ORIGIN']??'')!=='https://bizdavar.com')stop(403);
+if(!play_origin_ok())stop(403);
 if(stripos($_SERVER['CONTENT_TYPE']??'','application/json')!==0)stop(415);
 if(($_SERVER['HTTP_SEC_GPC']??'')==='1'||($_SERVER['HTTP_DNT']??'')==='1')stop(204);
 try{

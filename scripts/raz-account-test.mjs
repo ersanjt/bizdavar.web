@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {randomBytes} from "node:crypto";
 const base=new URL(process.argv[2]||"http://127.0.0.1:8079/");
-const origin="https://bizdavar.com",token=()=>randomBytes(32).toString("hex");
+const origin="https://play.bizdavar.com",token=()=>randomBytes(32).toString("hex");
 const password="RAZ_test_password_19!",suffix=randomBytes(3).toString("hex");
 async function call(path,body,cookie="",status=200,from=origin){
  const r=await fetch(new URL(path,base),{method:"POST",headers:{"content-type":"application/json",origin:from,...(cookie?{cookie}:{})},body:JSON.stringify(body)});

@@ -1,6 +1,6 @@
 # RĀZ / راز – Bizdavar self-host candidate
 
-Target: https://bizdavar.com/games/spy/ (English), /fa, /tr, /ru.
+Target: https://play.bizdavar.com/spy/ (English), /fa, /tr, /ru.
 Apache/cPanel + PHP 8.1+ with PDO SQLite. No cloud database, no Node process, no API key.
 The game directory is isolated from BizHub CRM. **Do not deploy this candidate before CI, review and PHP/host smoke tests pass.**
 
@@ -17,7 +17,7 @@ The game directory is isolated from BizHub CRM. **Do not deploy this candidate b
 2. Make a backup of existing website/app and ensure the PR is approved and merged through the required Engineering gate.
 3. Run the CLI initializer as the cPanel account: `sudo -u bizdavar -- php /home/bizdavar/repositories/bizdavar.web/scripts/raz-install.php /home/bizdavar/.raz-data`. If sudo isn't available, use the server's documented account-switch mechanism. Check ownership and restrictive modes; do not set 777.
 4. Deploy via the existing approved cPanel routine. Verify /games/spy/, /fa, /tr and /ru, manifest scope, API POST-only/no-cache, no public access to the DB. Do not restart unrelated services solely for this game.
-5. Run `node scripts/raz-smoke.mjs https://bizdavar.com/games/spy/` from a trusted machine (creates one short-lived test room, no real user data). Test three different real phones, language switching, offline reload, installation and reconnect. Load-test on staging before marketing.
+5. Run `node scripts/raz-smoke.mjs https://play.bizdavar.com/spy/` from a trusted machine (creates one short-lived test room, no real user data). Test three different real phones, language switching, offline reload, installation and reconnect. Load-test on staging before marketing.
 6. After validation, use canonical URL, sitemap and Tools page links on Bizdavar; submit sitemap in Search Console. D1 app can remain as fallback until verified.
 
 ## Review fixes (v10)

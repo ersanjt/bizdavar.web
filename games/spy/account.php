@@ -5,6 +5,7 @@ header('Cache-Control: private, no-store, max-age=0');
 header('X-Content-Type-Options: nosniff');
 header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors','0');
+require_once __DIR__.'/origin-lib.php';
 require_once __DIR__.'/play-lib.php';
 require_once __DIR__.'/google-lib.php';
 function send(array $value,int $status=200): never {http_response_code($status);echo json_encode($value,JSON_UNESCAPED_UNICODE|JSON_INVALID_UTF8_SUBSTITUTE|JSON_THROW_ON_ERROR);exit;}
@@ -18,7 +19,7 @@ $db=null;$tx=false;
 try{
  if(($_SERVER['HTTPS']??'')!=='on'&&(int)($_SERVER['SERVER_PORT']??0)!==443)bad('origin',403);
  if(($_SERVER['REQUEST_METHOD']??'')!=='POST'){header('Allow: POST');bad('method',405);}
- if(($_SERVER['HTTP_ORIGIN']??'')!=='https://bizdavar.com')bad('origin',403);
+ if(!play_origin_ok())bad('origin',403);
  if(stripos($_SERVER['CONTENT_TYPE']??'','application/json')!==0)bad('invalid',415);
  if((int)($_SERVER['CONTENT_LENGTH']??0)>4096)bad('invalid',413);
  $raw=file_get_contents('php://input',false,null,0,4097);if($raw===false||strlen($raw)>4096)bad('invalid',413);

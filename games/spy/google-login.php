@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__.'/origin-lib.php';
 require_once __DIR__.'/play-lib.php';
 require_once __DIR__.'/google-lib.php';
 header('Cache-Control: private, no-store, max-age=0');
@@ -7,10 +8,12 @@ header('Referrer-Policy: no-referrer');
 header('X-Robots-Tag: noindex, nofollow');
 ini_set('display_errors','0');
 const GOOGLE_STATE='__Host-BizdavarGoogleState';
+// Registered with Google. bizdavar.com forwards this address to play.bizdavar.com (.htaccess),
+// where the state cookie lives, so the Google Cloud settings do not change.
 const GOOGLE_CALLBACK='https://bizdavar.com/games/spy/google-login.php';
 function google_redirect(string $locale,string $result): never {
     if(!in_array($locale,['en','fa','tr','ru'],true))$locale='en';
-    header('Location: /games/spy/'.($locale==='en'?'':$locale).'?google='.$result.'#profile-open',true,303);exit;
+    header('Location: /spy/'.($locale==='en'?'':$locale).'?google='.$result.'#profile-open',true,303);exit;
 }
 function google_cookie(string $v): void {
     setcookie(GOOGLE_STATE,$v,['expires'=>$v===''?time()-3600:time()+600,'path'=>'/','secure'=>true,'httponly'=>true,'samesite'=>'Lax']);
@@ -25,7 +28,7 @@ try{
     if(!$cfg||!is_string($key)||strlen($key)<32||!extension_loaded('curl'))throw new RuntimeException('disabled');
     $db=new PDO('sqlite:'.$dir.'/rooms.sqlite3',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);$db->exec('PRAGMA busy_timeout=1500');
     if(($_SERVER['REQUEST_METHOD']??'')==='POST'){
-        if(($_SERVER['HTTP_ORIGIN']??'')!=='https://bizdavar.com'||(int)($_SERVER['CONTENT_LENGTH']??0)>2048)throw new RuntimeException('origin');
+        if(!play_origin_ok()||(int)($_SERVER['CONTENT_LENGTH']??0)>2048)throw new RuntimeException('origin');
         $locale=is_string($_POST['locale']??null)&&in_array($_POST['locale'],['en','fa','tr','ru'],true)?$_POST['locale']:'en';
         $mode=($_POST['mode']??'')==='delete'?'delete':'login';
         $current=play_user($db);
