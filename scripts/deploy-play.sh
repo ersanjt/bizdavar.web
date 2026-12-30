@@ -76,14 +76,14 @@ check_page() {
 }
 for lang in '' fa tr ru; do
   check_page "/games/spy/$lang" 'account.js?v=25'
-  check_page "/games/spy/$lang" 'characters.js?v=25'
+  check_page "/games/spy/$lang" 'characters.js?v=26'
 done
 for game in '' mafia/ mime/ quiz/ truth/; do
   for lang in '' fa/ tr/ ru/; do
     if [[ -n "$game" ]]; then check_page "/games/play/$game$lang" 'arena-ui.js?v=25'; else check_page "/games/play/$game$lang" 'social.js?v=25'; fi
   done
 done
-check_page "/games/play/" 'characters.js?v=25'
+check_page "/games/play/" 'characters.js?v=26'
 curl -fsS --max-time 25 -H 'Origin: https://bizdavar.com' -H 'Content-Type: application/json' --data '{"action":"me"}' "https://bizdavar.com/games/spy/account.php?release=$SHA" >"$STAGE/account.json"
 "$PHP" -r '$r=json_decode(file_get_contents($argv[1]),true);if(!is_array($r)||!array_key_exists("user",$r)||$r["user"]!==null)exit(1);echo "ACCOUNT API PASS\n";' "$STAGE/account.json"
 # Add URLs to existing sitemap without replacing unrelated site entries.
@@ -110,6 +110,6 @@ PY
   mv -f "$STAGE/sitemap.xml" "$WEB/sitemap.xml"
 fi
 trap - EXIT
-echo "BIZDAVAR PLAY V25 DEPLOYED: $SHA"
+echo "BIZDAVAR PLAY V26 DEPLOYED: $SHA"
 echo "Private backup: $BACKUP"
 
