@@ -123,7 +123,7 @@
     tagline: 'Motosiklet ekipmanı',
     heroStats: [
       { label: 'Katalogdaki ürün' },
-      { label: 'İran teslim' },
+      { label: 'Uluslararası teslim' },
       { label: 'Motosiklet kategorisi' }
     ],
     trustSignals: [

@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
         slug: 'pages/supplify-trade'
       });
       renderRelatedLinks(window.BIZDAVAR_I18N?.raw('caseStudy.supplifyTrade.related') || [
-        { title: 'Fast Web Studio', url: 'fast', desc: 'Сайт от $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'Сайт от $299' },
         { title: 'Портфолио', url: 'portfolio', desc: 'Проекты Bizdavar' },
         { title: 'Контакты', url: 'contact', desc: 'Бесплатная консультация' }
       ]);

@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
         slug: 'pages/marvispace'
       });
       renderRelatedLinks([
-        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از $299' },
         { title: 'نمونه‌کارها', url: 'portfolio', desc: 'پروژه‌های دیگر' },
         { title: 'تماس', url: 'contact', desc: 'سفارش طراحی سایت' }
       ]);

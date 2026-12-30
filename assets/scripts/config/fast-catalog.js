@@ -15,7 +15,7 @@ window.FAST_CATALOG = {
 
   trustSignals: [
     { icon: 'bolt', label: 'تحویل ۵ روزه', desc: 'جلسه Zoom / Meet یا واتساپ با زمان‌بندی روزانه' },
-    { icon: 'coin', label: 'از $99 / ~€90', desc: 'پلن پایه — فاکتور دلار یا یورو' },
+    { icon: 'coin', label: 'از $299 / ~€280', desc: 'پلن پایه — فاکتور دلار یا یورو' },
     { icon: 'globe', label: 'آمریکا و اروپا', desc: 'سایت انگلیسی، Stripe و همپوشانی CET/EST' },
     { icon: 'whatsapp', label: 'هاست GDPR', desc: 'زیرساخت بین‌المللی از Netinode' }
   ],
@@ -31,7 +31,7 @@ window.FAST_CATALOG = {
     {
       icon: 'globe',
       title: 'سایت شرکتی و لندینگ',
-      desc: 'معرفی برند، خدمات و فرم لید — پلن پایه Fast از $99.',
+      desc: 'معرفی برند، خدمات و فرم لید — پلن پایه Fast از $299.',
       href: '#fast-plans',
       cta: 'مشاهده پلن‌ها'
     },
@@ -71,7 +71,7 @@ window.FAST_CATALOG = {
   guides: [
     {
       title: 'راهنمای کامل Fast Studio',
-      desc: 'پلن $99 تا $299، تحویل ۵ روزه و تفاوت با پروژه اختصاصی.',
+      desc: 'پلن $299 تا $899، تحویل ۵ روزه و تفاوت با پروژه اختصاصی.',
       href: 'pages/articles/fast-studio.html',
       image: 'assets/images/content/home-fast-studio.webp'
     },
@@ -100,8 +100,7 @@ window.FAST_CATALOG = {
       id: 'basic',
       name: 'پلن پایه',
       subtitle: 'استارتاپ‌ها و کسب‌وکارهای تازه‌کار',
-      oldPrice: 199,
-      price: 99,
+      price: 299,
       accent: 'green',
       visual: 'landing',
       featured: false,
@@ -119,8 +118,7 @@ window.FAST_CATALOG = {
       id: 'store',
       name: 'پلن فروشگاهی',
       subtitle: 'فروش آنلاین با چند محصول',
-      oldPrice: 399,
-      price: 199,
+      price: 599,
       accent: 'orange',
       visual: 'store',
       featured: false,
@@ -138,8 +136,7 @@ window.FAST_CATALOG = {
       id: 'pro',
       name: 'پلن حرفه‌ای',
       subtitle: 'برندهایی که می‌خواهند رشد کنند',
-      oldPrice: 599,
-      price: 299,
+      price: 899,
       accent: 'blue',
       visual: 'pro',
       featured: true,

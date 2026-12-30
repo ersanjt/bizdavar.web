@@ -27,7 +27,7 @@
       {
         title: 'طراحی وب و وب‌اپلیکیشن',
         subtitle: 'Website · Web App · Fast Web Studio · USD / EUR',
-        body: 'طراحی و توسعه <strong>سایت شرکتی انگلیسی</strong>، <strong>فروشگاه</strong>، لندینگ کمپین و <strong>وب‌اپلیکیشن</strong> برای مشتری اروپا و آمریکا — فاکتور دلار یا یورو، Stripe/PayPal، هاست بین‌المللی و همپوشانی ساعت با CET و EST. برای تحویل سریع از <a href="fast">Fast Web Studio</a> (از ۹۹ دلار) استفاده کنید؛ پروژه‌های سفارشی از تحلیل تا لانچ. نمونه: <a href="https://arianpumps.com" target="_blank" rel="noopener noreferrer">Arian Pumps</a>.',
+        body: 'طراحی و توسعه <strong>سایت شرکتی انگلیسی</strong>، <strong>فروشگاه</strong>، لندینگ کمپین و <strong>وب‌اپلیکیشن</strong> برای مشتری اروپا و آمریکا — فاکتور دلار یا یورو، Stripe/PayPal، هاست بین‌المللی و همپوشانی ساعت با CET و EST. برای تحویل سریع از <a href="fast">Fast Web Studio</a> (از ۲۹۹ دلار) استفاده کنید؛ پروژه‌های سفارشی از تحلیل تا لانچ. نمونه: <a href="https://nikaesthetic.com" target="_blank" rel="noopener noreferrer">NIK Aesthetic</a>.',
         tags: ['Website', 'Web App', 'Stripe', 'SEO', 'USD/EUR', '5-day'],
         checks: [
           'سایت شرکتی، فروشگاهی و لندینگ انگلیسی برای بازار US/EU',
@@ -115,7 +115,7 @@
       {
         title: 'Web tasarım ve web uygulaması',
         subtitle: 'Kurumsal site · E-ticaret · Web App · Fast Web Studio',
-        body: '<strong>Kurumsal web sitesi</strong>, <strong>e-ticaret sitesi</strong>, kampanya landing sayfası ve özel <strong>web uygulaması</strong> — Türkçe, İngilizce veya çok dilli; mobil uyumlu, hızlı ve SEO uyumlu. Yurt dışı projelerde USD/EUR fatura ve Stripe/PayPal. Hızlı teslim: <a href="fast">Fast Web Studio</a> ($99’dan). Örnek: <a href="https://arianpumps.com" target="_blank" rel="noopener noreferrer">Arian Pumps</a>.',
+        body: '<strong>Kurumsal web sitesi</strong>, <strong>e-ticaret sitesi</strong>, kampanya landing sayfası ve özel <strong>web uygulaması</strong> — Türkçe, İngilizce veya çok dilli; mobil uyumlu, hızlı ve SEO uyumlu. Yurt dışı projelerde USD/EUR fatura ve Stripe/PayPal. Hızlı teslim: <a href="fast">Fast Web Studio</a> (15.000 TL’den). Örnek: <a href="https://nikaesthetic.com" target="_blank" rel="noopener noreferrer">NIK Aesthetic</a>.',
         tags: ['Kurumsal site', 'E-ticaret', 'Web App', 'SEO', 'Mobil uyum', '5 gün'],
         checks: [
           'Kurumsal site, e-ticaret ve landing sayfası',
@@ -203,7 +203,7 @@
       {
         title: 'Web design & web apps',
         subtitle: 'Website · Web App · Fast Web Studio',
-        body: 'Corporate sites, stores, campaign landings and custom <strong>web applications</strong> — responsive multilingual UI (RTL/LTR), foundational SEO, forms and WhatsApp. Fast delivery via <a href="fast">Fast Web Studio</a>, or bespoke builds from discovery to launch. Example: <a href="https://arianpumps.com" target="_blank" rel="noopener noreferrer">Arian Pumps</a>.',
+        body: 'Corporate sites, stores, campaign landings and custom <strong>web applications</strong> — responsive multilingual UI (RTL/LTR), foundational SEO, forms and WhatsApp. Fast delivery via <a href="fast">Fast Web Studio</a>, or bespoke builds from discovery to launch. Example: <a href="https://nikaesthetic.com" target="_blank" rel="noopener noreferrer">NIK Aesthetic</a>.',
         tags: ['Website', 'Web App', 'WooCommerce', 'Landing', 'RTL', 'SEO'],
         checks: [
           'Corporate, store and campaign landing sites',
@@ -277,7 +277,7 @@
   const cards = {
     fa: [
       { title: 'بازاریابی دیجیتال', desc: 'Google Ads، Meta و LinkedIn برای رشد فروش دلاری و یورویی.' },
-      { title: 'وب و وب‌اپلیکیشن', desc: 'سایت انگلیسی برای اروپا و آمریکا. پلن Fast از ۹۹ دلار؛ کار سفارشی جدا استعلام می‌شود.' },
+      { title: 'وب و وب‌اپلیکیشن', desc: 'سایت انگلیسی برای اروپا و آمریکا. پلن Fast از ۲۹۹ دلار؛ کار سفارشی جدا استعلام می‌شود.' },
       { title: 'اپ و سامانه', desc: 'اندروید، iOS و وب‌اپ — App Store / Play و Stripe.' },
       { title: 'مدیریت سرور', desc: 'VPS، امنیت، بکاپ، مانیتورینگ، DNS و مهاجرت.' },
       { title: 'مدیریت SMM', desc: 'محتوا، گرافیک، ریلز، تبلیغات و گزارش رشد.' },
@@ -285,7 +285,7 @@
     ],
     tr: [
       { title: 'Dijital pazarlama ve SEO', desc: 'SEO, Google Ads, Meta ve LinkedIn reklamlarıyla satış büyümesi.' },
-      { title: 'Web tasarım', desc: 'Kurumsal site, e-ticaret ve web app — $99’dan, mobil uyumlu ve SEO uyumlu.' },
+      { title: 'Web tasarım', desc: 'Kurumsal site, e-ticaret ve web app — 15.000 TL’den, mobil uyumlu ve SEO uyumlu.' },
       { title: 'Mobil uygulama', desc: 'Android, iOS ve web app — App Store / Google Play yayını.' },
       { title: 'Sunucu yönetimi', desc: 'VPS, güvenlik, yedek, monitoring, DNS ve migrasyon.' },
       { title: 'Sosyal medya yönetimi', desc: 'İçerik, grafik, reels, reklam ve büyüme raporu.' },
@@ -293,7 +293,7 @@
     ],
     en: [
       { title: 'Digital marketing', desc: 'Google Ads, Meta and LinkedIn that grow USD/EUR revenue.' },
-      { title: 'Web & web apps', desc: 'English sites for US and EU. Fast plans from $99; custom work is quoted separately.' },
+      { title: 'Web & web apps', desc: 'English sites for US and EU. Fast plans from $299; custom work is quoted separately.' },
       { title: 'Apps & systems', desc: 'Android, iOS and web apps — App Store / Play and Stripe.' },
       { title: 'Server management', desc: 'VPS, security, backups, monitoring, DNS and migration.' },
       { title: 'SMM management', desc: 'Content, design, reels, ads and growth reporting.' },
@@ -366,7 +366,7 @@
       faq: [
         {
           q: 'İstanbul’da web sitesi tasarımı yapıyor musunuz?',
-          a: 'Evet. İstanbul ekibi Türkçe kurumsal site, e-ticaret ve landing tasarlar. Hazır paket 5 günde $99’dan başlar. Özel proje teklifi WhatsApp +90 501 067 6486 veya info@bizdavar.com üzerinden istenir.'
+          a: 'Evet. İstanbul ekibi Türkçe kurumsal site, e-ticaret ve landing tasarlar. Hazır paket 5 günde 15.000 TL’den başlar. Özel proje teklifi WhatsApp +90 501 067 6486 veya info@bizdavar.com üzerinden istenir.'
         },
         {
           q: 'İstanbul’da dijital pazarlama ve içerik üretimi yapıyor musunuz?',
@@ -458,7 +458,7 @@
         { title: 'Web App', desc: 'پنل و SaaS' },
         { title: 'Landing', desc: 'لندینگ کمپین US/EU' },
         { title: 'USD / EUR', desc: 'فاکتور به ارز شما' },
-        { title: 'Fast', desc: 'از $99 / ~€90' }
+        { title: 'Fast', desc: 'از $299 / ~€280' }
       ],
       faqEyebrow: 'طراحی وب',
       faqTitle: 'سوالات پرتکرار طراحی وب',
@@ -469,7 +469,7 @@
         },
         {
           q: 'تفاوت Fast Web Studio با پروژه سفارشی چیست؟',
-          a: 'Fast Studio برای سایت شرکتی/لندینگ انگلیسی با پلن ثابت و تحویل ۵روزه است (از $99 / حدود €90). پروژه سفارشی برای وب‌اپ، پنل، فروشگاه Stripe یا نیازمندی‌های خاص از تحلیل تا لانچ تعریف می‌شود.'
+          a: 'Fast Studio برای سایت شرکتی/لندینگ انگلیسی با پلن ثابت و تحویل ۵روزه است (از $299 / حدود €280). پروژه سفارشی برای وب‌اپ، پنل، فروشگاه Stripe یا نیازمندی‌های خاص از تحلیل تا لانچ تعریف می‌شود.'
         },
         {
           q: 'Stripe و PayPal هم وصل می‌کنید؟',
@@ -498,14 +498,14 @@
         { title: 'Web App', desc: 'Yönetim paneli ve SaaS' },
         { title: 'Landing', desc: 'Kampanya ve reklam sayfası' },
         { title: 'SEO', desc: 'Hızlı, SEO uyumlu altyapı' },
-        { title: 'Fast', desc: '5 günde site, $99’dan' }
+        { title: 'Fast', desc: '5 günde site, 15.000 TL’den' }
       ],
       faqEyebrow: 'Web tasarım',
       faqTitle: 'Web tasarım SSS',
       faq: [
         {
           q: 'İstanbul’da kurumsal web sitesi ve e-ticaret sitesi yapıyor musunuz?',
-          a: 'Evet. Türkçe ve çok dilli kurumsal site, e-ticaret ve landing sayfası tasarlıyoruz — mobil uyumlu, hızlı ve SEO uyumlu. Hazır paketler 5 günde $99’dan başlar; özel projeler için ücretsiz teklif veriyoruz.'
+          a: 'Evet. Türkçe ve çok dilli kurumsal site, e-ticaret ve landing sayfası tasarlıyoruz — mobil uyumlu, hızlı ve SEO uyumlu. Hazır paketler 5 günde 15.000 TL’den başlar; özel projeler için ücretsiz teklif veriyoruz.'
         },
         {
           q: 'Avrupa ve ABD şirketleri için site yapıyor musunuz?',
@@ -513,7 +513,7 @@
         },
         {
           q: 'Fast Web Studio ile özel proje farkı nedir?',
-          a: 'Fast Studio sabit fiyatlı 5 günlük kurumsal/landing teslimidir ($99 / ~€90’dan). Özel proje web app, panel veya Stripe mağazası içindir.'
+          a: 'Fast Studio sabit fiyatlı 5 günlük kurumsal/landing teslimidir (15.000 TL’den). Özel proje web app, panel veya Stripe mağazası içindir.'
         },
         {
           q: 'Stripe ve PayPal var mı?',
@@ -542,7 +542,7 @@
         { title: 'Web App', desc: 'Panels & SaaS UI' },
         { title: 'Landing', desc: 'US/EU campaign landings' },
         { title: 'USD / EUR', desc: 'Invoice in your currency' },
-        { title: 'Fast', desc: 'From $99 / ~€90' }
+        { title: 'Fast', desc: 'From $299 / ~€280' }
       ],
       faqEyebrow: 'Web design',
       faqTitle: 'Web design FAQ',
@@ -553,7 +553,7 @@
         },
         {
           q: 'What’s the difference between Fast Web Studio and a custom project?',
-          a: 'Fast Studio is packaged 5-day corporate/landing delivery (from $99 / about €90). Custom projects cover web apps, admin panels or Stripe stores from discovery to launch.'
+          a: 'Fast Studio is packaged 5-day corporate/landing delivery (from $299 / about €280). Custom projects cover web apps, admin panels or Stripe stores from discovery to launch.'
         },
         {
           q: 'Do you integrate Stripe and PayPal?',
@@ -1055,10 +1055,10 @@
       desc: 'برای استارتاپ‌ها، SMB و آژانس‌های اروپا و آمریکا سایت انگلیسی، وب‌اپ و کمپین می‌سازیم — فاکتور USD یا EUR، همپوشانی ساعت با CET و EST، و تحویل با Zoom / Meet.',
       nav: 'اروپا و آمریکا',
       ctaPrimary: 'درخواست پیشنهاد وب (USD / EUR)',
-      ctaSecondary: 'سایت ۵روزه از $۹۹',
+      ctaSecondary: 'سایت ۵روزه از $۲۹۹',
       note: 'مشاوره اول رایگان است. محدوده، زمان و ارز فاکتور را قبل از شروع مکتوب می‌کنیم.',
       points: [
-        { title: 'فاکتور دلار یا یورو', desc: 'قرارداد و پیش‌فاکتور به USD یا EUR. نرخ تقریبی €۹۰ برای پلن ۹۹ دلاری را شفاف می‌گوییم.' },
+        { title: 'فاکتور دلار یا یورو', desc: 'قرارداد و پیش‌فاکتور به USD یا EUR. نرخ تقریبی €۲۸۰ برای پلن ۲۹۹ دلاری را شفاف می‌گوییم.' },
         { title: 'همپوشانی CET و EST', desc: 'بازار اروپا صبح‌ها و آمریکا بعدازظهر؛ جلسه Zoom / Google Meet در ساعت کاری شما.' },
         { title: 'انگلیسی‌اول و GDPR', desc: 'سایت LTR انگلیسی، سئو پایه و هاست بین‌المللی سازگار با حریم اروپا از طریق Netinode.' },
         { title: 'Stripe، PayPal و حواله', desc: 'درگاه بین‌المللی روی فروشگاه و وب‌اپ؛ پرداخت پروژه با کارت، PayPal یا انتقال بانکی.' },
@@ -1066,7 +1066,7 @@
         { title: 'سرریز آژانس', desc: 'آژانس‌های US/EU که ظرفیت طراحی وب ندارند می‌توانند پروژه را با برند خود یا بیزدوار بسپارند.' }
       ],
       offers: [
-        { name: 'Fast Web Studio', price: 'از $99 / ~€90', desc: 'سایت شرکتی یا لندینگ انگلیسی در ۵ روز کاری — پلن‌های $99 / $199 / $299.', href: 'fast', cta: 'مشاهده پلن‌ها' },
+        { name: 'Fast Web Studio', price: 'از $299 / ~€280', desc: 'سایت شرکتی یا لندینگ انگلیسی در ۵ روز کاری — پلن‌های $299 / $599 / $899.', href: 'fast', cta: 'مشاهده پلن‌ها' },
         { name: 'سایت سفارشی US / EU', price: 'پیشنهاد USD / EUR', desc: 'وب‌اپ، فروشگاه Stripe، چندزبانه یا برند پیچیده — از تحلیل تا لانچ.', href: 'contact?service=web-design', cta: 'درخواست پیشنهاد' },
         { name: 'اپ و بازاریابی', price: 'پروژه یا ماهانه', desc: 'اندروید / iOS / App Store و کمپین Google Ads، Meta و LinkedIn با بودجه دلاری یا یورویی.', href: 'contact?service=software-apps', cta: 'شروع پروژه' }
       ]
@@ -1077,10 +1077,10 @@
       desc: 'Avrupa ve ABD’deki startup, KOBİ ve ajanslar için İngilizce site, web app ve kampanya — USD veya EUR fatura, CET ve EST örtüşmesi, Zoom / Meet teslimatı.',
       nav: 'Avrupa ve ABD',
       ctaPrimary: 'Web teklifi iste (USD / EUR)',
-      ctaSecondary: '5 günde site $99’dan',
+      ctaSecondary: '5 günde site 15.000 TL’den',
       note: 'İlk danışmanlık ücretsizdir. Kapsam, süre ve fatura para birimini başlamadan yazılı netleştiririz.',
       points: [
-        { title: 'USD veya EUR fatura', desc: 'Sözleşme ve proforma dolar veya euro. $99 plan için yaklaşık €90’ı şeffaf paylaşırız.' },
+        { title: 'USD veya EUR fatura', desc: 'Sözleşme ve proforma dolar veya euro. Kur ve vergi teklifte yazılır.' },
         { title: 'CET ve EST örtüşmesi', desc: 'Avrupa sabahları, ABD öğleden sonra; Zoom / Google Meet sizin iş saatlerinizde.' },
         { title: 'İngilizce önce + GDPR', desc: 'LTR İngilizce site, temel SEO ve Netinode üzerinden Avrupa’ya uygun hosting.' },
         { title: 'Stripe, PayPal ve havale', desc: 'Mağaza ve web app’te uluslararası ödeme; proje ödemesi kart, PayPal veya banka transferi.' },
@@ -1088,7 +1088,7 @@
         { title: 'Ajans taşması', desc: 'Kapasitesi yetmeyen ABD/AB ajansları web işini kendi markaları veya Bizdavar adı altında devredebilir.' }
       ],
       offers: [
-        { name: 'Fast Web Studio', price: '$99 / ~€90’dan', desc: 'İngilizce kurumsal veya landing — 5 iş günü. Planlar $99 / $199 / $299.', href: 'fast', cta: 'Planları gör' },
+        { name: 'Fast Web Studio', price: '15.000 TL’den', desc: 'İngilizce kurumsal veya landing — 5 iş günü. Planlar 15.000 TL / 30.000 TL / 45.000 TL.', href: 'fast', cta: 'Planları gör' },
         { name: 'Özel US / EU sitesi', price: 'USD / EUR teklif', desc: 'Web app, Stripe mağaza, çok dilli veya karmaşık marka — keşiften yayına.', href: 'contact?service=web-design', cta: 'Teklif iste' },
         { name: 'Uygulama ve pazarlama', price: 'Proje veya aylık', desc: 'Android / iOS / App Store ve Google Ads, Meta, LinkedIn — bütçe dolar veya euro.', href: 'contact?service=software-apps', cta: 'Projeyi başlat' }
       ]
@@ -1099,10 +1099,10 @@
       desc: 'We build English sites, web apps and campaigns for US and EU startups, SMBs and agencies — invoiced in USD or EUR, overlap hours with CET and EST, delivery over Zoom / Meet.',
       nav: 'US & EU',
       ctaPrimary: 'Request a website quote (USD / EUR)',
-      ctaSecondary: '5-day site from $99',
+      ctaSecondary: '5-day site from $299',
       note: 'The first consult is free. Scope, timeline and invoice currency are confirmed in writing before we start.',
       points: [
-        { title: 'Invoices in USD or EUR', desc: 'Contracts and proformas in dollars or euros. We state the approx. €90 equivalent of the $99 plan up front.' },
+        { title: 'Invoices in USD or EUR', desc: 'Contracts and proformas in dollars or euros. We state the approx. €280 equivalent of the $299 plan up front.' },
         { title: 'CET and EST overlap', desc: 'Morning slots for Europe, afternoon for the US East Coast — Zoom / Google Meet in your business hours.' },
         { title: 'English-first and GDPR-aware', desc: 'LTR English sites, technical SEO and EU-friendly hosting via Netinode.' },
         { title: 'Stripe, PayPal and bank transfer', desc: 'International checkout on stores and web apps; project fees by card, PayPal or wire.' },
@@ -1110,7 +1110,7 @@
         { title: 'Agency overflow', desc: 'US/EU agencies short on web capacity can white-label or co-brand the build with Bizdavar.' }
       ],
       offers: [
-        { name: 'Fast Web Studio', price: 'From $99 / ~€90', desc: 'English company or landing site in 5 business days — $99 / $199 / $299 plans.', href: 'fast', cta: 'View plans' },
+        { name: 'Fast Web Studio', price: 'From $299 / ~€280', desc: 'English company or landing site in 5 business days — $299 / $599 / $899 plans.', href: 'fast', cta: 'View plans' },
         { name: 'Custom US / EU website', price: 'USD / EUR quote', desc: 'Web apps, Stripe stores, multilingual or complex brands — discovery through launch.', href: 'contact?service=web-design', cta: 'Request a quote' },
         { name: 'Apps & marketing', price: 'Project or monthly', desc: 'Android / iOS / App Store plus Google Ads, Meta and LinkedIn with USD or EUR budgets.', href: 'contact?service=software-apps', cta: 'Start a project' }
       ]
@@ -1121,10 +1121,10 @@
       desc: 'Для стартапов, SMB и агентств в Европе и США делаем английские сайты, web app и кампании — счёт в USD или EUR, пересечение часов с CET и EST, сдача через Zoom / Meet.',
       nav: 'Европа и США',
       ctaPrimary: 'Запросить предложение по сайту (USD / EUR)',
-      ctaSecondary: 'Сайт за 5 дней от $99',
+      ctaSecondary: 'Сайт за 5 дней от $299',
       note: 'Первая консультация бесплатна. Объём, сроки и валюту счёта фиксируем письменно до старта.',
       points: [
-        { title: 'Счёт в долларах или евро', desc: 'Договор и проформа в USD или EUR. Эквивалент ~€90 для тарифа $99 называем сразу.' },
+        { title: 'Счёт в долларах или евро', desc: 'Договор и проформа в USD или EUR. Эквивалент ~€280 для тарифа $299 называем сразу.' },
         { title: 'Пересечение CET и EST', desc: 'Утро для Европы, день для востока США — Zoom / Google Meet в ваши рабочие часы.' },
         { title: 'English-first и GDPR', desc: 'Английский LTR-сайт, техническое SEO и хостинг, удобный для ЕС, через Netinode.' },
         { title: 'Stripe, PayPal и перевод', desc: 'Международная оплата в магазине и web app; гонорар проекта картой, PayPal или SWIFT.' },
@@ -1132,7 +1132,7 @@
         { title: 'Overflow для агентств', desc: 'Агентства US/EU без свободной ёмкости могут отдать веб white-label или под брендом Bizdavar.' }
       ],
       offers: [
-        { name: 'Fast Web Studio', price: 'от $99 / ~€90', desc: 'Английский корпоративный или лендинг за 5 рабочих дней — тарифы $99 / $199 / $299.', href: 'fast', cta: 'Смотреть тарифы' },
+        { name: 'Fast Web Studio', price: 'от $299 / ~€280', desc: 'Английский корпоративный или лендинг за 5 рабочих дней — тарифы $299 / $599 / $899.', href: 'fast', cta: 'Смотреть тарифы' },
         { name: 'Индивидуальный сайт US / EU', price: 'оценка USD / EUR', desc: 'Web app, магазин Stripe, мультиязычность или сложный бренд — от анализа до запуска.', href: 'contact?service=web-design', cta: 'Запросить оценку' },
         { name: 'Приложения и маркетинг', price: 'проект или помесячно', desc: 'Android / iOS / App Store плюс Google Ads, Meta и LinkedIn с бюджетом в USD или EUR.', href: 'contact?service=software-apps', cta: 'Начать проект' }
       ]
@@ -1143,10 +1143,10 @@
       desc: 'للشركات الناشئة وSMB والوكالات في أوروبا وأمريكا نبني مواقع إنجليزية وweb app وحملات — فاتورة USD أو EUR، تداخل ساعات مع CET وEST، والتسليم عبر Zoom / Meet.',
       nav: 'أوروبا وأمريكا',
       ctaPrimary: 'اطلب عرض تصميم موقع (USD / EUR)',
-      ctaSecondary: 'موقع خلال ٥ أيام من ٩٩$',
+      ctaSecondary: 'موقع خلال ٥ أيام من ٢٩٩$',
       note: 'الاستشارة الأولى مجانية. نثبت النطاق والمدة وعملة الفاتورة كتابةً قبل البدء.',
       points: [
-        { title: 'فاتورة بالدولار أو اليورو', desc: 'عقد وفاتورة مبدئية بـ USD أو EUR. نعادل باقة ٩٩$ بنحو ٩٠€ منذ البداية.' },
+        { title: 'فاتورة بالدولار أو اليورو', desc: 'عقد وفاتورة مبدئية بـ USD أو EUR. نعادل باقة ٢٩٩$ بنحو ٢٨٠€ منذ البداية.' },
         { title: 'تداخل CET وEST', desc: 'صباحاً لأوروبا وبعد الظهر للساحل الشرقي الأمريكي — Zoom / Google Meet في ساعات عملك.' },
         { title: 'إنجليزي أولاً وGDPR', desc: 'موقع LTR بالإنجليزية وSEO تقني واستضافة مناسبة لأوروبا عبر Netinode.' },
         { title: 'Stripe وPayPal والتحويل', desc: 'دفع دولي في المتجر والويب آب؛ أتعاب المشروع ببطاقة أو PayPal أو حوالة.' },
@@ -1154,7 +1154,7 @@
         { title: 'فائض الوكالات', desc: 'وكالات أمريكا/أوروبا بلا سعة ويب يمكنها تسليم المشروع بعلامتها أو مع Bizdavar.' }
       ],
       offers: [
-        { name: 'Fast Web Studio', price: 'من $99 / ~€90', desc: 'موقع شركة أو لاندينغ بالإنجليزية خلال ٥ أيام عمل — باقات $99 / $199 / $299.', href: 'fast', cta: 'عرض الباقات' },
+        { name: 'Fast Web Studio', price: 'من $299 / ~€280', desc: 'موقع شركة أو لاندينغ بالإنجليزية خلال ٥ أيام عمل — باقات $299 / $599 / $899.', href: 'fast', cta: 'عرض الباقات' },
         { name: 'موقع مخصص US / EU', price: 'عرض USD / EUR', desc: 'ويب آب ومتجر Stripe ومتعدد اللغات أو علامة معقدة — من التحليل حتى الإطلاق.', href: 'contact?service=web-design', cta: 'اطلب عرضاً' },
         { name: 'تطبيقات وتسويق', price: 'مشروع أو شهري', desc: 'Android / iOS / App Store مع Google Ads وMeta وLinkedIn بميزانية دولار أو يورو.', href: 'contact?service=software-apps', cta: 'ابدأ المشروع' }
       ]
@@ -1166,9 +1166,9 @@
       hero: {
         tag: 'خدمات ما',
         title: 'خدمات دیجیتال و فنی برای کسب‌وکار ایران',
-        desc: 'سایت، بازاریابی و نرم‌افزار — به‌همراه خدمات فنی تبریز. اگر بازار آمریکا و اروپا دارید، فاکتور دلار یا یورو هم می‌دهیم. پلن سریع از <a href="fast">۹۹ دلار</a>. محصولات در <a href="products">صفحه محصولات</a>.',
+        desc: 'سایت، بازاریابی و نرم‌افزار — به‌همراه خدمات فنی تبریز. اگر بازار آمریکا و اروپا دارید، فاکتور دلار یا یورو هم می‌دهیم. پلن سریع از <a href="fast">۲۹۹ دلار</a>. محصولات در <a href="products">صفحه محصولات</a>.',
         ctaPrimary: 'درخواست مشاوره',
-        ctaWeb: 'پلن‌های سایت از ۹۹ دلار',
+        ctaWeb: 'پلن‌های سایت از ۲۹۹ دلار',
         ctaField: 'واتساپ خدمات فنی'
       },
       paths: {
@@ -1216,7 +1216,7 @@
         btnSecondary: 'مشاهده نمونه‌کارها'
       },
       relatedLinks: [
-        { title: 'Fast Web Studio', url: 'fast', desc: 'سایت انگلیسی از $99 / ~€90' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'سایت انگلیسی از $299 / ~€280' },
         { title: 'مقاله طراحی US/EU', url: 'articles/website-design-us-eu', desc: 'فاکتور دلار یا یورو' },
         { title: 'مقاله Ads آمریکا و اروپا', url: 'articles/digital-marketing-us-eu', desc: 'Google، Meta، LinkedIn' },
         { title: 'تماس — پیشنهاد وب', url: 'contact?service=web-design', desc: 'فاکتور USD یا EUR' }
@@ -1227,9 +1227,9 @@
       hero: {
         tag: 'Hizmetlerimiz',
         title: 'İstanbul’dan web tasarım, SEO ve dijital pazarlama hizmetleri',
-        desc: 'İstanbul’daki işletmeler için <strong>Türkçe web sitesi</strong>, <strong>içerik üretimi</strong>, <strong>dijital pazarlama</strong> ve işletmeye bağlı <strong>yapay zeka destekli sistem</strong>. Ayrıca SEO, Google Ads ve sosyal medya. Hazır site: <a href="fast">$99’dan</a>. Teklif: WhatsApp +90 501 067 6486.',
+        desc: 'İstanbul’daki işletmeler için <strong>Türkçe web sitesi</strong>, <strong>içerik üretimi</strong>, <strong>dijital pazarlama</strong> ve işletmeye bağlı <strong>yapay zeka destekli sistem</strong>. Ayrıca SEO, Google Ads ve sosyal medya. Hazır site: <a href="fast">15.000 TL’den</a>. Teklif: WhatsApp +90 501 067 6486.',
         ctaPrimary: 'Danışmanlık iste',
-        ctaWeb: '$99’dan web sitesi',
+        ctaWeb: '15.000 TL’den web sitesi',
         ctaField: 'Teknik WhatsApp'
       },
       paths: {
@@ -1278,7 +1278,7 @@
         btnSecondary: 'Portfolyoyu gör'
       },
       relatedLinks: [
-        { title: 'Fast Web Studio', url: 'fast', desc: '5 günde web sitesi, $99’dan' },
+        { title: 'Fast Web Studio', url: 'fast', desc: '5 günde web sitesi, 15.000 TL’den' },
         { title: 'Dijital pazarlama nedir?', url: 'articles/what-is-digital-marketing', desc: 'SEO, Google Ads ve sosyal medya' },
         { title: 'Sosyal medya yönetimi', url: 'articles/social-media-management', desc: 'İçerik, reklam ve büyüme raporu' },
         { title: 'Türkiye ve İran için çok dilli web', url: 'articles/multilingual-web-iran-turkey', desc: 'TR / FA / EN site yapısı' },
@@ -1290,9 +1290,9 @@
       hero: {
         tag: 'Our services',
         title: 'Web design & digital services for US and EU clients',
-        desc: 'English websites, web apps and growth campaigns invoiced in <strong>USD or EUR</strong> — plus apps, servers, SMM and field installs in Tabriz. Fast sites from <a href="fast">$99 / ~€90</a>. Products live on the <a href="products">products page</a>.',
+        desc: 'English websites, web apps and growth campaigns invoiced in <strong>USD or EUR</strong> — plus apps, servers, SMM and field installs in Tabriz. Fast sites from <a href="fast">$299 / ~€280</a>. Products live on the <a href="products">products page</a>.',
         ctaPrimary: 'Request a consultation',
-        ctaWeb: '5-day sites from $99',
+        ctaWeb: '5-day sites from $299',
         ctaField: 'Technical WhatsApp'
       },
       paths: {
@@ -1341,7 +1341,7 @@
         btnSecondary: 'View portfolio'
       },
       relatedLinks: [
-        { title: 'Fast Web Studio', url: 'fast', desc: 'English sites from $99 / ~€90' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'English sites from $299 / ~€280' },
         { title: 'US/EU website article', url: 'articles/website-design-us-eu', desc: 'Invoice in USD or EUR' },
         { title: 'US/EU ads article', url: 'articles/digital-marketing-us-eu', desc: 'Google, Meta, LinkedIn' },
         { title: 'Contact — website quote', url: 'contact?service=web-design', desc: 'Invoice in USD or EUR' }
@@ -1411,17 +1411,17 @@
     ru: {
       tag: 'Наши услуги',
       title: 'Цифровые и технические услуги на русском',
-      desc: 'Сайты, маркетинг и FXGuard — плюс поставки VEGA и Prosense. Счёт в USD или EUR, консультация на русском. Быстрые сайты от <a href="fast">$99</a>. Продукты — на <a href="products">странице продуктов</a>.',
+      desc: 'Сайты, маркетинг и FXGuard — плюс поставки VEGA и Prosense. Счёт в USD или EUR, консультация на русском. Быстрые сайты от <a href="fast">$299</a>. Продукты — на <a href="products">странице продуктов</a>.',
       ctaPrimary: 'Получить консультацию',
-      ctaWeb: 'Сайт за 5 дней от $99',
+      ctaWeb: 'Сайт за 5 дней от $299',
       ctaField: 'Технический WhatsApp'
     },
     ar: {
       tag: 'خدماتنا',
       title: 'خدمات رقمية وفنية بالعربية',
-      desc: 'مواقع وتسويق وFXGuard — مع توريد VEGA وProsense. فاتورة بالدولار أو اليورو واستشارة عربية. مواقع سريعة من <a href="fast">٩٩$</a>. المنتجات في <a href="products">صفحة المنتجات</a>.',
+      desc: 'مواقع وتسويق وFXGuard — مع توريد VEGA وProsense. فاتورة بالدولار أو اليورو واستشارة عربية. مواقع سريعة من <a href="fast">٢٩٩$</a>. المنتجات في <a href="products">صفحة المنتجات</a>.',
       ctaPrimary: 'اطلب استشارة',
-      ctaWeb: 'موقع خلال ٥ أيام من ٩٩$',
+      ctaWeb: 'موقع خلال ٥ أيام من ٢٩٩$',
       ctaField: 'واتساب فني'
     }
   };

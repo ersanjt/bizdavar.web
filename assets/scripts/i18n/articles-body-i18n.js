@@ -55,23 +55,23 @@
 
     'fast-studio':
       '<img src="/assets/images/content/fast-hero.svg?v=20260901d" alt="Fast Web Studio — desktop and mobile mockup" class="article__img" loading="lazy" width="960" height="640">' +
-      '<p><a href="/en/pages/fast">Fast Web Studio</a> is Bizdavar\'s product for delivering corporate or store websites with <strong>fixed pricing</strong> and <strong>daily milestones</strong> — from $99 to $299. The goal: go live this week, not after months of vague negotiation.</p>' +
+      '<p><a href="/en/pages/fast">Fast Web Studio</a> is Bizdavar\'s product for delivering corporate or store websites with <strong>fixed pricing</strong> and <strong>daily milestones</strong> — from $299 to $899. The goal: go live this week, not after months of vague negotiation.</p>' +
       '<h2>Why Fast matters for business</h2>' +
       '<p>Many teams get stuck between "cheap low-quality sites" and "multi-month custom projects." Fast sits in the middle: professional RTL design, WhatsApp and lead forms, and a clear 5-day path — with upgrades to stores, multilingual sites or even <a href="/en/pages/custom-web-app">custom web and apps</a>.</p>' +
-      '<h2>1. Starter plan ($99)</h2>' +
+      '<h2>1. Starter plan (15.000 TL)</h2>' +
       '<ul>' +
       '<li>Single-page / company intro site</li>' +
       '<li>Mobile responsive, contact form, WhatsApp button</li>' +
       '<li>Social links and management training</li>' +
       '</ul>' +
       '<p>Ideal for startups and businesses that need a quick online presence.</p>' +
-      '<h2>2. Store plan ($199)</h2>' +
+      '<h2>2. Store plan (30.000 TL)</h2>' +
       '<ul>' +
       '<li>All starter features + WooCommerce</li>' +
       '<li>Initial products, categories and cart</li>' +
       '<li>Basic product-page SEO and store management training</li>' +
       '</ul>' +
-      '<h2>3. Pro plan ($299)</h2>' +
+      '<h2>3. Pro plan (45.000 TL)</h2>' +
       '<ul>' +
       '<li>More custom UI, up to 15 pages + blog</li>' +
       '<li>Payment gateway, chat/WhatsApp widget, analytics</li>' +
@@ -154,7 +154,7 @@
       '<ul>' +
       '<li>Your main goal is brand intro, WhatsApp leads or selling a few products</li>' +
       '<li>You want to go live in under a week</li>' +
-      '<li>You want fixed pricing and clear plans ($99 / $199 / $299)</li>' +
+      '<li>You want fixed pricing and clear plans ($299 / $599 / $899)</li>' +
       '</ul>' +
       '<p>Plan details: <a href="/en/pages/articles/fast-studio">Fast Studio guide</a>.</p>' +
       '<h2>Custom project is needed if…</h2>' +
@@ -230,23 +230,23 @@
 
     'fast-studio':
       '<img src="/assets/images/content/fast-hero.svg?v=20260901d" alt="Fast Web Studio — masaüstü ve mobil mockup" class="article__img" loading="lazy" width="960" height="640">' +
-      '<p><a href="/tr/pages/fast">Fast Web Studio</a>, kurumsal veya mağaza sitelerini <strong>sabit fiyat</strong> ve <strong>günlük kilometre taşları</strong> ile teslim etmek için Bizdavar\'ın ürünüdür — $99\'dan $299\'a. Amaç: aylarca belirsiz pazarlık değil, bu hafta yayına çıkmak.</p>' +
+      '<p><a href="/tr/pages/fast">Fast Web Studio</a>, kurumsal veya mağaza sitelerini <strong>sabit fiyat</strong> ve <strong>günlük kilometre taşları</strong> ile teslim etmek için Bizdavar\'ın ürünüdür — 15.000 TL\'den 45.000 TL\'ye. Amaç: aylarca belirsiz pazarlık değil, bu hafta yayına çıkmak.</p>' +
       '<h2>Fast işletme için neden önemli?</h2>' +
       '<p>Pek çok ekip "ucuz düşük kaliteli site" ile "aylar süren özel proje" arasında kalır. Fast ikisinin ortasında: profesyonel RTL tasarım, WhatsApp ve lead formları, net 5 günlük yol — mağaza, çok dilli veya <a href="/tr/pages/custom-web-app">özel web ve uygulama</a> yükseltmeleriyle.</p>' +
-      '<h2>1. Başlangıç planı ($99)</h2>' +
+      '<h2>1. Başlangıç planı (15.000 TL)</h2>' +
       '<ul>' +
       '<li>Tek sayfa / şirket tanıtım sitesi</li>' +
       '<li>Mobil uyumlu, iletişim formu, WhatsApp butonu</li>' +
       '<li>Sosyal bağlantılar ve yönetim eğitimi</li>' +
       '</ul>' +
       '<p>Hızlı çevrimiçi varlık gereken startup ve işletmeler için ideal.</p>' +
-      '<h2>2. Mağaza planı ($199)</h2>' +
+      '<h2>2. Mağaza planı (30.000 TL)</h2>' +
       '<ul>' +
       '<li>Tüm başlangıç özellikleri + WooCommerce</li>' +
       '<li>İlk ürünler, kategoriler ve sepet</li>' +
       '<li>Temel ürün sayfası SEO ve mağaza yönetim eğitimi</li>' +
       '</ul>' +
-      '<h2>3. Pro plan ($299)</h2>' +
+      '<h2>3. Pro plan (45.000 TL)</h2>' +
       '<ul>' +
       '<li>Daha özel UI, 15 sayfaya kadar + blog</li>' +
       '<li>Ödeme geçidi, sohbet/WhatsApp widget, analitik</li>' +
@@ -329,7 +329,7 @@
       '<ul>' +
       '<li>Ana hedef marka tanıtımı, WhatsApp lead veya birkaç ürün satışıysa</li>' +
       '<li>Bir haftadan kısa sürede yayına çıkmak istiyorsanız</li>' +
-      '<li>Sabit fiyat ve net plan istiyorsanız ($99 / $199 / $299)</li>' +
+      '<li>Sabit fiyat ve net plan istiyorsanız (15.000 TL / 30.000 TL / 45.000 TL)</li>' +
       '</ul>' +
       '<p>Plan detayları: <a href="/tr/pages/articles/fast-studio">Fast Studio rehberi</a>.</p>' +
       '<h2>Özel proje gerekli ise…</h2>' +

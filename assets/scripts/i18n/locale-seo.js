@@ -43,7 +43,7 @@
       },
       fast: {
         seoTitle: 'Fast Web Studio | طراحی سایت حرفه‌ای در ۵ روز — بیزدوار',
-        seoDescription: 'Fast Web Studio بیزدوار — طراحی سایت حرفه‌ای در ۵ روز. از $99. مسیر روزانه، RTL، واتساپ، WooCommerce. وب و اپ اختصاصی هم در اکوسیستم بیزدوار.',
+        seoDescription: 'Fast Web Studio بیزدوار — طراحی سایت حرفه‌ای در ۵ روز. از $299. مسیر روزانه، RTL، واتساپ، WooCommerce. وب و اپ اختصاصی هم در اکوسیستم بیزدوار.',
         seoKeywords: 'Fast Web Studio, طراحی سایت, طراحی سایت ارزان, WooCommerce, بیزدوار, bizdavar.com'
       },
       customWebApp: {
@@ -233,7 +233,7 @@
       },
       articleFastStudio: {
         seoTitle: 'راه‌اندازی سایت در ۵ روز — راهنمای Fast Studio | بیزدوار',
-        seoDescription: 'راهنمای کامل Fast Web Studio: پلن $99 تا $299، مسیر ۵ روزه، WooCommerce و تفاوت با پروژه اختصاصی.',
+        seoDescription: 'راهنمای کامل Fast Web Studio: پلن $299 تا $899، مسیر ۵ روزه، WooCommerce و تفاوت با پروژه اختصاصی.',
         seoKeywords: 'Fast Web Studio, طراحی سایت ۵ روز, WooCommerce, بیزدوار'
       },
       articleWebsiteSpeed5Days: {
@@ -275,7 +275,7 @@
       },
       services: {
         seoTitle: 'İstanbul Web Tasarım, İçerik ve Dijital Pazarlama | Bizdavar',
-        seoDescription: 'İstanbul’da Türkçe web tasarım, SEO, dijital pazarlama, içerik üretimi ve yapay zeka destekli sistem. Ücretsiz danışmanlık: WhatsApp +90 501 067 6486. Site $99’dan.',
+        seoDescription: 'İstanbul’da Türkçe web tasarım, SEO, dijital pazarlama, içerik üretimi ve yapay zeka destekli sistem. Ücretsiz danışmanlık: WhatsApp +90 501 067 6486. Site 15.000 TL’den.',
         seoKeywords: 'web tasarım İstanbul, kurumsal web sitesi, içerik üretimi İstanbul, yapay zeka sistemi İstanbul, dijital pazarlama ajansı İstanbul, SEO hizmeti, Google Ads yönetimi, sosyal medya yönetimi, Bizdavar'
       },
       fieldTech: {
@@ -300,7 +300,7 @@
       },
       fast: {
         seoTitle: 'Fast Web Studio | 5 günde profesyonel web sitesi — Bizdavar',
-        seoDescription: 'Bizdavar Fast Web Studio — 5 günde profesyonel site. $99’dan. Günlük yol, RTL, WhatsApp, WooCommerce. Özel web & uygulama da Bizdavar’da.',
+        seoDescription: 'Bizdavar Fast Web Studio — 5 günde profesyonel site. 15.000 TL’den. Günlük yol, RTL, WhatsApp, WooCommerce. Özel web & uygulama da Bizdavar’da.',
         seoKeywords: 'Fast Web Studio, web tasarım, WooCommerce, Bizdavar, bizdavar.com'
       },
       customWebApp: {
@@ -485,7 +485,7 @@
       },
       articleFastStudio: {
         seoTitle: '5 günde site kurulumu — Fast Studio rehberi | Bizdavar',
-        seoDescription: 'Fast Web Studio tam rehber: $99–$299 planlar, 5 günlük yol, WooCommerce ve özel proje farkı.',
+        seoDescription: 'Fast Web Studio tam rehber: 15.000 TL–45.000 TL planlar, 5 günlük yol, WooCommerce ve özel proje farkı.',
         seoKeywords: 'Fast Web Studio, 5 günde web sitesi, WooCommerce, Bizdavar'
       },
       articleWebsiteSpeed5Days: {
@@ -555,8 +555,8 @@
       },
       articleWebsiteDesignUsEu: {
         crumb: 'ABD/AB web tasarım',
-        seoTitle: 'Avrupa ve ABD için İngilizce web tasarım | $99’dan',
-        seoDescription: 'ABD/AB müşteri için İngilizce site: 5 günde $99, özel proje, Stripe, Zoom/Meet ve USD veya EUR fatura — Bizdavar.',
+        seoTitle: 'Avrupa ve ABD için İngilizce web tasarım | 15.000 TL’den',
+        seoDescription: 'ABD/AB müşteri için İngilizce site: 5 günde 15.000 TL, özel proje, Stripe, Zoom/Meet ve USD veya EUR fatura — Bizdavar.',
         seoKeywords: 'web tasarım Avrupa, web tasarım ABD, USD web tasarım, Fast Web Studio, Bizdavar'
       },
       articleDigitalMarketingUsEu: {
@@ -604,7 +604,7 @@
       },
       fast: {
         seoTitle: 'Fast Web Studio | Professional website in 5 days — Bizdavar',
-        seoDescription: 'Bizdavar Fast Web Studio — professional website in 5 days from $99. Daily path, RTL, WhatsApp, WooCommerce. Custom web & apps in the same ecosystem.',
+        seoDescription: 'Bizdavar Fast Web Studio — professional website in 5 days from $299. Daily path, RTL, WhatsApp, WooCommerce. Custom web & apps in the same ecosystem.',
         seoKeywords: 'Fast Web Studio, web design, WooCommerce, Bizdavar, bizdavar.com'
       },
       customWebApp: {
@@ -794,7 +794,7 @@
       },
       articleFastStudio: {
         seoTitle: 'Launch a website in 5 days — Fast Studio guide | Bizdavar',
-        seoDescription: 'Complete Fast Web Studio guide: $99–$299 plans, 5-day path, WooCommerce and custom vs Fast.',
+        seoDescription: 'Complete Fast Web Studio guide: $299–$899 plans, 5-day path, WooCommerce and custom vs Fast.',
         seoKeywords: 'Fast Web Studio, website in 5 days, WooCommerce, Bizdavar'
       },
       articleWebsiteSpeed5Days: {

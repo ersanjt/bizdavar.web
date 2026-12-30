@@ -27,7 +27,7 @@
       {
         title: 'Веб-дизайн и web app',
         subtitle: 'Website · Web App · Fast Web Studio',
-        body: 'Корпоративные сайты, интернет-магазины, лендинги кампаний и индивидуальные <strong>веб-приложения</strong> — адаптивный многоязычный интерфейс (RTL/LTR), базовое SEO, формы и WhatsApp. Быстрая сдача через <a href="fast">Fast Web Studio</a> или индивидуальная разработка от анализа до запуска. Пример: <a href="https://arianpumps.com" target="_blank" rel="noopener noreferrer">Arian Pumps</a>.',
+        body: 'Корпоративные сайты, интернет-магазины, лендинги кампаний и индивидуальные <strong>веб-приложения</strong> — адаптивный многоязычный интерфейс (RTL/LTR), базовое SEO, формы и WhatsApp. Быстрая сдача через <a href="fast">Fast Web Studio</a> или индивидуальная разработка от анализа до запуска. Пример: <a href="https://nikaesthetic.com" target="_blank" rel="noopener noreferrer">NIK Aesthetic</a>.',
         tags: ['Website', 'Web App', 'WooCommerce', 'Landing', 'RTL', 'SEO'],
         checks: [
           'Корпоративные, магазинные и кампанийные лендинги',
@@ -121,7 +121,7 @@
       {
         title: 'تصميم الويب وتطبيقات الويب',
         subtitle: 'Website · Web App · Fast Web Studio',
-        body: 'مواقع الشركات والمتاجر وصفحات الحملات وتطبيقات <strong>ويب مخصصة</strong> — واجهة متجاوبة متعددة اللغات (RTL/LTR)، SEO أساسي، نماذج وWhatsApp. تسليم سريع عبر <a href="fast">Fast Web Studio</a>، أو مشاريع مخصصة من التحليل إلى الإطلاق. مثال: <a href="https://arianpumps.com" target="_blank" rel="noopener noreferrer">Arian Pumps</a>.',
+        body: 'مواقع الشركات والمتاجر وصفحات الحملات وتطبيقات <strong>ويب مخصصة</strong> — واجهة متجاوبة متعددة اللغات (RTL/LTR)، SEO أساسي، نماذج وWhatsApp. تسليم سريع عبر <a href="fast">Fast Web Studio</a>، أو مشاريع مخصصة من التحليل إلى الإطلاق. مثال: <a href="https://nikaesthetic.com" target="_blank" rel="noopener noreferrer">NIK Aesthetic</a>.',
         tags: ['Website', 'Web App', 'WooCommerce', 'Landing', 'RTL', 'SEO'],
         checks: [
           'مواقع الشركات والمتاجر وصفحات حملات',
@@ -253,7 +253,7 @@
       },
       relatedLinks: [
         { title: 'Технические услуги', url: 'field-tech', desc: 'CCTV, проводка, скрытое освещение' },
-        { title: 'Fast Web Studio', url: 'fast', desc: 'Сайты от $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'Сайты от $299' },
         { title: 'Продукты Bizdavar', url: 'products', desc: 'SaaS и бренды поставок' },
         { title: 'Контакты', url: 'contact', desc: 'Форма и WhatsApp' }
       ],
@@ -313,7 +313,7 @@
       },
       relatedLinks: [
         { title: 'الخدمات الفنية', url: 'field-tech', desc: 'CCTV، تمديدات، إضاءة مخفية' },
-        { title: 'Fast Web Studio', url: 'fast', desc: 'مواقع من $99' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'مواقع من $299' },
         { title: 'منتجات Bizdavar', url: 'products', desc: 'SaaS وعلامات التوريد' },
         { title: 'اتصل بنا', url: 'contact', desc: 'نموذج وWhatsApp' }
       ],

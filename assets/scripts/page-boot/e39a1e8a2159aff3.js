@@ -20,6 +20,6 @@ renderBreadcrumbs(crumbs);
             service: 'خدمات اجراشده توسط بیزدوار',
             slug: 'pages/bz-diamond'
           });
-          renderRelatedLinks([{"title":"Fast Web Studio","url":"fast","desc":"طراحی سایت از $99"},{"title":"نمونه‌کارها","url":"portfolio","desc":"پروژه‌های دیگر"},{"title":"تماس","url":"contact","desc":"سفارش طراحی سایت"}]);
+          renderRelatedLinks([{"title":"Fast Web Studio","url":"fast","desc":"طراحی سایت از $299"},{"title":"نمونه‌کارها","url":"portfolio","desc":"پروژه‌های دیگر"},{"title":"تماس","url":"contact","desc":"سفارش طراحی سایت"}]);
             setupWhatsappLinks();
     });

@@ -11,7 +11,7 @@ bizdavarPageInit(function () {
       });
       injectArticleSchema({
         title: 'English website in 5 days — Fast Studio guide for US and EU',
-        description: 'Fast Web Studio from $99 / ~€90: English LTR sites for US and EU in 5 working days — Stripe, Zoom/Meet, billed in USD or EUR.',
+        description: 'Fast Web Studio from $299 / ~€280: English LTR sites for US and EU in 5 working days — Stripe, Zoom/Meet, billed in USD or EUR.',
         date: '2025-05-15',
         dateModified: '2026-08-29',
         slug: 'pages/articles/fast-studio',
@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
       renderBreadcrumbs(crumbs);
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
-            { title: 'Fast Web Studio', url: 'fast', desc: 'Plans from $99 / ~€90' },
+            { title: 'Fast Web Studio', url: 'fast', desc: 'Plans from $299 / ~€280' },
             { title: 'US/EU website design', url: 'website-design-us-eu', desc: 'Invoice in USD or EUR' },
             { title: 'Website quote', url: 'contact?service=web-design', desc: 'Zoom / Meet or the form' }
           ]);

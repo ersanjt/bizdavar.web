@@ -11,17 +11,17 @@ bizdavarPageInit(function () {
       });
       injectArticleSchema({
         title: 'تصميم مواقع إنجليزية لأمريكا وأوروبا — فاتورة بالدولار أو اليورو',
-        description: 'كيف تطلب شركة أمريكية أو أوروبية موقعاً إنجليزياً: باقات من ٩٩$ / ~€90 وStripe وZoom وفاتورة USD أو EUR.',
+        description: 'كيف تطلب شركة أمريكية أو أوروبية موقعاً إنجليزياً: باقات من ٢٩٩$ / ~€280 وStripe وZoom وفاتورة USD أو EUR.',
         date: '2026-08-29',
         dateModified: '2026-08-29',
         slug: 'pages/articles/website-design-us-eu',
         image: 'assets/images/blog/blog-web-us-eu.jpg',
-        keywords: 'تصميم مواقع أمريكا, تصميم مواقع أوروبا, موقع من 99 دولار, Fast Web Studio, بيزدوار'
+        keywords: 'تصميم مواقع أمريكا, تصميم مواقع أوروبا, موقع من 299 دولار, Fast Web Studio, بيزدوار'
       });
       renderBreadcrumbs(crumbs);
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
-            { title: 'Fast Web Studio', url: 'fast', desc: 'من $99 / ~€90' },
+            { title: 'Fast Web Studio', url: 'fast', desc: 'من $299 / ~€280' },
             { title: 'خدمات تصميم الويب', url: 'services#web-design', desc: 'موقع مخصص US/EU' },
             { title: 'اطلب عرضاً', url: 'contact?service=web-design', desc: 'فاتورة USD أو EUR' }
           ]);

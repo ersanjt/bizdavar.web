@@ -11,7 +11,7 @@ bizdavarPageInit(function () {
       });
       injectArticleSchema({
         title: 'Английский сайт за 5 дней — гид Fast Studio для США и ЕС',
-        description: 'Fast Web Studio от $99 / ~€90: английский LTR-сайт для США и ЕС за 5 рабочих дней — Stripe, Zoom/Meet, счёт USD или EUR.',
+        description: 'Fast Web Studio от $299 / ~€280: английский LTR-сайт для США и ЕС за 5 рабочих дней — Stripe, Zoom/Meet, счёт USD или EUR.',
         date: '2025-05-15',
         dateModified: '2026-08-29',
         slug: 'pages/articles/fast-studio',
@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
       renderBreadcrumbs(crumbs);
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
-            { title: 'Fast Web Studio', url: 'fast', desc: 'Тарифы от $99 / ~€90' },
+            { title: 'Fast Web Studio', url: 'fast', desc: 'Тарифы от $299 / ~€280' },
             { title: 'Сайт US/EU', url: 'website-design-us-eu', desc: 'Счёт USD или EUR' },
             { title: 'Расчёт сайта', url: 'contact?service=web-design', desc: 'Zoom / Meet или форма' }
           ]);

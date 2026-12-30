@@ -11,7 +11,7 @@ bizdavarPageInit(function () {
       });
       injectArticleSchema({
         title: 'راه‌اندازی سایت انگلیسی در ۵ روز — راهنمای Fast Studio برای US/EU',
-        description: 'پلن‌های Fast Web Studio از ۹۹ دلار / حدود ۹۰ یورو: سایت انگلیسی LTR برای آمریکا و اروپا در ۵ روز کاری — Stripe، Zoom/Meet و فاکتور USD یا EUR.',
+        description: 'پلن‌های Fast Web Studio از ۲۹۹ دلار / حدود ۲۸۰ یورو: سایت انگلیسی LTR برای آمریکا و اروپا در ۵ روز کاری — Stripe، Zoom/Meet و فاکتور USD یا EUR.',
         date: '2025-05-15',
         dateModified: '2026-08-29',
         slug: 'pages/articles/fast-studio',
@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
       renderBreadcrumbs(crumbs);
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
-            { title: 'Fast Web Studio', url: 'fast', desc: 'پلن از $99 / ~€90' },
+            { title: 'Fast Web Studio', url: 'fast', desc: 'پلن از $299 / ~€280' },
             { title: 'طراحی سایت US/EU', url: 'website-design-us-eu', desc: 'فاکتور دلار یا یورو' },
             { title: 'پیشنهاد وب', url: 'contact?service=web-design', desc: 'Zoom / Meet یا فرم' }
           ]);

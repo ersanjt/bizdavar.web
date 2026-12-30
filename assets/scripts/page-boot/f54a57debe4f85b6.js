@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
         slug: 'pages/supplify-trade'
       });
       renderRelatedLinks(window.BIZDAVAR_I18N?.raw('caseStudy.supplifyTrade.related') || [
-        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از ۹۹ دلار' },
+        { title: 'Fast Web Studio', url: 'fast', desc: 'طراحی سایت از ۲۹۹ دلار' },
         { title: 'نمونه‌کارها', url: 'portfolio', desc: 'پروژه‌های بیزدوار' },
         { title: 'تماس', url: 'contact', desc: 'مشاوره رایگان' }
       ]);

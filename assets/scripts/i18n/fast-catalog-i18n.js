@@ -14,12 +14,12 @@
     brand: {
       eyebrow: 'Exclusive Bizdavar Group product',
       headline: 'Professional website design in 5 days',
-      subtitle: 'Go live this week — invoice in USD or EUR, from $99 / ~€90',
+      subtitle: 'Go live this week — invoice in USD or EUR, from $299 / ~€280',
       description: 'Fast Web Studio builds English LTR sites for US and EU companies: Stripe/PayPal, lead form, Zoom/Meet and GDPR-aware hosting via Netinode. When you need a custom panel or app, the same Bizdavar team continues.'
     },
     trustSignals: [
       { label: '5-day delivery', desc: 'Daily milestones on Zoom, Meet or WhatsApp' },
-      { label: 'From $99 / ~€90', desc: 'Basic plan — invoice in USD or EUR' },
+      { label: 'From $299 / ~€280', desc: 'Basic plan — invoice in USD or EUR' },
       { label: 'US & EU ready', desc: 'English LTR, Stripe and CET/EST overlap' },
       { label: 'GDPR-aware hosting', desc: 'International stack via Netinode' }
     ],
@@ -111,7 +111,7 @@
       { title: 'Continue the path', desc: 'From Fast to store, multilingual, panel or app — same team.' }
     ],
     scope: [
-      { title: 'Corporate site & landing', desc: 'Brand intro, services and lead form — Fast Basic from $99.', cta: 'View plans' },
+      { title: 'Corporate site & landing', desc: 'Brand intro, services and lead form — Fast Basic from $299.', cta: 'View plans' },
       { title: 'WooCommerce store', desc: 'Products, cart and gateway — Store and Pro plans.', cta: 'Store plan' },
       { title: 'Web apps & applications', desc: 'Panels, PWAs, apps and custom systems beyond fixed plans.', cta: 'Web & app page' },
       { title: 'Guides & blog', desc: '5-day checklist, plans and custom development path.', cta: 'Articles' }
@@ -125,7 +125,7 @@
       { title: 'Post-delivery support', desc: 'Clear support window based on the selected plan.' }
     ],
     guides: [
-      { title: 'Complete Fast Studio guide', desc: 'Plans $99–$299, 5-day delivery and custom vs Fast.' },
+      { title: 'Complete Fast Studio guide', desc: 'Plans $299–$899, 5-day delivery and custom vs Fast.' },
       { title: '5-day website checklist', desc: 'What to prepare from day one for real speed.' },
       { title: 'Custom web & apps', desc: 'When to leave Fast and start a custom project.' },
       { title: 'Multilingual Iran–Turkey sites', desc: 'hreflang, local trust and fa / tr / en pattern.' }
@@ -151,18 +151,20 @@
       eyebrow: 'Bizdavar Group özel ürünü',
       headline: '5 günde profesyonel web sitesi',
       heroAlt: 'Fast Web Studio masaüstü ve mobil site örneği',
-      subtitle: 'Bu hafta yayına geç — İstanbul ekibi, Türkçe destek, $99’dan',
+      subtitle: 'Bu hafta yayına geç — İstanbul ekibi, Türkçe destek, 15.000 TL’den',
       description: 'Fast Web Studio Türkiye işletmeleri için kurumsal site, mağaza veya landing teslim eder: form, WhatsApp, temel SEO ve Netinode hosting. Panel veya uygulama gerektiğinde aynı Bizdavar ekibi devam eder.'
     },
     trustSignals: [
       { label: '5 günde teslim', desc: 'Günlük kilometre Zoom, Meet veya WhatsApp’ta' },
-      { label: '$99 / ~€90’dan', desc: 'Temel plan — fatura USD veya EUR' },
+      { label: '15.000 TL’den', desc: 'Temel plan — KDV hariç, tek seferlik ödeme' },
       { label: 'Türkiye ve bölge', desc: 'Türkçe site, WhatsApp ve İstanbul desteği' },
       { label: 'GDPR hosting', desc: 'Uluslararası altyapı Netinode üzerinden' }
     ],
     plans: [
       {
         name: 'Temel plan',
+        price: 15000,
+        currency: 'TRY',
         subtitle: 'Türkiye startup ve yeni işletmeler',
         features: [
           'Tek sayfalık kurumsal site',
@@ -176,6 +178,8 @@
       },
       {
         name: 'Mağaza planı',
+        price: 30000,
+        currency: 'TRY',
         subtitle: 'Birden fazla ürünle online satış',
         features: [
           'Temel plandaki her şey',
@@ -189,6 +193,8 @@
       },
       {
         name: 'Profesyonel plan',
+        price: 45000,
+        currency: 'TRY',
         subtitle: 'Büyümeye hazır markalar',
         ribbon: 'En popüler',
         features: [
@@ -248,7 +254,7 @@
       { title: 'Yola devam', desc: 'Fast’ten mağaza, çok dil, panel veya uygulamaya — aynı ekip.' }
     ],
     scope: [
-      { title: 'Kurumsal site & landing', desc: 'Marka, hizmetler ve lead formu — Fast Temel $99’dan.', cta: 'Planları gör' },
+      { title: 'Kurumsal site & landing', desc: 'Marka, hizmetler ve lead formu — Fast Temel 15.000 TL’den.', cta: 'Planları gör' },
       { title: 'WooCommerce mağaza', desc: 'Ürün, sepet ve ödeme — Mağaza ve Pro.', cta: 'Mağaza planı' },
       { title: 'Web app & uygulama', desc: 'Panel, PWA, uygulama ve sabit plan ötesi sistemler.', cta: 'Web & app' },
       { title: 'Rehber & blog', desc: '5 günlük checklist, planlar ve özel geliştirme.', cta: 'Yazılar' }
@@ -262,7 +268,7 @@
       { title: 'Teslim sonrası destek', desc: 'Seçilen plana göre net destek süresi.' }
     ],
     guides: [
-      { title: 'Fast Studio tam rehber', desc: '$99–$299 planlar, 5 gün ve özel farkı.' },
+      { title: 'Fast Studio tam rehber', desc: '15.000 TL–45.000 TL planlar, 5 gün ve özel farkı.' },
       { title: '5 günlük checklist', desc: 'Gerçek hız için ilk günden hazırlık.' },
       { title: 'Özel web & uygulama', desc: 'Ne zaman Fast’ten çıkılır.' },
       { title: 'İran–Türkiye çok dilli', desc: 'hreflang, yerel güven, fa / tr / en.' }
@@ -291,12 +297,12 @@
         brand: {
           eyebrow: 'Эксклюзивный продукт Bizdavar Group',
           headline: 'Сайт за 5 дней — на русском или английском',
-          subtitle: 'Онлайн на этой неделе — счёт в USD или EUR, от $99 / ~€90',
-          description: 'Fast Web Studio сдаёт сайты для компаний СНГ и русскоязычных команд: русский или английский, форма, Zoom/Meet, WhatsApp и хостинг через Netinode. Счёт в USD или EUR — от $99.'
+          subtitle: 'Онлайн на этой неделе — счёт в USD или EUR, от $299 / ~€280',
+          description: 'Fast Web Studio сдаёт сайты для компаний СНГ и русскоязычных команд: русский или английский, форма, Zoom/Meet, WhatsApp и хостинг через Netinode. Счёт в USD или EUR — от $299.'
         },
         trustSignals: [
           { label: 'Сдача за 5 дней', desc: 'Ежедневные этапы в Zoom, Meet или WhatsApp' },
-          { label: 'От $99 / ~€90', desc: 'Базовый план — счёт в USD или EUR' },
+          { label: 'От $299 / ~€280', desc: 'Базовый план — счёт в USD или EUR' },
           { label: 'СНГ и русскоязычные', desc: 'Русский или английский, Zoom и WhatsApp' },
           { label: 'Хостинг GDPR', desc: 'Международный стек через Netinode' }
         ],
@@ -331,7 +337,7 @@
         ],
         faq: [
           { q: 'Вы правда сдаёте за 5 дней?', a: 'Да — для Basic и Store, если тексты и логотип готовы. Pro может занять 5–7 дней. Срок подтверждаем в Zoom/Meet или WhatsApp до старта.' },
-          { q: 'Можно счёт в USD или EUR?', a: 'Да. Валюту выбираете до kickoff. План $99 ≈ €90 — курс фиксируем письменно.' },
+          { q: 'Можно счёт в USD или EUR?', a: 'Да. Валюту выбираете до kickoff. План $299 ≈ €280 — курс фиксируем письменно.' },
           { q: 'Работаете с компаниями США и ЕС?', a: 'Да — это основной рынок Fast Studio. Перекрытие CET и EST, английские сайты, Stripe/PayPal и хостинг Netinode с учётом GDPR.' },
           { q: 'Хостинг и домен входят в цену?', a: `Дизайн и установка отдельно. Международные клиенты — ${shop('магазин Netinode')}, каталог ${ni('netinode.net')}. Для Ирана — ${nh('Netino Host')}.` },
           { q: 'Как оплата?', a: 'Обычно 50% старт и 50% до запуска — карта, PayPal или перевод USD/EUR. Детали письменно.' },
@@ -344,12 +350,12 @@
         brand: {
           eyebrow: 'منتج حصري لـ Bizdavar Group',
           headline: 'موقع احترافي خلال ٥ أيام — بالعربية أو الإنجليزية',
-          subtitle: 'أونلاين هذا الأسبوع — فاتورة بالدولار أو اليورو من ٩٩$ / ~€90',
-          description: 'Fast Web Studio يبني مواقع لشركات الخليج والمنطقة: عربية أو إنجليزية، نموذج وZoom/Meet وواتساب واستضافة عبر Netinode. فاتورة بالدولار أو اليورو من ٩٩$.'
+          subtitle: 'أونلاين هذا الأسبوع — فاتورة بالدولار أو اليورو من ٢٩٩$ / ~€280',
+          description: 'Fast Web Studio يبني مواقع لشركات الخليج والمنطقة: عربية أو إنجليزية، نموذج وZoom/Meet وواتساب واستضافة عبر Netinode. فاتورة بالدولار أو اليورو من ٢٩٩$.'
         },
         trustSignals: [
           { label: 'تسليم خلال ٥ أيام', desc: 'محطات يومية على Zoom أو Meet أو واتساب' },
-          { label: 'من $99 / ~€90', desc: 'الخطة الأساسية — فاتورة USD أو EUR' },
+          { label: 'من $299 / ~€280', desc: 'الخطة الأساسية — فاتورة USD أو EUR' },
           { label: 'الخليج والمنطقة', desc: 'عربية أو إنجليزية، Zoom وواتساب' },
           { label: 'استضافة GDPR', desc: 'بنية دولية عبر Netinode' }
         ],
@@ -384,7 +390,7 @@
         ],
         faq: [
           { q: 'هل تسلّمون فعلاً خلال ٥ أيام؟', a: 'نعم — للخطط الأساسية والمتجر إن كانت النصوص والشعار جاهزة. الاحترافية قد تستغرق ٥–٧ أيام. نؤكد الجدول على Zoom/Meet أو واتساب قبل البدء.' },
-          { q: 'هل تصدرون فاتورة USD أو EUR؟', a: 'نعم. اختاروا العملة قبل الانطلاق. خطة ٩٩$ ≈ €90 — نثبّت السعر كتابياً.' },
+          { q: 'هل تصدرون فاتورة USD أو EUR؟', a: 'نعم. اختاروا العملة قبل الانطلاق. خطة ٢٩٩$ ≈ €280 — نثبّت السعر كتابياً.' },
           { q: 'هل تعملون مع شركات أمريكا وأوروبا؟', a: 'نعم — هذا السوق الأساسي لـ Fast Studio. تداخل CET وEST ومواقع إنجليزية وStripe/PayPal واستضافة Netinode تراعي GDPR.' },
           { q: 'هل الاستضافة والنطاق ضمن السعر؟', a: `التصميم والإعداد منفصلان. العملاء الدوليون يستخدمون ${shop('متجر Netinode')} — الكتالوج ${ni('netinode.net')}. لإيران ${nh('Netino Host')}.` },
           { q: 'كيف يتم الدفع؟', a: 'عادة ٥٠٪ للبدء و٥٠٪ قبل الإطلاق — بطاقة أو PayPal أو تحويل USD/EUR. التفاصيل كتابياً.' },

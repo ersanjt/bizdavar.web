@@ -52,9 +52,9 @@
     },
     services: {
       crumb: 'Услуги',
-      seoTitle: 'Веб-дизайн для США и ЕС | от $99 — Bizdavar',
-      seoDescription: 'Английские сайты, web app и маркетинг для клиентов в США и ЕС. Счёт в USD или EUR. Сайт за 5 дней от $99 / ~€90, Stripe, пересечение CET/EST. Бесплатная оценка.',
-      seoKeywords: 'веб-дизайн США, веб-дизайн ЕС, сайт от $99, EUR web design, Fast Web Studio, Bizdavar'
+      seoTitle: 'Веб-дизайн для США и ЕС | от $299 — Bizdavar',
+      seoDescription: 'Английские сайты, web app и маркетинг для клиентов в США и ЕС. Счёт в USD или EUR. Сайт за 5 дней от $299 / ~€280, Stripe, пересечение CET/EST. Бесплатная оценка.',
+      seoKeywords: 'веб-дизайн США, веб-дизайн ЕС, сайт от $299, EUR web design, Fast Web Studio, Bizdavar'
     },
     fieldTech: {
       crumb: 'Технические услуги',
@@ -162,8 +162,8 @@
     },
     fast: {
       crumb: 'Fast Web Studio',
-      seoTitle: 'Английский сайт за 5 дней от $99 / ~€90 | Fast Web Studio',
-      seoDescription: 'Корпоративный, магазин и лендинг для бизнеса США и ЕС за 5 рабочих дней. $99 / $199 / $299 — Stripe, хостинг с учётом GDPR, счёт USD или EUR.',
+      seoTitle: 'Английский сайт за 5 дней от $299 / ~€280 | Fast Web Studio',
+      seoDescription: 'Корпоративный, магазин и лендинг для бизнеса США и ЕС за 5 рабочих дней. $299 / $599 / $899 — Stripe, хостинг с учётом GDPR, счёт USD или EUR.',
       seoKeywords: 'сайт за 5 дней, веб-дизайн США, веб-дизайн ЕС, Fast Web Studio, Stripe, Bizdavar'
     },
     customWebApp: {
@@ -349,7 +349,7 @@
     articleFastStudio: {
       crumb: 'Fast Studio',
       seoTitle: 'Английский сайт за 5 дней — Fast Studio для США и ЕС | Bizdavar',
-      seoDescription: 'Fast Web Studio от $99 / ~€90: английский LTR, Stripe, Zoom/Meet и счёт в USD или EUR.',
+      seoDescription: 'Fast Web Studio от $299 / ~€280: английский LTR, Stripe, Zoom/Meet и счёт в USD или EUR.',
       seoKeywords: 'Fast Web Studio, сайт за 5 дней, веб-дизайн США, счёт EUR, Bizdavar'
     },
     articleWebsiteSpeed5Days: {
@@ -405,9 +405,9 @@
     },
     services: {
       crumb: 'الخدمات',
-      seoTitle: 'تصميم مواقع لأمريكا وأوروبا | من ٩٩$ — Bizdavar',
-      seoDescription: 'مواقع إنجليزية وويب آب وتسويق رقمي لعملاء US/EU بفاتورة دولار أو يورو. موقع خلال ٥ أيام من ٩٩$ / ~€90 وStripe وتداخل CET/EST. عرض مجاني.',
-      seoKeywords: 'تصميم مواقع أمريكا, تصميم مواقع أوروبا, موقع من 99 دولار, Fast Web Studio, Bizdavar'
+      seoTitle: 'تصميم مواقع لأمريكا وأوروبا | من ٢٩٩$ — Bizdavar',
+      seoDescription: 'مواقع إنجليزية وويب آب وتسويق رقمي لعملاء US/EU بفاتورة دولار أو يورو. موقع خلال ٥ أيام من ٢٩٩$ / ~€280 وStripe وتداخل CET/EST. عرض مجاني.',
+      seoKeywords: 'تصميم مواقع أمريكا, تصميم مواقع أوروبا, موقع من 299 دولار, Fast Web Studio, Bizdavar'
     },
     fieldTech: {
       crumb: 'خدمات فنية',
@@ -515,8 +515,8 @@
     },
     fast: {
       crumb: 'Fast Web Studio',
-      seoTitle: 'موقع إنجليزي خلال ٥ أيام من ٩٩$ / ~€90 | Fast Web Studio',
-      seoDescription: 'موقع شركات ومتجر ولاندينغ لأعمال أمريكا وأوروبا خلال ٥ أيام عمل. $99 / $199 / $299 — Stripe واستضافة تراعي GDPR وفاتورة USD أو EUR.',
+      seoTitle: 'موقع إنجليزي خلال ٥ أيام من ٢٩٩$ / ~€280 | Fast Web Studio',
+      seoDescription: 'موقع شركات ومتجر ولاندينغ لأعمال أمريكا وأوروبا خلال ٥ أيام عمل. $299 / $599 / $899 — Stripe واستضافة تراعي GDPR وفاتورة USD أو EUR.',
       seoKeywords: 'تصميم مواقع ٥ أيام, تصميم مواقع أمريكا, تصميم مواقع أوروبا, Fast Web Studio, Stripe, Bizdavar'
     },
     customWebApp: {
@@ -702,7 +702,7 @@
     articleFastStudio: {
       crumb: 'Fast Studio',
       seoTitle: 'موقع إنجليزي خلال ٥ أيام — Fast Studio لأمريكا وأوروبا | Bizdavar',
-      seoDescription: 'Fast Web Studio من ٩٩$ / ~€90: مواقع إنجليزية LTR وStripe وZoom وفاتورة USD أو EUR.',
+      seoDescription: 'Fast Web Studio من ٢٩٩$ / ~€280: مواقع إنجليزية LTR وStripe وZoom وفاتورة USD أو EUR.',
       seoKeywords: 'Fast Web Studio, موقع خلال ٥ أيام, تصميم مواقع أمريكا, فاتورة يورو, بيزدوار'
     },
     articleWebsiteSpeed5Days: {
@@ -842,13 +842,13 @@
     heroTitleEnd: 'решениями',
     heroDesc: 'Сайты Fast Web Studio, цифровой маркетинг, FXGuard, поставки VEGA, Gamak, Teltonika, мотоэкипировка и автозапчасти — офисы в Турции, Армении, Дубае и других странах.',
     viewServices: 'Смотреть услуги',
-    heroFast: 'Сайт от $99 — 5 дней',
+    heroFast: 'Сайт от $299 — 5 дней',
     heroIndustrial: 'Промышленный запрос',
     heroVisualAlt: 'Радарный датчик уровня на промышленном резервуаре — поставки Bizdavar',
     heroDigitalAlt: 'Студия веб-дизайна и цифровая панель Bizdavar',
     heroChipVega: 'Каталог VEGA',
     heroChipMoto: 'Мотомагазин',
-    heroChipFast: 'Сайт от $99',
+    heroChipFast: 'Сайт от $299',
     statProjectsValue: '+100',
     statCountriesValue: '11',
     statYearsValue: '2013',
@@ -885,7 +885,7 @@
     leadPathsTitle: 'Как вы хотите с нами работать?',
     leadPathsDesc: 'Выберите путь — обычно отвечаем в течение 24 часов',
     leadPaths: [
-      { icon: 'desktop', title: 'Сайт и онлайн-продажи', desc: 'Fast Web Studio — от $99, сдача за 5 дней, WhatsApp и форма лидов', cta: 'Смотреть тарифы', url: '/ru/pages/fast' },
+      { icon: 'desktop', title: 'Сайт и онлайн-продажи', desc: 'Fast Web Studio — от $299, сдача за 5 дней, WhatsApp и форма лидов', cta: 'Смотреть тарифы', url: '/ru/pages/fast' },
       { icon: 'factory', title: 'Промышленные поставки', desc: 'VEGA, Gamak, Teltonika, мотоэкипировка и автозапчасти — запрос с техконсультацией', cta: 'Промышленный запрос', url: '/ru/pages/contact?service=industrial' },
       { icon: 'phone', title: 'Бесплатная консультация', desc: 'Веб, маркетинг, FXGuard CRM или кастомный проект — без обязательств', cta: 'Связаться', url: '/ru/pages/contact' }
     ],
@@ -895,7 +895,7 @@
     statYears: 'Год основания',
     featSectionTitle: 'Почему Bizdavar',
     featFast: 'Быстрая поставка',
-    featFastDesc: 'Английские сайты от $99 / ~€90 за 5 дней',
+    featFastDesc: 'Английские сайты от $299 / ~€280 за 5 дней',
     featGlobal: 'Глобальный охват',
     featGlobalDesc: 'Проекты по всему миру',
     featIndustrial: 'Промышленная экспертиза',
@@ -941,7 +941,7 @@
     faqs: [
       { q: 'С какого года работает Bizdavar Group?', a: 'С 2013 года, основатель — Эрсан Джахед Табризи. Более 100 проектов в 11 странах.' },
       { q: 'Какие услуги предоставляет Bizdavar?', a: 'Шесть направлений: цифровой маркетинг, веб и web app, мобильные приложения и системы, серверы, SMM и технический монтаж (CCTV, проводка, освещение). Продукты и промышленные бренды — на странице продуктов.' },
-      { q: 'Сколько занимает разработка сайта?', a: 'С Fast Web Studio — от 5 рабочих дней, тарифы от $99 до $299.' },
+      { q: 'Сколько занимает разработка сайта?', a: 'С Fast Web Studio — от 5 рабочих дней, тарифы от $299 до $899.' },
       { q: 'Как проверить надёжность Bizdavar?', a: 'LinkedIn основателя, портфолио, сертификаты Google и info@bizdavar.com.' },
       { q: 'Какие промышленные бренды вы поставляете?', a: 'VEGA, UWT, Prosense, Liqui Moly, Blue Print, Gamak, Teraoka, мотоэкипировка, автозапчасти и иранская страусиная кожа.' }
     ]
@@ -954,13 +954,13 @@
     heroTitleEnd: 'ذكية',
     heroDesc: 'مواقع Fast Web Studio وتسويق رقمي وFXGuard وتوريد VEGA وGamak وTeltonika ومعدات الدراجات وقطع السيارات — مكاتب في إيران وتركيا وأرمينيا ودبي.',
     viewServices: 'عرض الخدمات',
-    heroFast: 'موقع من $99 — ٥ أيام',
+    heroFast: 'موقع من $299 — ٥ أيام',
     heroIndustrial: 'عرض سعر صناعي',
     heroVisualAlt: 'حساس مستوى راداري على خزان صناعي — توريد بيزدوار',
     heroDigitalAlt: 'استوديو تصميم المواقع ولوحة رقمية من بيزدوار',
     heroChipVega: 'كتالوج VEGA',
     heroChipMoto: 'متجر الدراجات',
-    heroChipFast: 'موقع من ٩٩ دولاراً',
+    heroChipFast: 'موقع من ٢٩٩ دولاراً',
     statProjectsValue: '+١٠٠',
     statCountriesValue: '١١',
     statYearsValue: '٢٠١٣',
@@ -997,7 +997,7 @@
     leadPathsTitle: 'كيف تريد العمل معنا؟',
     leadPathsDesc: 'اختر المسار — نرد عادةً خلال ٢٤ ساعة',
     leadPaths: [
-      { icon: 'desktop', title: 'موقع ومبيعات أونلاين', desc: 'Fast Web Studio — من $99، تسليم خلال ٥ أيام، واتساب ونموذج leads', cta: 'عرض الباقات', url: '/ar/pages/fast' },
+      { icon: 'desktop', title: 'موقع ومبيعات أونلاين', desc: 'Fast Web Studio — من $299، تسليم خلال ٥ أيام، واتساب ونموذج leads', cta: 'عرض الباقات', url: '/ar/pages/fast' },
       { icon: 'factory', title: 'توريد صناعي', desc: 'VEGA وGamak وTeltonika ومعدات الدراجات وقطع السيارات — عرض سعر مع استشارة فنية', cta: 'استعلام صناعي', url: '/ar/pages/contact?service=industrial' },
       { icon: 'phone', title: 'استشارة مجانية', desc: 'ويب، تسويق، FXGuard CRM أو مشروع مخصص — بدون التزام', cta: 'اتصل بنا', url: '/ar/pages/contact' }
     ],
@@ -1007,7 +1007,7 @@
     statYears: 'سنة التأسيس',
     featSectionTitle: 'لماذا بيزدوار',
     featFast: 'تسليم سريع',
-    featFastDesc: 'مواقع إنجليزية من ٩٩$ / ~€90 خلال ٥ أيام',
+    featFastDesc: 'مواقع إنجليزية من ٢٩٩$ / ~€280 خلال ٥ أيام',
     featGlobal: 'انتشار عالمي',
     featGlobalDesc: 'مشاريع إيران وتركيا والعالم',
     featIndustrial: 'خبرة صناعية',
@@ -1053,7 +1053,7 @@
     faqs: [
       { q: 'منذ متى تعمل مجموعة Bizdavar؟', a: 'منذ ٢٠١٣، أسسها إرسان جاهد تبريزي — أكثر من ١٠٠ مشروع في ١١ دولة.' },
       { q: 'ما الخدمات التي تقدمها Bizdavar؟', a: 'ستة محاور: تسويق رقمي، ويب وweb app، تطبيقات وأنظمة، خوادم، SMM وتركيبات فنية (كاميرات وتمديدات وإضاءة). المنتجات والعلامات الصناعية في صفحة المنتجات.' },
-      { q: 'كم يستغرق تصميم الموقع؟', a: 'مع Fast Web Studio التسليم من ٥ أيام عمل، باقات من $99 إلى $299.' },
+      { q: 'كم يستغرق تصميم الموقع؟', a: 'مع Fast Web Studio التسليم من ٥ أيام عمل، باقات من $299 إلى $899.' },
       { q: 'كيف أتحقق من موثوقية Bizdavar؟', a: 'LinkedIn المؤسس، الأعمال، شهادات Google وinfo@bizdavar.com.' },
       { q: 'ما العلامات الصناعية التي تورّدونها؟', a: 'VEGA وUWT وProsense وLiqui Moly وBlue Print وGamak وTeraoka ومعدات الدراجات وقطع السيارات وجلد النعام الإيراني.' }
     ]
@@ -1873,7 +1873,7 @@
       lead: 'С чего начать?',
       servicesNum: '01',
       servicesTitle: 'Услуги',
-      servicesDesc: 'Сайт Fast от $99. Маркетинг, приложения и выезд — отдельный запрос.',
+      servicesDesc: 'Сайт Fast от $299. Маркетинг, приложения и выезд — отдельный запрос.',
       servicesGo: 'К услугам',
       productsNum: '02',
       productsTitle: 'Продукты Bizdavar',
@@ -1987,7 +1987,7 @@
     productShop: 'Магазин в дирхамах — пусто',
     productShopDesc: 'Каталог пока пуст',
     customWebApp: 'Веб и приложения на заказ',
-    fastDesc: 'Английский от $99 · фарси второй язык',
+    fastDesc: 'Английский от $299 · фарси второй язык',
     customWebAppDesc: 'Web app, панели и заказные приложения',
     portfolioShort: 'Работы',
     site: 'Сайт'
@@ -2074,7 +2074,7 @@
     },
     ui: {
       statDays: '5 дней', statDaysLabel: 'Стандартная сдача',
-      statPrice: '$99', statPriceLabel: 'Стартовая цена',
+      statPrice: '$299', statPriceLabel: 'Стартовая цена',
       statProjects: '100+', statProjectsLabel: 'проектов Bizdavar',
       viewPlans: 'Смотреть тарифы', consultWa: 'WhatsApp или Zoom',
       btnDevConsult: 'Заказная разработка — свяжитесь с нами',
@@ -2101,7 +2101,7 @@
     },
     cta: {
       title: 'Готовы запустить сайт?',
-      desc: 'Форма, Zoom/Meet или WhatsApp — счёт в USD или EUR от $99.',
+      desc: 'Форма, Zoom/Meet или WhatsApp — счёт в USD или EUR от $299.',
       btnWa: 'Начать в WhatsApp',
       btnForm: 'Форма контакта'
     },
@@ -2295,7 +2295,7 @@
       items: [
         { title: 'Бесплатные инструменты', url: '/pages/tools', desc: '7 инструментов без регистрации' },
         { title: 'Тест скорости сайта', url: '/pages/website-speed-test', desc: 'PageSpeed и Core Web Vitals' },
-        { title: 'Сайты для США/ЕС', url: '/pages/articles/website-design-us-eu', desc: 'От $99 / счёт в EUR' },
+        { title: 'Сайты для США/ЕС', url: '/pages/articles/website-design-us-eu', desc: 'От $299 / счёт в EUR' },
         { title: 'Реклама США/ЕС', url: '/pages/articles/digital-marketing-us-eu', desc: 'Google, Meta, LinkedIn' },
         { title: 'Fast Studio', url: '/pages/fast', desc: 'Сайт за 5 дней' },
         { title: 'Услуги', url: '/pages/services', desc: 'Веб, реклама и приложения' },
@@ -2363,14 +2363,14 @@
     },
     geoText: 'Статьи для бизнеса — цифровой маркетинг, SEO, многоязычный веб и поставки VEGA.',
     related: [
-      { title: 'Веб США/ЕС', desc: 'От $99 / счёт EUR', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
+      { title: 'Веб США/ЕС', desc: 'От $299 / счёт EUR', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
       { title: 'Ads США/ЕС', desc: 'Google, Meta, LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
       { title: 'Каталог VEGA', desc: 'Датчики уровня и давления', titleKey: 'blogPage.related.2.title', descKey: 'blogPage.related.2.desc' },
       { title: 'Контакты', desc: 'Бесплатная консультация', titleKey: 'blogPage.related.3.title', descKey: 'blogPage.related.3.desc' }
     ]
   });
   ru.blogPosts = [
-    { title: 'Английский веб-дизайн для США и ЕС — счёт в USD или EUR', excerpt: 'Тарифы от $99 / ~€90, Stripe, Zoom/Meet и счёт в долларах или евро.', category: 'Веб-дизайн' },
+    { title: 'Английский веб-дизайн для США и ЕС — счёт в USD или EUR', excerpt: 'Тарифы от $299 / ~€280, Stripe, Zoom/Meet и счёт в долларах или евро.', category: 'Веб-дизайн' },
     { title: 'Цифровой маркетинг для США и ЕС — бюджет в USD и EUR', excerpt: 'Google Ads, Meta и LinkedIn со счётом USD/EUR и отчётом GA4.', category: 'Цифровой маркетинг' },
     { title: 'Купить VEGAPULS 6X по всему миру — цена, код заказа, запрос', excerpt: 'Как купить оригинальный радарный уровнемер для резервуара по всему миру — проформа и WhatsApp.', category: 'Промоборудование' },
     { title: 'Запрос цены VEGA по всему миру — что прислать', excerpt: 'Чек-лист закупщика: резервуар, среда, Ex/SIL и фото шильдика.', category: 'Промоборудование' },
@@ -2469,7 +2469,7 @@
     mapDesc: 'Русскоязычная поддержка для СНГ: сайты, маркетинг и промышленные поставки из Стамбула и Дубая.',
     optDm: 'Цифровой маркетинг',
     optWeb: 'Сайт на русском или английском (USD / EUR)',
-    optFast: 'Fast Web Studio — от $99',
+    optFast: 'Fast Web Studio — от $299',
     optApps: 'Приложения и системы',
     optServer: 'Серверы и инфраструктура',
     optSmm: 'SMM',
@@ -2534,7 +2534,7 @@
       lead: 'من أين تبدأ؟',
       servicesNum: '٠١',
       servicesTitle: 'الخدمات',
-      servicesDesc: 'موقع Fast من ٩٩$. التسويق والتطبيقات والعمل الميداني بعرض سعر منفصل.',
+      servicesDesc: 'موقع Fast من ٢٩٩$. التسويق والتطبيقات والعمل الميداني بعرض سعر منفصل.',
       servicesGo: 'إلى الخدمات',
       productsNum: '٠٢',
       productsTitle: 'منتجات Bizdavar',
@@ -2648,7 +2648,7 @@
     productShop: 'متجر بالدرهم — بلا أصناف',
     productShopDesc: 'القائمة فارغة حالياً',
     customWebApp: 'ويب وتطبيق مخصص',
-    fastDesc: 'إنجليزي من ٩٩ دولاراً · الفارسية لغة ثانية',
+    fastDesc: 'إنجليزي من ٢٩٩ دولاراً · الفارسية لغة ثانية',
     customWebAppDesc: 'ويب أب ولوحات وتطبيقات مخصصة',
     portfolioShort: 'أعمال',
     site: 'الموقع'
@@ -2734,7 +2734,7 @@
     },
     ui: {
       statDays: '٥ أيام', statDaysLabel: 'تسليم قياسي',
-      statPrice: '$99', statPriceLabel: 'سعر البداية',
+      statPrice: '$299', statPriceLabel: 'سعر البداية',
       statProjects: '١٠٠+', statProjectsLabel: 'مشروع بيزدوار',
       viewPlans: 'عرض الباقات', consultWa: 'واتساب أو Zoom',
       btnDevConsult: 'تطوير مخصص — تواصل معنا',
@@ -2761,7 +2761,7 @@
     },
     cta: {
       title: 'جاهز لإطلاق موقعك؟',
-      desc: 'النموذج أو Zoom/Meet أو واتساب — فاتورة بالدولار أو اليورو من ٩٩$.',
+      desc: 'النموذج أو Zoom/Meet أو واتساب — فاتورة بالدولار أو اليورو من ٢٩٩$.',
       btnWa: 'ابدأ عبر واتساب',
       btnForm: 'نموذج التواصل'
     },
@@ -2956,7 +2956,7 @@
       items: [
         { title: 'أدوات مجانية', url: '/pages/tools', desc: '٧ أدوات بلا تسجيل' },
         { title: 'اختبار سرعة الموقع', url: '/pages/website-speed-test', desc: 'PageSpeed وCore Web Vitals' },
-        { title: 'مواقع أمريكا/أوروبا', url: '/pages/articles/website-design-us-eu', desc: 'من ٩٩$ / فاتورة يورو' },
+        { title: 'مواقع أمريكا/أوروبا', url: '/pages/articles/website-design-us-eu', desc: 'من ٢٩٩$ / فاتورة يورو' },
         { title: 'إعلانات أمريكا/أوروبا', url: '/pages/articles/digital-marketing-us-eu', desc: 'Google وMeta وLinkedIn' },
         { title: 'Fast Studio', url: '/pages/fast', desc: 'موقع خلال ٥ أيام' },
         { title: 'الخدمات', url: '/pages/services', desc: 'ويب وإعلانات وتطبيقات' },
@@ -3024,14 +3024,14 @@
     },
     geoText: 'مقالات متخصصة للأعمال — تسويق رقمي وSEO وتصميم مواقع متعدد اللغات وتوريد VEGA.',
     related: [
-      { title: 'مواقع أمريكا/أوروبا', desc: 'من ٩٩$ / فاتورة يورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
+      { title: 'مواقع أمريكا/أوروبا', desc: 'من ٢٩٩$ / فاتورة يورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
       { title: 'إعلانات أمريكا/أوروبا', desc: 'Google وMeta وLinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
       { title: 'كتالوج VEGA', desc: 'حساسات مستوى وضغط', titleKey: 'blogPage.related.2.title', descKey: 'blogPage.related.2.desc' },
       { title: 'اتصال', desc: 'استشارة مجانية', titleKey: 'blogPage.related.3.title', descKey: 'blogPage.related.3.desc' }
     ]
   });
   ar.blogPosts = [
-    { title: 'تصميم مواقع إنجليزية لأمريكا وأوروبا — فاتورة بالدولار أو اليورو', excerpt: 'باقات من ٩٩$ / ~€90 وStripe وZoom وفاتورة USD أو EUR.', category: 'تصميم ويب' },
+    { title: 'تصميم مواقع إنجليزية لأمريكا وأوروبا — فاتورة بالدولار أو اليورو', excerpt: 'باقات من ٢٩٩$ / ~€280 وStripe وZoom وفاتورة USD أو EUR.', category: 'تصميم ويب' },
     { title: 'تسويق رقمي لأسواق أمريكا وأوروبا — ميزانية بالدولار واليورو', excerpt: 'إعلانات Google وMeta وLinkedIn بفاتورة USD/EUR وتقرير GA4.', category: 'التسويق الرقمي' },
     { title: 'شراء VEGAPULS 6X في إيران — السعر ورمز الطلب والاستعلام', excerpt: 'كيف تشتري حساس مستوى راداري أصلي لخزان إيران — فاتورة مبدئية وواتساب.', category: 'معدات صناعية' },
     { title: 'استعلام سعر VEGA في إيران — ماذا ترسلون', excerpt: 'قائمة المشتري: الخزان والوسط وEx/SIL وصورة اللوحة.', category: 'معدات صناعية' },
@@ -3130,7 +3130,7 @@
     mapDesc: 'دعم عربي للخليج: مواقع وتسويق وتوريد صناعي من دبي وإسطنبول.',
     optDm: 'التسويق الرقمي',
     optWeb: 'موقع بالعربية أو الإنجليزية (دولار / يورو)',
-    optFast: 'Fast Web Studio — من ٩٩$',
+    optFast: 'Fast Web Studio — من ٢٩٩$',
     optApps: 'تطبيقات وأنظمة',
     optServer: 'إدارة الخوادم والبنية',
     optSmm: 'إدارة الشبكات الاجتماعية',

@@ -40,14 +40,14 @@
   de.fastCatalog = {
     brand: {
       eyebrow: 'Festpreis-Website von Bizdavar',
-      headline: 'Website erstellen lassen in 5 Tagen — Festpreis ab 99 $',
+      headline: 'Website erstellen lassen in 5 Tagen — Festpreis ab 299 $',
       subtitle: 'Firmenwebsite auf Deutsch für Deutschland, Österreich und die Schweiz. Rechnung in Euro.',
-      description: 'Sie lassen Onepager, Homepage oder WooCommerce-Shop bei uns erstellen: in fünf Werktagen, zum Festpreis ab 99 $ (etwa 90 €). Texte auf Deutsch, Beratung per WhatsApp oder Videocall, Hosting mit Blick auf die DSGVO. Größere Portale baut dasselbe Team danach weiter.',
+      description: 'Sie lassen Onepager, Homepage oder WooCommerce-Shop bei uns erstellen: in fünf Werktagen, zum Festpreis ab 299 $ (etwa 280 €). Texte auf Deutsch, Beratung per WhatsApp oder Videocall, Hosting mit Blick auf die DSGVO. Größere Portale baut dasselbe Team danach weiter.',
       heroAlt: 'Firmenwebsite auf Deutsch — in 5 Tagen online, Desktop und Mobil'
     },
     trustSignals: [
       { label: '5 Werktage', desc: 'Täglicher Stand per WhatsApp oder Videocall' },
-      { label: 'Ab 99 $ / ca. 90 €', desc: 'Festpreis, Rechnung in Euro oder US-Dollar' },
+      { label: 'Ab 299 $ / ca. 280 €', desc: 'Festpreis, Rechnung in Euro oder US-Dollar' },
       { label: 'Website auf Deutsch', desc: 'Für Betriebe in Deutschland, Österreich und der Schweiz' },
       { label: 'DSGVO im Blick', desc: 'Internationales Hosting über Netinode' }
     ],
@@ -123,7 +123,7 @@
       { title: 'Rechnung in Euro', desc: 'Überweisung, Karte oder PayPal. Die Währung steht vor dem Start fest.' }
     ],
     faq: [
-      { q: 'Was kostet es, eine Website erstellen zu lassen?', a: 'Der Basisplan startet bei 99 US-Dollar, das sind etwa 90 Euro. Der Shop-Plan kostet 199 $, der Profi-Plan 299 $. Der Preis ist fest. Die Rechnung stellen wir in Euro oder US-Dollar — das legen wir vor dem Start fest. Domain und Hosting kommen extra.' },
+      { q: 'Was kostet es, eine Website erstellen zu lassen?', a: 'Der Basisplan startet bei 299 US-Dollar, das sind etwa 280 Euro. Der Shop-Plan kostet 599 $, der Profi-Plan 899 $. Der Preis ist fest. Die Rechnung stellen wir in Euro oder US-Dollar — das legen wir vor dem Start fest. Domain und Hosting kommen extra.' },
       { q: 'Wie schnell ist die Firmenwebsite online?', a: 'Basis und Shop in 5 Werktagen, sobald Logo und Texte da sind. Der Profi-Plan mit mehr Seiten braucht 5 bis 7 Tage. Den Termin bestätigen wir vor dem Start auf WhatsApp.' },
       { q: 'Ist die Website auf Deutsch?', a: 'Ja. Für Betriebe in Deutschland, Österreich und der Schweiz bauen wir die Seite auf Deutsch. Englisch kann als zweite Sprache dazu.' },
       { q: 'Bekomme ich eine Rechnung in Euro?', a: 'Ja. Üblich sind 50 % vor dem Start und 50 % vor dem Livegang — per Überweisung, Karte oder PayPal. Die Details stehen vor Auftragserteilung fest.' },
@@ -139,7 +139,7 @@
       { title: 'Danach dasselbe Team', desc: 'Vom Onepager zum Shop, zur zweiten Sprache oder zur eigenen App.' }
     ],
     scope: [
-      { title: 'Firmenwebsite und Landingpage', desc: 'Vorstellung, Leistungen und Anfrage — Basis ab 99 $.', cta: 'Pläne ansehen' },
+      { title: 'Firmenwebsite und Landingpage', desc: 'Vorstellung, Leistungen und Anfrage — Basis ab 299 $.', cta: 'Pläne ansehen' },
       { title: 'WooCommerce-Shop', desc: 'Produkte, Warenkorb und Zahlung — Shop- und Profi-Plan.', cta: 'Shop-Plan' },
       { title: 'Web-App und Anwendung', desc: 'Portale und eigene Systeme jenseits des Festpreises.', cta: 'Individuelle Entwicklung' },
       { title: 'Ablauf in 5 Tagen', desc: 'Was Sie anliefern und was an welchem Tag passiert.', cta: 'Zum Ablauf' }
@@ -153,7 +153,7 @@
       { title: 'Support nach dem Livegang', desc: 'Die Dauer steht im gewählten Plan.' }
     ],
     guides: [
-      { title: 'Was Sie in 5 Tagen bekommen', desc: 'Pläne von 99 $ bis 299 $ und der Unterschied zur Einzelentwicklung.' },
+      { title: 'Was Sie in 5 Tagen bekommen', desc: 'Pläne von 299 $ bis 899 $ und der Unterschied zur Einzelentwicklung.' },
       { title: 'Checkliste vor dem Start', desc: 'Welche Texte und Bilder den Termin halten.' },
       { title: 'Wenn der Festpreis nicht reicht', desc: 'Wann eine individuelle Web-App sinnvoll ist.' },
       { title: 'Mehrsprachige Website', desc: 'Deutsch als Hauptsprache, weitere Sprache später.' }
@@ -176,12 +176,12 @@
 
   deepMerge(de.fastPage, {
     hero: {
-      title: 'Website erstellen lassen in 5 Tagen — Festpreis ab 99 $'
+      title: 'Website erstellen lassen in 5 Tagen — Festpreis ab 299 $'
     },
     ui: {
       statDays: '5 Tage',
       statDaysLabel: 'bis zum Livegang',
-      statPrice: '99 $',
+      statPrice: '299 $',
       statPriceLabel: 'Festpreis ab',
       statProjects: '100+',
       statProjectsLabel: 'Projekte',
@@ -243,7 +243,7 @@
       plans: {
         eyebrow: 'Festpreis',
         title: 'Was eine Website kostet',
-        desc: '99 $, 199 $ oder 299 $ — etwa 90 €, 180 € oder 275 €. Keine versteckten Designkosten. Bestellung per WhatsApp oder <a href="contact">Kontaktformular</a>. Die Rechnung stellen wir in Euro aus.'
+        desc: '299 $, 599 $ oder 899 $ — etwa 280 €, 560 € oder 840 €. Keine versteckten Designkosten. Bestellung per WhatsApp oder <a href="contact">Kontaktformular</a>. Die Rechnung stellen wir in Euro aus.'
       },
       compare: {
         eyebrow: 'Vergleich',
@@ -284,8 +284,8 @@
       desc: 'Portal, App oder eigener Ablauf — dafür gibt es ein separates Angebot.',
       btn: 'Individuelle Entwicklung anfragen'
     },
-    sticky: { label: 'Website ab 99 $ anfragen' },
-    geoText: 'Firmenwebsite auf Deutsch für Deutschland, Österreich und die Schweiz — in 5 Werktagen, Festpreis ab 99 $ (ca. 90 €), Rechnung in Euro.',
+    sticky: { label: 'Website ab 299 $ anfragen' },
+    geoText: 'Firmenwebsite auf Deutsch für Deutschland, Österreich und die Schweiz — in 5 Werktagen, Festpreis ab 299 $ (ca. 280 €), Rechnung in Euro.',
     hostingNote: {
       title: 'Domain, Hosting und SSL — Netinode',
       text: '<strong>Netinode</strong> ist die Domain- und Hosting-Infrastruktur von Bizdavar. Die Domain kaufen Sie im Shop. Den Überblick gibt die Hauptseite.',
@@ -299,21 +299,21 @@
       { title: 'Leistungen', url: 'services#web-design', desc: 'Webdesign im Überblick' }
     ],
     schema: {
-      description: 'Website erstellen lassen auf Deutsch: Firmenwebsite, Landingpage oder WooCommerce-Shop in 5 Werktagen. Festpreis ab 99 US-Dollar (etwa 90 Euro), Rechnung in Euro, für Deutschland, Österreich und die Schweiz.',
+      description: 'Website erstellen lassen auf Deutsch: Firmenwebsite, Landingpage oder WooCommerce-Shop in 5 Werktagen. Festpreis ab 299 US-Dollar (etwa 280 Euro), Rechnung in Euro, für Deutschland, Österreich und die Schweiz.',
       areaServed: ['DE', 'AT', 'CH'],
       currency: 'USD',
       offers: [
-        { name: 'Basis — Onepager', price: '99' },
-        { name: 'Shop — WooCommerce', price: '199' },
-        { name: 'Profi — bis 15 Seiten', price: '299' }
+        { name: 'Basis — Onepager', price: '299' },
+        { name: 'Shop — WooCommerce', price: '599' },
+        { name: 'Profi — bis 15 Seiten', price: '899' }
       ]
     }
   });
 
   deepMerge(de.pages && de.pages.fast ? de.pages : (de.pages = de.pages || {}), {
     fast: {
-      seoTitle: 'Website erstellen lassen in 5 Tagen | ab 99 $ — Bizdavar',
-      seoDescription: 'Firmenwebsite auf Deutsch erstellen lassen: Onepager, Landingpage oder WooCommerce-Shop in 5 Tagen. Festpreis ab 99 $ (ca. 90 €), Rechnung in Euro.',
+      seoTitle: 'Website erstellen lassen in 5 Tagen | ab 299 $ — Bizdavar',
+      seoDescription: 'Firmenwebsite auf Deutsch erstellen lassen: Onepager, Landingpage oder WooCommerce-Shop in 5 Tagen. Festpreis ab 299 $ (ca. 280 €), Rechnung in Euro.',
       seoKeywords: 'Website erstellen lassen, Webseite erstellen lassen, Firmenwebsite, Homepage erstellen lassen, Landingpage erstellen lassen, WooCommerce Shop erstellen lassen, Webdesign Festpreis, Onepager, Bizdavar'
     }
   });
@@ -328,12 +328,12 @@
     tools: 'Kostenlose Tools',
     contact: 'Kontakt',
     webDesign: 'Webdesign',
-    fastDesc: 'Website auf Deutsch ab 99 $',
+    fastDesc: 'Website auf Deutsch ab 299 $',
     customWebApp: 'Individuelle Entwicklung'
   });
 
   deepMerge(de.footer, {
-    tagline: 'Firmenwebsite auf Deutsch in 5 Tagen — Festpreis ab 99 $, Rechnung in Euro.',
+    tagline: 'Firmenwebsite auf Deutsch in 5 Tagen — Festpreis ab 299 $, Rechnung in Euro.',
     services: 'Leistungen',
     contactUs: 'Kontakt',
     webFast: 'Website erstellen lassen',
@@ -358,8 +358,8 @@
   });
 
   if (de.seo) {
-    de.seo.defaultTitle = 'Website erstellen lassen in 5 Tagen | ab 99 $ — Bizdavar';
-    de.seo.defaultDescription = 'Firmenwebsite auf Deutsch erstellen lassen: Onepager, Landingpage oder WooCommerce-Shop in 5 Tagen. Festpreis ab 99 $ (ca. 90 €), Rechnung in Euro.';
+    de.seo.defaultTitle = 'Website erstellen lassen in 5 Tagen | ab 299 $ — Bizdavar';
+    de.seo.defaultDescription = 'Firmenwebsite auf Deutsch erstellen lassen: Onepager, Landingpage oder WooCommerce-Shop in 5 Tagen. Festpreis ab 299 $ (ca. 280 €), Rechnung in Euro.';
   }
 
   window.BIZDAVAR_LOCALES.de = de;

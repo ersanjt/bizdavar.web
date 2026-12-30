@@ -20,7 +20,7 @@ function bootBlogPage() {
         text: 'مقالات تخصصی برای کسب‌وکارها — بازاریابی دیجیتال، سئو، طراحی وب چندزبانه و تامین تجهیزات صنعتی VEGA.'
       });
       renderRelatedLinks([
-        { title: 'طراحی سایت US/EU', url: 'articles/website-design-us-eu', desc: 'از ۹۹ دلار / فاکتور یورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
+        { title: 'طراحی سایت US/EU', url: 'articles/website-design-us-eu', desc: 'از ۲۹۹ دلار / فاکتور یورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },
         { title: 'Ads آمریکا و اروپا', url: 'articles/digital-marketing-us-eu', desc: 'Google، Meta، LinkedIn', titleKey: 'blogPage.related.1.title', descKey: 'blogPage.related.1.desc' },
         { title: 'کاتالوگ VEGA', url: 'vega', desc: 'سنسور سطح و فشار', titleKey: 'blogPage.related.2.title', descKey: 'blogPage.related.2.desc' },
         { title: 'تماس و استعلام', url: 'contact', desc: 'مشاوره رایگان', titleKey: 'blogPage.related.3.title', descKey: 'blogPage.related.3.desc' }

@@ -11,7 +11,7 @@ bizdavarPageInit(function () {
       });
       injectArticleSchema({
         title: 'طراحی سایت انگلیسی برای اروپا و آمریکا — فاکتور دلار یا یورو',
-        description: 'چطور برای مشتری آمریکا و اروپا سایت انگلیسی سفارش بدهید: پلن ۵روزه از ۹۹ دلار، پروژه سفارشی، Stripe، Zoom/Meet و فاکتور USD/EUR.',
+        description: 'چطور برای مشتری آمریکا و اروپا سایت انگلیسی سفارش بدهید: پلن ۵روزه از ۲۹۹ دلار، پروژه سفارشی، Stripe، Zoom/Meet و فاکتور USD/EUR.',
         date: '2026-08-29',
         dateModified: '2026-08-29',
         slug: 'pages/articles/website-design-us-eu',
@@ -21,7 +21,7 @@ bizdavarPageInit(function () {
       renderBreadcrumbs(crumbs);
       injectBreadcrumbSchema(crumbs);
       renderRelatedLinks([
-            { title: 'Fast Web Studio', url: 'fast', desc: 'از ۹۹ دلار / ~€۹۰' },
+            { title: 'Fast Web Studio', url: 'fast', desc: 'از ۲۹۹ دلار / ~€۲۸۰' },
             { title: 'خدمات طراحی وب', url: 'services#web-design', desc: 'سایت سفارشی US/EU' },
             { title: 'استعلام پیشنهاد', url: 'contact?service=web-design', desc: 'فاکتور USD یا EUR' }
           ]);
