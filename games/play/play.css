@@ -5,3 +5,21 @@
 
 /* Safe areas and comfortable touch targets on mobile. */
 .nav a,.account,.hud button{min-height:44px;display:inline-flex;align-items:center}.stage select{font-size:16px}.stage,.tile{min-width:0;overflow-wrap:anywhere}.hero img{object-fit:contain}.hero{min-width:0}@media(max-width:480px){.shell{padding-inline:max(14px,env(safe-area-inset-left));padding-bottom:env(safe-area-inset-bottom)}.nav{gap:4px}.head{align-items:flex-start}.brand{font-size:14px;gap:7px}.account{font-size:13px;padding:7px 10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{padding:14px}.hero img{max-height:480px}.choices{grid-template-columns:repeat(2,minmax(0,1fr))}.choices button{font-size:14px}}
+
+/* v26: games first, balanced five-card grid, account at the end of the header. */
+.head .account{order:3}.head .nav{order:2;margin-inline-start:auto}
+html[dir=rtl] :is(.hero h1,.play-wrap h1,.eyebrow){letter-spacing:0}
+body[data-game=hub] .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);padding:44px 0 32px}
+body[data-game=hub] .hero h1{font-size:clamp(2.2rem,4.4vw,3.7rem);line-height:1.2}
+body[data-game=hub] .hero img{height:auto;max-height:none;object-fit:cover}
+.cta{display:inline-flex;align-items:center;min-height:48px;margin-top:8px;padding-inline:28px}.cta:hover{background:#98edcf}
+.grid{scroll-margin-top:16px}body[data-game=hub] .grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+body[data-game] .tile h2{font-size:1.25rem;line-height:1.4}
+.game-intro .character{border:0;border-radius:50%}
+@media(max-width:1000px){body[data-game=hub] .grid{grid-template-columns:repeat(6,minmax(0,1fr))}.grid .tile{grid-column:span 2}.grid .tile:nth-child(n+4){grid-column:span 3}}
+@media(max-width:650px){body[data-game=hub] .hero{grid-template-columns:minmax(0,1fr);gap:20px;padding:24px 0 12px}.head .account{order:0;margin-inline-start:auto}.head .nav{margin:0}
+body[data-game=hub] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .tile:nth-child(n){grid-column:auto}
+.grid .tile:nth-child(5){grid-column:1/-1;display:grid;grid-template-columns:38% minmax(0,1fr);column-gap:4px;padding-block:16px;align-items:center}
+body[data-game] .grid .tile:nth-child(5) .character{grid-row:1/4;margin:0 auto;width:82%}
+.grid .tile:nth-child(5) :is(h2,p,strong){margin:0 0 6px!important;padding:0!important}}
+@media(max-width:380px){body[data-game] .tile h2{font-size:1rem}body[data-game] .tile :is(h2,p,strong){margin-inline:12px}}
