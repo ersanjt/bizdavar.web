@@ -1473,7 +1473,7 @@ window.BIZDAVAR_LOCALES = {
       guideBuyDigiDesc: 'POS and store checkout',
       guideBuyTeraoka: 'Buy Teraoka scales',
       guideBuyTeraokaDesc: 'Deli, POS and labeling',
-      guideTrade: 'Industrial trade in Iran',
+      guideTrade: 'Industrial supply',
       guideTradeDesc: 'VEGA, Prosense and genuine brands',
       guideLiquiSupply: 'Liqui Moly supply',
       guideLiquiSupplyDesc: 'Genuine oils and additives',

@@ -256,7 +256,7 @@ ${alts}
       </div>
     </section>
   </main>
-  <script src="/assets/scripts/site-loader.js?v=20261230e"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261230f"></script>
   ${bootTag(`bizdavarPageInit(function () {
       renderBreadcrumbs([
         { page: 'home', url: 'index' },
@@ -569,7 +569,7 @@ ${hreflang(item.id)}
     </article>
   </main>
   ${GALLERY_TAG}
-  <script src="/assets/scripts/site-loader.js?v=20261230e"></script>
+  <script src="/assets/scripts/site-loader.js?v=20261230f"></script>
 </body>
 </html>
 `;
