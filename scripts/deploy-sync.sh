@@ -25,9 +25,35 @@ echo "HEAD: $(git rev-parse --short HEAD) — $(git log -1 --format=%s)"
 
 echo "===== BACKUP CURRENT PUBLIC_HTML ====="
 mkdir -p "$BACKUP_DIR"
-tar -czf "$BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz" \
-  -C "/home/$CPANEL_USER" public_html
-echo "Backup: $BACKUP_DIR/bizdavar-public_html-before-sync-$TS.tar.gz"
+KEEP_BACKUPS=3
+BACKUP_PREFIX="$BACKUP_DIR/bizdavar-public_html-before-sync-"
+BACKUP="$BACKUP_PREFIX$TS.tar.gz"
+rm -f -- "$BACKUP_PREFIX"*.tar.gz.partial
+
+# Room for one more backup of the newest size, plus 3 GB for the sync itself.
+LAST_BACKUP=$(ls -1t "$BACKUP_PREFIX"*.tar.gz 2>/dev/null | head -1 || true)
+LAST_KB=$([[ -n "$LAST_BACKUP" ]] && du -k "$LAST_BACKUP" | cut -f1 || echo 5242880)
+FREE_KB=$(df -Pk "$BACKUP_DIR" | awk 'NR==2{print $4}')
+if (( FREE_KB < LAST_KB + 3145728 )); then
+  echo "STOP: only $((FREE_KB / 1048576)) GB free in $BACKUP_DIR; the site was not changed."
+  exit 1
+fi
+
+# tar exits 1 when a live file changes while it is read; the archive is still complete.
+TAR_RC=0
+tar -czf "$BACKUP.partial" -C "/home/$CPANEL_USER" public_html || TAR_RC=$?
+if (( TAR_RC > 1 )) || ! gzip -t "$BACKUP.partial"; then
+  rm -f -- "$BACKUP.partial"
+  echo "STOP: backup failed (tar exit $TAR_RC); the site was not changed."
+  exit 1
+fi
+mv -- "$BACKUP.partial" "$BACKUP"
+echo "Backup: $BACKUP"
+
+# Keep the newest $KEEP_BACKUPS verified backups of this site, remove older ones.
+ls -1t "$BACKUP_PREFIX"*.tar.gz | tail -n +$((KEEP_BACKUPS + 1)) | while IFS= read -r old; do
+  rm -f -- "$old" && echo "Removed old backup: $old"
+done
 
 echo "===== REMOVE STALE /fa PREFIX ONLY (Persian is root) ====="
 rm -rf "$WEB/fa" 2>/dev/null || true
