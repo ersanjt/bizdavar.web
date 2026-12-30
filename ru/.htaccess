@@ -7,6 +7,14 @@
   RewriteRule ^pages/articles/(?:buy-teltonika-iran)(?:\.html)?/?$ https://bizdavar.com/ru/pages/teltonika [R=301,L]
   RewriteRule ^pages/articles/(?:industrial-trade-iran)(?:\.html)?/?$ https://bizdavar.com/ru/pages/products [R=301,L]
   RewriteRule ^(pages/motorcycle/bdv-am-[0-9]+)-[0-9a-f]{6}(?:\.html)?/?$ /ru/$1 [R=302,L]
+  # Motorcycle shop host — this file replaces the root rules for /ru/, so they are repeated here.
+  RewriteCond %{HTTP_HOST} ^(www\.)?bizdavar\.com$ [NC]
+  RewriteRule ^pages/motorcycle([/.]|$) https://shop.bizdavar.com%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^shop\.bizdavar\.com$ [NC]
+  RewriteRule ^(index\.html)?$ https://shop.bizdavar.com/ru/pages/motorcycle/ [R=301,L]
+  RewriteCond %{HTTP_HOST} ^shop\.bizdavar\.com$ [NC]
+  RewriteRule !^pages/motorcycle([/.]|$) https://bizdavar.com%{REQUEST_URI} [R=301,L]
+
 
   # pages/motorcycle/ is the SKU folder. Serve this locale's shop HTML.
   RewriteRule ^pages/motorcycle/?$ /ru/pages/motorcycle.html [END]

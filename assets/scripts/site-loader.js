@@ -115,7 +115,7 @@
   if (!el) return;
 
   var BASE = '/assets/scripts/';
-  var ASSET_VER = '20261230d';
+  var ASSET_VER = '20261230e';
 
   // Inline page boots run before deferred chain scripts; queue until bootstrap.js.
   window.bizdavarPageInit = window.bizdavarPageInit || function (fn) {
@@ -206,4 +206,14 @@
 
   // Web chat integration disabled pending provider-side token revocation.
 
+})();
+
+/* On shop.bizdavar.com "/" is the shop itself, so links to the company home page go to the main host. */
+(function () {
+  if (window.location.hostname !== 'shop.bizdavar.com') return;
+  function toMainHost(event) {
+    var a = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (a && a.hostname === 'shop.bizdavar.com' && /^\/(?:(?:tr|en|ru|ar)\/?)?$/.test(a.pathname)) a.hostname = 'bizdavar.com';
+  }
+  ['pointerdown', 'focusin', 'click'].forEach(function (type) { document.addEventListener(type, toMainHost, true); });
 })();

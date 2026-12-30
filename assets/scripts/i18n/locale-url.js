@@ -5,6 +5,8 @@
  */
 (function () {
   var BASE = 'https://bizdavar.com';
+  /** The motorcycle shop lives on its own host; see scripts/apply-shop-host.js. */
+  var SHOP_BASE = 'https://shop.bizdavar.com';
   var DEFAULT = 'fa';
   var PREFIXED = { tr: true, en: true, ru: true, ar: true, de: true };
   var LOCALES = ['fa', 'tr', 'en', 'ru', 'ar', 'de'];
@@ -111,7 +113,7 @@
     var rel = prettyLocalePath(locale, pagePath);
     if (rel === '/') return BASE + '/';
     if (DIRECTORY_PAGES[normalizePagePath(pagePath)]) rel += '/';
-    return BASE + rel;
+    return (/^\/pages\/motorcycle(?:[/#?]|$)/.test(normalizePagePath(pagePath)) ? SHOP_BASE : BASE) + rel;
   }
 
   /** Global tools: language-only hreflang (any Arabic/English speaker, not one country) and English x-default. */
