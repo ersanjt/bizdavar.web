@@ -17,7 +17,7 @@ function bootBlogPage() {
       if (typeof initBlogPage === 'function') initBlogPage();
       renderGeoStrip('geoStrip', {
         textKey: 'blogPage.geoText',
-        text: 'مقالات تخصصی برای کسب‌وکارهای ایران و ترکیه — بازاریابی دیجیتال، سئو، طراحی وب چندزبانه و تامین تجهیزات صنعتی VEGA.'
+        text: 'مقالات تخصصی برای کسب‌وکارها — بازاریابی دیجیتال، سئو، طراحی وب چندزبانه و تامین تجهیزات صنعتی VEGA.'
       });
       renderRelatedLinks([
         { title: 'طراحی سایت US/EU', url: 'articles/website-design-us-eu', desc: 'از ۹۹ دلار / فاکتور یورو', titleKey: 'blogPage.related.0.title', descKey: 'blogPage.related.0.desc' },

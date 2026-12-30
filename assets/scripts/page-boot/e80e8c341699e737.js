@@ -13,7 +13,7 @@ function bootProductsPage() {
         text: 'محصولات مالکیتی و تامین برندهای صنعتی — مشاوره فنی فارسی از دفاتر در سراسر جهان.'
       });
       renderRelatedLinks([
-        { title: 'خرید VEGAPULS', url: 'articles/buy-vegapuls-iran', desc: 'سنسور سطح ایران', titleKey: 'productsPage.related.0.title', descKey: 'productsPage.related.0.desc' },
+        { title: 'خرید VEGAPULS', url: 'vega', desc: 'سنسور سطح', titleKey: 'productsPage.related.0.title', descKey: 'productsPage.related.0.desc' },
         { title: 'تامین Prosense', url: 'prosense', desc: 'دتکتور گاز و شعله', titleKey: 'productsPage.related.1.title', descKey: 'productsPage.related.1.desc' },
         { title: 'Teltonika GPS', url: 'teltonika', desc: 'Fleet Telematics از $29', titleKey: 'productsPage.related.2.title', descKey: 'productsPage.related.2.desc' },
         { title: 'تماس و استعلام', url: 'contact', desc: 'مشاوره رایگان', titleKey: 'productsPage.related.3.title', descKey: 'productsPage.related.3.desc' }

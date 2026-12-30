@@ -111,7 +111,7 @@ window.BIZDAVAR_LOCALES = {
         productsGo: 'ورود به محصولات',
         supplyNum: '۰۳',
         supplyTitle: 'بازرگانی و تامین صنعتی',
-        supplyDesc: 'خرید VEGA، Gamak، Teltonika، تجهیزات موتورسیکلت و قطعات خودرو برای پروژه ایران — پیش‌فاکتور فارسی',
+        supplyDesc: 'خرید VEGA، Gamak، Teltonika، تجهیزات موتورسیکلت و قطعات خودرو — پیش‌فاکتور فارسی',
         supplyGo: 'ورود به کاتالوگ بازرگانی'
       }
     },
@@ -349,7 +349,7 @@ window.BIZDAVAR_LOCALES = {
     industrial: {
       eyebrow: 'بازرگانی صنعتی بین‌المللی',
       title: 'خرید VEGA، Prosense و برندهای صنعتی',
-      desc: 'سنسور سطح، دتکتور گاز، ردیاب ناوگان و روغن صنعتی — انتخاب مدل، پیش‌فاکتور فارسی و لجستیک تا پروژه ایران',
+      desc: 'سنسور سطح، دتکتور گاز، ردیاب ناوگان و روغن صنعتی — انتخاب مدل، پیش‌فاکتور فارسی و لجستیک با لجستیک بین‌المللی',
       ctaTitle: 'نیاز به مشاوره تامین دارید؟',
       ctaDesc: 'انتخاب مدل، خرید بین‌المللی، حمل و گمرک — پاسخ توسط تیم فنی بیزدوار',
       ctaBtn: 'فرم استعلام تامین',
@@ -366,7 +366,7 @@ window.BIZDAVAR_LOCALES = {
         { name: 'Prosense', title: 'دتکتور گاز و شعله', desc: 'سیستم‌های ثابت و پرتابل با گواهی SIL2 — مناسب معدن، پتروشیمی و پارکینگ', badge: 'ترکیه', tags: ['PQ+', 'SafeVader', 'PPS'], cta: 'سری‌های محصول' },
         { name: 'Teltonika', title: 'GPS و Fleet Telematics', desc: 'ردیاب ناوگان، CAN/OBD، BLE، ویدئو و راهکارهای IoT — FMB920 · FMC650 · FTC305', badge: 'لیتوانی', tags: ['FMB920', 'FTC305', 'DualCam'], cta: 'کاتالوگ Teltonika' },
         { name: 'Gamak', title: 'الکتروموتور صنعتی', desc: 'موتورهای الکتریکی سه‌فاز و تک‌فاز — تامین، مشاوره انتخاب و پشتیبانی فنی', badge: 'ترکیه', tags: ['IE2/IE3', 'فلنج‌دار', 'پروژه‌ای'], cta: 'اطلاعات Gamak' },
-        { name: 'Pneumatic', title: 'پنوماتیک صنعتی', desc: 'سیلندر، شیر برقی، واحد مراقبت هوا، سنسور مغناطیسی و گریپر برای خطوط تولید ایران', badge: 'ترکیه', tags: ['واحد مراقبت', 'سیلندر', 'شیر برقی'], cta: 'کاتالوگ پنوماتیک' },
+        { name: 'Pneumatic', title: 'پنوماتیک صنعتی', desc: 'سیلندر، شیر برقی، واحد مراقبت هوا، سنسور مغناطیسی و گریپر برای خطوط تولید', badge: 'ترکیه', tags: ['واحد مراقبت', 'سیلندر', 'شیر برقی'], cta: 'کاتالوگ پنوماتیک' },
         { name: 'Teraoka', title: 'ترازو و تجهیزات فروشگاهی', desc: 'تامین کامل محصولات Teraoka Seiko — ترازو، برچسب‌زن، POS و تجهیزات فروشگاهی و صنعتی', badge: 'ژاپن', tags: ['Scales', 'Labeling', 'POS'], cta: 'مشاهده برند' },
         { name: 'Liqui Moly', title: 'روغن و افزودنی خودرو', desc: 'روغن موتور، Octane Plus، افزودنی دیزل و مراقبت خودرو — قیمت نمایشی دلاری', badge: 'آلمان', tags: ['Octane Plus', 'Top Tec', '5W-30'], cta: 'کاتالوگ و قیمت' },
         { name: 'Blue Print', title: 'قطعات یدکی خودرو', desc: 'فیلتر، ترمز، کلاچ و جلوبندی برای خودروهای آسیایی — تامین همه کشورها', badge: 'آلمان', tags: ['فیلتر', 'ترمز', 'کلاچ'], cta: 'کاتالوگ Blue Print' },
@@ -493,7 +493,7 @@ window.BIZDAVAR_LOCALES = {
       fastBtn: 'مشاهده پلن‌ها',
       aboutTag: 'درباره ما',
       aboutTitle: 'بیزدوار گروپ — بازرگانی صنعتی و خدمات دیجیتال',
-      aboutP1: 'بیشتر مشتری‌های ما در ایران خریدار بخش بازرگانی هستند: VEGA، Gamak، Teltonika، تجهیزات موتورسیکلت و قطعات خودرو. کنار آن سایت، بازاریابی و نرم‌افزارهایی مثل FXGuard می‌سازیم.',
+      aboutP1: 'بخش بازرگانی ما VEGA، Gamak، Teltonika، تجهیزات موتورسیکلت و قطعات خودرو را تامین می‌کند. کنار آن سایت، بازاریابی و نرم‌افزارهایی مثل FXGuard می‌سازیم.',
       aboutP2: 'زیرساخت دیجیتال، مدیریت دامنه، SSL و امنیت نیز بخشی از خدمات ماست — میزبانی و دامنه بین‌المللی از طریق <a href="https://netinode.net/" class="service-card__link" target="_blank" rel="noopener noreferrer">Netinode</a>.',
       aboutHeroImage: 'assets/images/content/home-about.webp',
       aboutHeroAlt: 'سنسور صنعتی و داشبورد دیجیتال روی میز کار بیزدوار',
@@ -608,7 +608,7 @@ window.BIZDAVAR_LOCALES = {
       contact: {
         crumb: 'تماس',
         seoTitle: 'استعلام قیمت VEGA و Prosense | واتساپ بیزدوار',
-        seoDescription: 'استعلام سنسور VEGA، دتکتور Prosense، Teltonika یا Liqui Moly برای پروژه ایران — فرم یا واتساپ فارسی.'
+        seoDescription: 'استعلام سنسور VEGA، دتکتور Prosense، Teltonika یا Liqui Moly — فرم یا واتساپ فارسی.'
       },
       fast: { crumb: 'Fast Web Studio' },
       customWebApp: { crumb: 'وب و اپ اختصاصی' },
@@ -1125,7 +1125,7 @@ window.BIZDAVAR_LOCALES = {
       pathEyebrow: 'Üç iş yolu',
       pathTitle: 'Nereden başlayalım?',
       pathDesc: 'Endüstriyel tedarik, Bizdavar ürünleri veya dijital hizmetler — doğru yolu seçin',
-      pathSupplyAlt: 'İran projesi için hazır enstrümantasyon ekipmanı',
+      pathSupplyAlt: 'Projeler için hazır enstrümantasyon ekipmanı',
       pathProductsAlt: 'WhatsApp CRM ve Bizdavar yazılım ürünleri',
       pathDigitalAlt: 'Web, uygulama ve dijital pazarlama stüdyosu',
       svcDmImgAlt: 'Dijital pazarlama ve reklam',
@@ -1184,7 +1184,7 @@ window.BIZDAVAR_LOCALES = {
       fastBtn: 'Planları gör',
       aboutTag: 'Hakkımızda',
       aboutTitle: 'Bizdavar Group — büyüme ortağınız',
-      aboutP1: 'İran’daki müşterilerimizin çoğu endüstriyel tedarik alıyor: VEGA, Gamak, Teltonika, motosiklet ekipmanı ve oto yedek parça. Yanında web, pazarlama ve FXGuard gibi yazılımlar üretiyoruz.',
+      aboutP1: 'Ticaret tarafımız şunları tedarik eder: VEGA, Gamak, Teltonika, motosiklet ekipmanı ve oto yedek parça. Yanında web, pazarlama ve FXGuard gibi yazılımlar üretiyoruz.',
       aboutP2: 'Dijital altyapı, domain, SSL ve güvenlik de hizmetlerimiz arasında — uluslararası hosting ve domain için <a href="https://netinode.net/" class="service-card__link" target="_blank" rel="noopener noreferrer">Netinode</a>.',
       aboutHeroImage: 'assets/images/content/home-about.webp',
       aboutHeroAlt: 'Endüstriyel sensör ve dijital pano — Bizdavar çalışma masası',
@@ -1211,11 +1211,6 @@ window.BIZDAVAR_LOCALES = {
     blogPosts: [
       { title: 'Avrupa ve ABD için İngilizce web tasarım — USD veya EUR fatura', excerpt: '5 günde $99’dan, Stripe ve ABD/AB müşteri için USD/EUR fatura.', category: 'Web tasarım' },
       { title: 'ABD ve AB için dijital pazarlama — USD ve EUR bütçe', excerpt: 'Google Ads, Meta ve LinkedIn — USD/EUR fatura ve GA4.', category: 'Dijital pazarlama' },
-      { title: 'İran’da VEGAPULS 6X satın al — fiyat, sipariş kodu, teklif', excerpt: 'Orijinal radar seviye sensörünü İran tankı için nasıl alırsınız — Farsça proforma.', category: 'Endüstriyel ekipman' },
-      { title: 'İran’da VEGA fiyat teklifi — ne göndermelisiniz', excerpt: 'Alıcı kontrol listesi: tank, ortam, Ex/SIL ve etiket fotoğrafı.', category: 'Endüstriyel ekipman' },
-      { title: 'İran’da Prosense gaz dedektörü — PQ, SafeVader ve SIL', excerpt: 'Petrol ve HVAC için orijinal gaz dedektörü — WhatsApp teklifi.', category: 'Endüstriyel ekipman' },
-      { title: 'İran’da endüstriyel ticaret — VEGA, Prosense ve orijinal markalar', excerpt: 'Ölçüm, gaz güvenliği, GPS ve yağ için tek Farsça iletişim.', category: 'Endüstriyel ekipman' },
-      { title: 'İran’da Teltonika FMB920 — 29$’dan', excerpt: 'İran filoları için orijinal GPS — FMB920, FMC650 ve DualCam.', category: 'Endüstriyel ekipman' },
       { title: 'İran’da Gamak motor — kW, flanş, teklif', excerpt: 'Pompa ve hat için orijinal motor — Farsça proforma.', category: 'Endüstriyel ekipman' },
       { title: 'İran’da Digi System terazi ve POS', excerpt: 'Orijinal terazi ve kasa — Farsça proforma.', category: 'Endüstriyel ekipman' },
       { title: 'İran’da Teraoka terazi — deli ve POS', excerpt: 'Orijinal Teraoka Seiko — mağaza ve mutfak.', category: 'Endüstriyel ekipman' }
@@ -1832,7 +1827,7 @@ window.BIZDAVAR_LOCALES = {
       pathEyebrow: 'Three ways to start',
       pathTitle: 'Where should we begin?',
       pathDesc: 'Industrial supply, Bizdavar products or digital services — pick the right path',
-      pathSupplyAlt: 'Instrumentation ready for Iran project delivery',
+      pathSupplyAlt: 'Instrumentation ready for project delivery',
       pathProductsAlt: 'WhatsApp CRM and Bizdavar software products',
       pathDigitalAlt: 'Website, app and digital marketing studio',
       svcDmImgAlt: 'Digital marketing and advertising',
@@ -1891,7 +1886,7 @@ window.BIZDAVAR_LOCALES = {
       fastBtn: 'View plans',
       aboutTag: 'About us',
       aboutTitle: 'Bizdavar Group — your growth partner',
-      aboutP1: 'Most of our Iran clients buy industrial supply: VEGA, Gamak, Teltonika, motorcycle gear and car parts. Alongside that we build websites, marketing, and software like FXGuard.',
+      aboutP1: 'Our trading side supplies VEGA, Gamak, Teltonika, motorcycle gear and car parts. Alongside that we build websites, marketing, and software like FXGuard.',
       aboutP2: 'Digital infrastructure, domains, SSL, and security are also part of our services — international hosting and domains via <a href="https://netinode.net/" class="service-card__link" target="_blank" rel="noopener noreferrer">Netinode</a>.',
       aboutHeroImage: 'assets/images/content/home-about.webp',
       aboutHeroAlt: 'Industrial sensors and a digital dashboard on a Bizdavar work desk',
@@ -1917,11 +1912,6 @@ window.BIZDAVAR_LOCALES = {
     blogPosts: [
       { title: 'English website design for US and EU businesses — billed in USD or EUR', excerpt: '5-day plans from $99 / ~€90, Stripe, Zoom/Meet and invoices in dollars or euros.', category: 'Web design' },
       { title: 'Digital marketing for US and EU markets — budgets in USD and EUR', excerpt: 'Google Ads, Meta and LinkedIn with USD/EUR billing and GA4 reporting.', category: 'Digital marketing' },
-      { title: 'Buy VEGAPULS 6X in Iran — price, order code and quote', excerpt: 'How to buy a genuine radar level sensor for an Iran tank — Persian proforma.', category: 'Industrial equipment' },
-      { title: 'VEGA sensor quote in Iran — what to send', excerpt: 'Buyer checklist: tank, media, Ex/SIL and nameplate photo.', category: 'Industrial equipment' },
-      { title: 'Buy Prosense gas detectors in Iran — PQ, SafeVader and SIL', excerpt: 'Genuine industrial gas detectors for oil and HVAC — WhatsApp quote.', category: 'Industrial equipment' },
-      { title: 'Industrial trade in Iran — VEGA, Prosense and genuine brands', excerpt: 'One Persian contact for instrumentation, gas safety, GPS and oils.', category: 'Industrial equipment' },
-      { title: 'Buy Teltonika FMB920 in Iran — from $29', excerpt: 'Genuine GPS for Iran fleets — FMB920, FMC650 and DualCam.', category: 'Industrial equipment' },
       { title: 'Buy Gamak motors in Iran — kW, flange, quote', excerpt: 'Genuine motors for pumps and lines — Persian proforma.', category: 'Industrial equipment' },
       { title: 'Buy Digi System scales and POS in Iran', excerpt: 'Genuine scales and checkout — Persian proforma.', category: 'Industrial equipment' },
       { title: 'Buy Teraoka scales in Iran — deli and POS', excerpt: 'Genuine Teraoka Seiko for stores and kitchens.', category: 'Industrial equipment' }

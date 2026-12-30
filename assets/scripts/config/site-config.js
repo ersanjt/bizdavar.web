@@ -435,56 +435,6 @@ window.BIZDAVAR_CONFIG = {
       relatedService: 'pages/services.html#digital-marketing'
     },
     {
-      slug: 'pages/articles/buy-vegapuls-iran.html',
-      title: 'خرید VEGAPULS 6X در ایران — قیمت، کد سفارش و استعلام',
-      excerpt: 'چطور سنسور سطح راداری اصل برای مخزن ایران بخرید — پیش‌فاکتور فارسی و واتساپ.',
-      category: 'تجهیزات صنعتی',
-      catId: 'industrial',
-      date: '2026-08-29',
-      image: 'assets/images/vega/product-vegapuls-6x-photo.webp',
-      relatedService: 'pages/vega.html'
-    },
-    {
-      slug: 'pages/articles/vega-quote-iran.html',
-      title: 'استعلام قیمت سنسور VEGA در ایران — چه اطلاعاتی بفرستید',
-      excerpt: 'چک‌لیست خریدار: مخزن، رسانه، Ex/SIL و عکس پلاک برای پیش‌فاکتور دقیق.',
-      category: 'تجهیزات صنعتی',
-      catId: 'industrial',
-      date: '2026-08-29',
-      image: 'assets/images/vega/product-vegabar-39.png',
-      relatedService: 'pages/vega.html'
-    },
-    {
-      slug: 'pages/articles/buy-prosense-iran.html',
-      title: 'خرید دتکتور گاز Prosense در ایران — PQ، SafeVader و SIL',
-      excerpt: 'دتکتور گاز صنعتی اصل برای نفت، پتروشیمی و HVAC — استعلام واتساپ فارسی.',
-      category: 'تجهیزات صنعتی',
-      catId: 'industrial',
-      date: '2026-08-28',
-      image: 'assets/images/prosense/series-pq.webp',
-      relatedService: 'pages/prosense.html'
-    },
-    {
-      slug: 'pages/articles/industrial-trade-iran.html',
-      title: 'بازرگانی تجهیزات صنعتی در ایران — VEGA، Prosense و برندهای اصل',
-      excerpt: 'یک نقطه تماس فارسی برای ابزار دقیق، ایمنی گاز، ردیاب و روغن صنعتی.',
-      category: 'تجهیزات صنعتی',
-      catId: 'industrial',
-      date: '2026-08-27',
-      image: 'assets/images/content/supply-hero.jpg',
-      relatedService: 'pages/products.html#supply'
-    },
-    {
-      slug: 'pages/articles/buy-teltonika-iran.html',
-      title: 'خرید ردیاب Teltonika FMB920 در ایران — از ۲۹ دلار',
-      excerpt: 'ردیاب GPS اصل برای ناوگان ایران — FMB920، FMC650 و DualCam.',
-      category: 'تجهیزات صنعتی',
-      catId: 'industrial',
-      date: '2026-08-26',
-      image: 'assets/images/teltonika/products/fmb920.png',
-      relatedService: 'pages/teltonika.html'
-    },
-    {
       slug: 'pages/articles/buy-gamak-iran.html',
       title: 'خرید الکتروموتور Gamak در ایران — توان، فلنج و استعلام',
       excerpt: 'موتور اصل برای پمپ، فن و خط تولید — kW، دور، B3/B5 و پیش‌فاکتور فارسی.',
@@ -513,16 +463,6 @@ window.BIZDAVAR_CONFIG = {
       date: '2026-08-29',
       image: 'assets/images/teraoka/hero/teraoka-luxeed-hero.webp',
       relatedService: 'pages/teraoka.html'
-    },
-    {
-      slug: 'pages/articles/vega-supply-iran.html',
-      title: 'تامین سنسور VEGA برای پروژه‌های ایران — از مشاوره تا تحویل',
-      excerpt: 'مشاوره فارسی، پیش‌فاکتور شفاف و لجستیک بین‌المللی VEGA اصل برای پروژه‌های صنعتی.',
-      category: 'تجهیزات صنعتی',
-      catId: 'industrial',
-      date: '2026-07-29',
-      image: 'assets/images/vega/slides/value-process-safety.jpg',
-      relatedService: 'pages/vega.html'
     },
     {
       slug: 'pages/articles/multilingual-web-iran-turkey.html',
@@ -799,7 +739,7 @@ window.BIZDAVAR_CONFIG = {
     {
       name: 'Pneumatic',
       title: 'پنوماتیک صنعتی',
-      desc: 'سیلندر، شیر برقی، واحد مراقبت هوا، سنسور مغناطیسی و گریپر برای خطوط تولید ایران',
+      desc: 'سیلندر، شیر برقی، واحد مراقبت هوا، سنسور مغناطیسی و گریپر برای خطوط تولید',
       logo: 'assets/images/brand/bizdavar-logo.png',
       photo: 'assets/images/enpo/1759141902.webp',
       url: 'pages/pneumatic',

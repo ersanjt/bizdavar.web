@@ -1,6 +1,6 @@
 # Bizdavar Group
 
-> English websites and ads for US & EU (invoiced USD or EUR, from $99 / ~€90), owned products, and industrial supply to Iran and Russia (VEGA, Prosense, Liqui Moly, Blue Print) since 2013.
+> English websites and ads for US & EU (invoiced USD or EUR, from $99 / ~€90), owned products, and industrial supply since 2013. Sensors, gas detectors, instrumentation and GPS trackers are not sold to Iran or Russia, directly or through another country.
 > Turkish, Istanbul: website design, content production, digital marketing, and AI-assisted business systems tied to that work. Bizdavar does not train a general-purpose model. Quote on WhatsApp +90 501 067 6486 or info@bizdavar.com. Canonical page: https://bizdavar.com/tr/pages/services#istanbul-dijital
 > CCTV and building wiring are delivered in Tabriz, not Istanbul.
 > Persian is the default (x-default). English, Turkish, Russian and Arabic are full locales.
@@ -381,13 +381,6 @@
 - [Russian](https://bizdavar.com/ru/pages/articles/about-bizdavar-group)
 - [Arabic](https://bizdavar.com/ar/pages/articles/about-bizdavar-group)
 
-### /pages/articles/vega-supply-iran
-- [Persian](https://bizdavar.com/pages/articles/vega-supply-iran)
-- [Turkish](https://bizdavar.com/tr/pages/articles/vega-supply-iran)
-- [English](https://bizdavar.com/en/pages/articles/vega-supply-iran)
-- [Russian](https://bizdavar.com/ru/pages/articles/vega-supply-iran)
-- [Arabic](https://bizdavar.com/ar/pages/articles/vega-supply-iran)
-
 ### /pages/articles/multilingual-web-iran-turkey
 - [Persian](https://bizdavar.com/pages/articles/multilingual-web-iran-turkey)
 - [Turkish](https://bizdavar.com/tr/pages/articles/multilingual-web-iran-turkey)
@@ -458,33 +451,12 @@
 - [Russian](https://bizdavar.com/ru/pages/articles/buy-gamak-iran)
 - [Arabic](https://bizdavar.com/ar/pages/articles/buy-gamak-iran)
 
-### /pages/articles/buy-prosense-iran
-- [Persian](https://bizdavar.com/pages/articles/buy-prosense-iran)
-- [Turkish](https://bizdavar.com/tr/pages/articles/buy-prosense-iran)
-- [English](https://bizdavar.com/en/pages/articles/buy-prosense-iran)
-- [Russian](https://bizdavar.com/ru/pages/articles/buy-prosense-iran)
-- [Arabic](https://bizdavar.com/ar/pages/articles/buy-prosense-iran)
-
-### /pages/articles/buy-teltonika-iran
-- [Persian](https://bizdavar.com/pages/articles/buy-teltonika-iran)
-- [Turkish](https://bizdavar.com/tr/pages/articles/buy-teltonika-iran)
-- [English](https://bizdavar.com/en/pages/articles/buy-teltonika-iran)
-- [Russian](https://bizdavar.com/ru/pages/articles/buy-teltonika-iran)
-- [Arabic](https://bizdavar.com/ar/pages/articles/buy-teltonika-iran)
-
 ### /pages/articles/buy-teraoka-iran
 - [Persian](https://bizdavar.com/pages/articles/buy-teraoka-iran)
 - [Turkish](https://bizdavar.com/tr/pages/articles/buy-teraoka-iran)
 - [English](https://bizdavar.com/en/pages/articles/buy-teraoka-iran)
 - [Russian](https://bizdavar.com/ru/pages/articles/buy-teraoka-iran)
 - [Arabic](https://bizdavar.com/ar/pages/articles/buy-teraoka-iran)
-
-### /pages/articles/buy-vegapuls-iran
-- [Persian](https://bizdavar.com/pages/articles/buy-vegapuls-iran)
-- [Turkish](https://bizdavar.com/tr/pages/articles/buy-vegapuls-iran)
-- [English](https://bizdavar.com/en/pages/articles/buy-vegapuls-iran)
-- [Russian](https://bizdavar.com/ru/pages/articles/buy-vegapuls-iran)
-- [Arabic](https://bizdavar.com/ar/pages/articles/buy-vegapuls-iran)
 
 ### /pages/articles/digital-marketing-us-eu
 - [Persian](https://bizdavar.com/pages/articles/digital-marketing-us-eu)
@@ -514,13 +486,6 @@
 - [Russian](https://bizdavar.com/ru/pages/articles/field-tech-services)
 - [Arabic](https://bizdavar.com/ar/pages/articles/field-tech-services)
 
-### /pages/articles/industrial-trade-iran
-- [Persian](https://bizdavar.com/pages/articles/industrial-trade-iran)
-- [Turkish](https://bizdavar.com/tr/pages/articles/industrial-trade-iran)
-- [English](https://bizdavar.com/en/pages/articles/industrial-trade-iran)
-- [Russian](https://bizdavar.com/ru/pages/articles/industrial-trade-iran)
-- [Arabic](https://bizdavar.com/ar/pages/articles/industrial-trade-iran)
-
 ### /pages/articles/liqui-moly-supply-iran
 - [Persian](https://bizdavar.com/pages/articles/liqui-moly-supply-iran)
 - [Turkish](https://bizdavar.com/tr/pages/articles/liqui-moly-supply-iran)
@@ -534,13 +499,6 @@
 - [English](https://bizdavar.com/en/pages/articles/prosense-gas-detection)
 - [Russian](https://bizdavar.com/ru/pages/articles/prosense-gas-detection)
 - [Arabic](https://bizdavar.com/ar/pages/articles/prosense-gas-detection)
-
-### /pages/articles/vega-quote-iran
-- [Persian](https://bizdavar.com/pages/articles/vega-quote-iran)
-- [Turkish](https://bizdavar.com/tr/pages/articles/vega-quote-iran)
-- [English](https://bizdavar.com/en/pages/articles/vega-quote-iran)
-- [Russian](https://bizdavar.com/ru/pages/articles/vega-quote-iran)
-- [Arabic](https://bizdavar.com/ar/pages/articles/vega-quote-iran)
 
 ### /pages/articles/marvi-society-ios-app
 - [Persian](https://bizdavar.com/pages/articles/marvi-society-ios-app)
