@@ -45,11 +45,17 @@ User-agent: Bytespider
 Allow: /
 
 Sitemap: ${BASE}/sitemap.xml
-Sitemap: ${BASE}/sitemap-motorcycle.xml
 
 # Yandex host preference
 Host: ${BASE}
 `;
 
 fs.writeFileSync(OUT, content, 'utf8');
+
+// shop.bizdavar.com shares the document root; .htaccess serves this file as its robots.txt.
+const MOTO = 'https://shop.bizdavar.com';
+const motoContent = content
+  .replaceAll(BASE, MOTO)
+  .replace(`${MOTO}/sitemap.xml`, `${MOTO}/sitemap-motorcycle.xml`);
+fs.writeFileSync(path.join(__dirname, '..', 'robots-shop.txt'), motoContent, 'utf8');
 console.log('Wrote robots.txt');

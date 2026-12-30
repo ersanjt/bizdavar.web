@@ -200,11 +200,11 @@
 - [Arabic](https://bizdavar.com/ar/pages/auto-moto)
 
 ### /pages/motorcycle/
-- [Persian](https://bizdavar.com/pages/motorcycle/)
-- [Turkish](https://bizdavar.com/tr/pages/motorcycle/)
-- [English](https://bizdavar.com/en/pages/motorcycle/)
-- [Russian](https://bizdavar.com/ru/pages/motorcycle/)
-- [Arabic](https://bizdavar.com/ar/pages/motorcycle/)
+- [Persian](https://shop.bizdavar.com/pages/motorcycle/)
+- [Turkish](https://shop.bizdavar.com/tr/pages/motorcycle/)
+- [English](https://shop.bizdavar.com/en/pages/motorcycle/)
+- [Russian](https://shop.bizdavar.com/ru/pages/motorcycle/)
+- [Arabic](https://shop.bizdavar.com/ar/pages/motorcycle/)
 
 ### /pages/car-parts
 - [Persian](https://bizdavar.com/pages/car-parts)
