@@ -16,7 +16,7 @@ renderBreadcrumbs([
             textKey: 'vegaPage.geoText',
             text: 'تامین اصل سنسور VEGA برای پروژه‌های فارسی‌زبان — مشاوره فنی چندزبانه، پیش‌فاکتور شفاف و لجستیک تا مقصد پروژه.'
           });
-          renderRelatedLinks([{"title":"راهنمای خرید VEGAPULS","url":"articles/buy-vegapuls-iran","desc":"قیمت و کد سفارش","titleKey":"vegaPage.related.0.title","descKey":"vegaPage.related.0.desc"},{"title":"محصولات Prosense","url":"prosense","desc":"دتکتور گاز و شعله","titleKey":"vegaPage.related.1.title","descKey":"vegaPage.related.1.desc"},{"title":"کاتالوگ محصولات","url":"products#supply","desc":"مشاوره و تامین","titleKey":"vegaPage.related.2.title","descKey":"vegaPage.related.2.desc"},{"title":"تماس و استعلام","url":"contact","desc":"مشاوره رایگان","titleKey":"vegaPage.related.3.title","descKey":"vegaPage.related.3.desc"}]);
+          renderRelatedLinks([{"title":"راهنمای خرید VEGAPULS","url":"vega","desc":"قیمت و کد سفارش","titleKey":"vegaPage.related.0.title","descKey":"vegaPage.related.0.desc"},{"title":"محصولات Prosense","url":"prosense","desc":"دتکتور گاز و شعله","titleKey":"vegaPage.related.1.title","descKey":"vegaPage.related.1.desc"},{"title":"کاتالوگ محصولات","url":"products#supply","desc":"مشاوره و تامین","titleKey":"vegaPage.related.2.title","descKey":"vegaPage.related.2.desc"},{"title":"تماس و استعلام","url":"contact","desc":"مشاوره رایگان","titleKey":"vegaPage.related.3.title","descKey":"vegaPage.related.3.desc"}]);
           injectJsonLdProductList();
             setupWhatsappLinks();
     });

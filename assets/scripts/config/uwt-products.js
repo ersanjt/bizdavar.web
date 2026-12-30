@@ -32,7 +32,7 @@
       since: 'از سال ۱۹۷۷ · آلمان',
       origin: 'بتسیگاو — آلمان',
       officialUrl: 'https://www.uwtgroup.com/en/',
-      descriptionFa: 'بیزدوار گروپ تامین‌کننده سنسور سطح اصل UWT برای سیلو، مخزن و خطوط فرآیند در ایران است. سوئیچ سطح (Rotonivo، Vibranivo، Capanivo) و اندازه‌گیری پیوسته (NivoRadar، NivoGuide) — با پیش‌فاکتور شفاف و مشاوره فارسی.',
+      descriptionFa: 'بیزدوار گروپ تامین‌کننده سنسور سطح اصل UWT برای سیلو، مخزن و خطوط فرآیند است. سوئیچ سطح (Rotonivo، Vibranivo، Capanivo) و اندازه‌گیری پیوسته (NivoRadar، NivoGuide) — با پیش‌فاکتور شفاف و مشاوره فارسی.',
       heroStats: [
         { value: '۱۹۷۷', label: 'تأسیس در آلمان' },
         { value: 'SIL 2', label: 'گواهی ایمنی' },
@@ -347,9 +347,9 @@
     ],
 
     iranIndustries: [
-      { name: 'سیمان و مصالح', desc: 'Rotonivo و NivoRadar برای سیلو کلینکر، سیمان و سنگ‌دانه', image: U + 'product-rn3001.jpg', imageAlt: 'UWT Rotonivo for cement silos Iran', icon: 'factory' },
+      { name: 'سیمان و مصالح', desc: 'Rotonivo و NivoRadar برای سیلو کلینکر، سیمان و سنگ‌دانه', image: U + 'product-rn3001.jpg', imageAlt: 'UWT Rotonivo for cement silos', icon: 'factory' },
       { name: 'غذا و غلات', desc: 'Vibranivo و Rotonivo — سیلو آرد، شکر، خوراک دام', image: U + 'product-vn1020.jpg', imageAlt: 'UWT Vibranivo for food and grain silos', icon: 'globe' },
-      { name: 'پتروشیمی و شیمیایی', desc: 'NivoGuide و NivoRadar — مخزن مایع، Ex و SIL', image: U + 'product-ng8200.jpg', imageAlt: 'UWT NivoGuide for chemical tanks Iran', icon: 'barrel' },
+      { name: 'پتروشیمی و شیمیایی', desc: 'NivoGuide و NivoRadar — مخزن مایع، Ex و SIL', image: U + 'product-ng8200.jpg', imageAlt: 'UWT NivoGuide for chemical tanks', icon: 'barrel' },
       { name: 'پلاستیک و پلیمر', desc: 'سوئیچ پدل و رادار برای گرانول و پودر پلیمر', image: U + 'product-solido500.png', imageAlt: 'UWT Solido paddle switch for plastics silos', icon: 'factory' },
       { name: 'آب و فاضلاب', desc: 'رادار بدون تماس برای مخزن آب و حوضچه', image: U + 'product-nr7200.jpg', imageAlt: 'UWT NivoRadar for water and wastewater', icon: 'droplet' },
       { name: 'انرژی و نیروگاه', desc: 'سطح زغال، خاکستر و سوخت — شرایط سخت غبار', image: U + 'product-nr4100.jpg', imageAlt: 'UWT NivoRadar for power plant silos', icon: 'bolt' }
@@ -387,7 +387,7 @@
       { title: 'مشاوره انتخاب سنسور', desc: 'پدل، لرزشی، خازنی یا رادار — بر اساس دیتاشیت UWT' },
       { title: 'جایگزینی مدل موجود', desc: 'تطبیق اتصال فرآیند، طول پروب و خروجی سیگنال' },
       { title: 'پیش‌فاکتور رسمی', desc: 'قیمت، lead time و شرایط حمل در یک سند' },
-      { title: 'لجستیک تا ایران', desc: 'از کارخانه UWT تا تحویل پروژه' },
+      { title: 'لجستیک بین‌المللی', desc: 'از کارخانه UWT تا تحویل پروژه' },
       { title: 'پشتیبانی فارسی', desc: 'info@bizdavar.com و واتساپ — یک نقطه تماس' }
     ],
 
@@ -396,7 +396,7 @@
       { q: 'Rotonivo یا Vibranivo؟', a: 'Rotonivo پدل دوار برای جامدات فله و شرایط سخت دما است. Vibranivo چنگال/میله لرزشی برای پودر سبک و مواد غذایی مناسب‌تر است. نوع ماده را بفرستید تا مدل پیشنهاد شود.' },
       { q: 'NivoRadar با VEGAPULS چه فرقی دارد؟', a: 'هر دو رادار سطح بدون تماس هستند. UWT روی جامدات فله و سیلو تمرکز دارد؛ VEGA روی فرآیند مایع و فشار هم قوی است. بیزدوار هر دو برند را تامین می‌کند — شرایط مخزن را بفرستید.' },
       { q: 'گواهی Ex و SIL دارید؟', a: 'سری‌های UWT با ATEX، IECEx و بخشی با SIL 2 عرضه می‌شوند. نیاز Zone و SIL را در استعلام بنویسید.' },
-      { q: 'زمان تحویل به ایران؟', a: 'معمولاً ۳ تا ۸ هفته بسته به مدل و موجودی. زمان دقیق در پیش‌فاکتور.' },
+      { q: 'زمان تحویل چقدر است؟', a: 'معمولاً ۳ تا ۸ هفته بسته به مدل و موجودی. زمان دقیق در پیش‌فاکتور.' },
       { q: 'برای مایعات هم سنسور دارید؟', a: 'بله — NivoRadar سری مایع، NivoGuide TDR، Vibranivo VN 7 (چنگال مایع) و سوئیچ‌های خازنی.' },
       { q: 'قیمت Solido 500-LAA 24V چقدر است؟', a: 'قیمت فروش Solido® 500-LAA 24V برابر ۲۸۵ یورو است. پیش‌فاکتور رسمی شامل lead time و شرایط حمل جداگانه صادر می‌شود.' },
       { q: 'قیمت ELS-R1 230 VAC چقدر است؟', a: 'قیمت فروش UWT ELS-R1 230 VAC برابر ۱۸۰ یورو است. پیش‌فاکتور رسمی شامل lead time و شرایط حمل جداگانه صادر می‌شود.' }

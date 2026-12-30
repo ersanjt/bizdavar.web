@@ -4,24 +4,6 @@
  */
 (function () {
   var en = {
-    'vega-supply-iran':
-      '<img src="/assets/images/vega/slides/value-process-safety.jpg" alt="VEGA sensors and instrumentation in an industrial environment" class="article__img" loading="lazy" width="768" height="400">' +
-      '<p>Oil, petrochemical, water and food projects in Iran need reliable level, pressure and switch sensors. Bizdavar Group supplies genuine <a href="/en/pages/vega">VEGA products</a> with Persian consulting, precise order codes and international logistics — with offices in <strong>worldwide</strong>.</p>' +
-      '<h2>1. Why supply through Bizdavar?</h2>' +
-      '<p>A transparent supply channel, clear foreign-currency proforma and coordinated shipping to your project — instead of ambiguous grey-market purchases. Our multilingual technical team helps you choose the right model for your process (Ex/SIL and tank conditions).</p>' +
-      '<h2>2. From inquiry to delivery</h2>' +
-      '<ol>' +
-      '<li>Process, tank and Ex/SIL requirements</li>' +
-      '<li>Model recommendation (e.g. VEGAPULS, VEGABAR, VEGAPOINT) and order code</li>' +
-      '<li>Proforma and delivery window</li>' +
-      '<li>Order, shipping and installation support</li>' +
-      '</ol>' +
-      '<p>See the buying path in <a href="/en/pages/products#supply">industrial services</a> and the <a href="/en/pages/vega">VEGA catalog</a>.</p>' +
-      '<h2>3. Complementary brands</h2>' +
-      '<p>Alongside VEGA we also supply <a href="/en/pages/prosense">Prosense</a> for gas and flame, <a href="/en/pages/teltonika">Teltonika</a> for fleet and <a href="/en/pages/gamak">Gamak</a> for electric motors — one contact for B2B projects.</p>' +
-      '<h2>4. Start your inquiry</h2>' +
-      '<p>Send product name, quantity and process conditions via the <a href="/en/pages/contact">contact form</a> or Persian WhatsApp. We respond during business hours.</p>',
-
     'multilingual-web-iran-turkey':
       '<img src="/assets/images/brand/bizdavar-logo-square.png" alt="Bizdavar — multilingual website fa / tr / en" class="article__img" loading="lazy" width="768" height="400">' +
       '<p>Businesses active in both <strong>Iran</strong> and <strong>Turkey</strong> need a site that handles Persian RTL, Turkish/English LTR, local WhatsApp numbers and hreflang SEO correctly. Bizdavar Group implements this pattern in its own projects and for clients — with offices in worldwide.</p>' +
@@ -197,24 +179,6 @@
   };
 
   var tr = {
-    'vega-supply-iran':
-      '<img src="/assets/images/vega/slides/value-process-safety.jpg" alt="Endüstriyel ortamda VEGA sensör ve ölçüm cihazları" class="article__img" loading="lazy" width="768" height="400">' +
-      '<p>İran\'daki petrol, petrokimya, su ve gıda projeleri güvenilir seviye, basınç ve switch sensörlerine ihtiyaç duyar. Bizdavar Group, Farsça danışmanlık, doğru sipariş kodu ve uluslararası lojistik ile orijinal <a href="/tr/pages/vega">VEGA ürünleri</a> tedarik eder — <strong>dünya genelinde</strong> ofisleriyle.</p>' +
-      '<h2>1. Neden Bizdavar üzerinden tedarik?</h2>' +
-      '<p>Şeffaf tedarik kanalı, net döviz proforması ve projeye kadar koordineli nakliye — belirsiz gri pazar alımları yerine. Çok dilli teknik ekibimiz, süreç için doğru modeli (Ex/SIL ve tank koşulları) seçmenize yardımcı olur.</p>' +
-      '<h2>2. Talepten teslimata</h2>' +
-      '<ol>' +
-      '<li>Süreç, tank ve Ex/SIL koşulları</li>' +
-      '<li>Model önerisi (ör. VEGAPULS, VEGABAR, VEGAPOINT) ve sipariş kodu</li>' +
-      '<li>Proforma ve teslimat süresi</li>' +
-      '<li>Sipariş, nakliye ve montaj desteği</li>' +
-      '</ol>' +
-      '<p>Satın alma yolu <a href="/tr/pages/products#supply">endüstriyel hizmetler</a> ve <a href="/tr/pages/vega">VEGA kataloğu</a> sayfalarında.</p>' +
-      '<h2>3. Tamamlayıcı markalar</h2>' +
-      '<p>VEGA\'nın yanı sıra gaz ve alev için <a href="/tr/pages/prosense">Prosense</a>, filo için <a href="/tr/pages/teltonika">Teltonika</a> ve elektrik motoru için <a href="/tr/pages/gamak">Gamak</a> tedarik ediyoruz — B2B projeler için tek iletişim noktası.</p>' +
-      '<h2>4. Talebi başlatın</h2>' +
-      '<p>Ürün adı, adet ve süreç koşullarını <a href="/tr/pages/contact">iletişim formu</a> veya Türkçe WhatsApp ile gönderin. Mesai saatlerinde yanıt veriyoruz.</p>',
-
     'multilingual-web-iran-turkey':
       '<img src="/assets/images/brand/bizdavar-logo-square.png" alt="Bizdavar — çok dilli web sitesi fa / tr / en" class="article__img" loading="lazy" width="768" height="400">' +
       '<p>Hem <strong>İran</strong> hem <strong>Türkiye</strong> pazarında faaliyet gösteren işletmeler; Farsça RTL, Türkçe/İngilizce LTR, yerel WhatsApp numaraları ve hreflang SEO\'sunu doğru kapsayan bir siteye ihtiyaç duyar. Bizdavar Group bu modeli kendi projelerinde ve müşterilerinde uygular — dünya genelinde ofisleriyle.</p>' +

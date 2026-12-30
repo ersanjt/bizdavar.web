@@ -81,6 +81,11 @@ AddType 'text/html; charset=UTF-8' .html
 # ── Clean URLs + HTTPS (mod_rewrite) ───────────────────────────────────────
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Retired: we no longer sell sensors, detectors or trackers to Iran or Russia.
+  RewriteRule ^pages/articles/(?:buy-vegapuls-iran|vega-quote-iran|vega-supply-iran)(?:\.html)?/?$ https://bizdavar.com/pages/vega [R=301,L]
+  RewriteRule ^pages/articles/(?:buy-prosense-iran)(?:\.html)?/?$ https://bizdavar.com/pages/prosense [R=301,L]
+  RewriteRule ^pages/articles/(?:buy-teltonika-iran)(?:\.html)?/?$ https://bizdavar.com/pages/teltonika [R=301,L]
+  RewriteRule ^pages/articles/(?:industrial-trade-iran)(?:\.html)?/?$ https://bizdavar.com/pages/products [R=301,L]
 
   # Mismatched shop variants (see scripts/tidy-shop-pages.js) go to their base product.
   RewriteRule ^((?:(?:tr|en|ru|ar)/)?pages/motorcycle/bdv-am-[0-9]+)-[0-9a-f]{6}(?:\.html)?/?$ /$1 [R=302,L]

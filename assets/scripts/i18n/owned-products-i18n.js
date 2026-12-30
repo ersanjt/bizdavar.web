@@ -11,7 +11,7 @@
         hero: {
           tag: 'بازرگانی صنعتی و محصولات بیزدوار',
           title: 'خرید VEGA، Prosense و محصولات بیزدوار',
-          desc: 'اولویت با خریدار ایران: سنسور VEGA، دتکتور Prosense، Liqui Moly و Teltonika — کنار سایت، بازاریابی و نرم‌افزارهایی مثل FXGuard.',
+          desc: 'برندهای اصل: سنسور VEGA، دتکتور Prosense، Liqui Moly و Teltonika — کنار سایت، بازاریابی و نرم‌افزارهایی مثل FXGuard.',
           ctaLive: 'محصولات زنده',
           ctaCatalog: 'کاتالوگ کامل',
           ctaSupply: 'کاتالوگ بازرگانی',
@@ -90,7 +90,7 @@
         },
         geoText: 'محصولات مالکیتی و تامین برندهای صنعتی — مشاوره فنی چندزبانه و تبریز.',
         related: [
-          { title: 'خرید VEGAPULS', desc: 'سنسور سطح ایران' },
+          { title: 'خرید VEGAPULS', desc: 'سنسور سطح' },
           { title: 'تامین Prosense', desc: 'دتکتور گاز و شعله' },
           { title: 'Teltonika GPS', desc: 'Fleet Telematics از $29' },
           { title: 'تماس و استعلام', desc: 'مشاوره رایگان' }
@@ -221,7 +221,7 @@
         hero: {
           tag: 'Bizdavar mühendislik ve üretim',
           title: 'Bizdavar ürünleri',
-          desc: 'İran alıcısı öncelikli: VEGA, Prosense, Liqui Moly ve Teltonika — yanında web, pazarlama ve FXGuard gibi yazılımlar.',
+          desc: 'Orijinal markalar: VEGA, Prosense, Liqui Moly ve Teltonika — yanında web, pazarlama ve FXGuard gibi yazılımlar.',
           ctaLive: 'Canlı ürünler',
           ctaCatalog: 'Tam katalog',
           ctaSupply: 'Tedarik markaları',
@@ -300,7 +300,7 @@
         },
         geoText: 'Sahip olunan ürünler ve endüstriyel marka tedariki — dünya genelinde ofislerinden teknik danışmanlık.',
         related: [
-          { title: 'VEGAPULS satın al', desc: 'İran seviye sensörü' },
+          { title: 'VEGAPULS satın al', desc: 'Seviye sensörü' },
           { title: 'Prosense tedariki', desc: 'Gaz ve alev dedektörü' },
           { title: 'Teltonika GPS', desc: 'Fleet Telematics 29$’dan' },
           { title: 'İletişim', desc: 'Ücretsiz danışmanlık' }
@@ -362,7 +362,7 @@
         hero: {
           tag: 'Bizdavar engineering & manufacturing',
           title: 'Bizdavar products',
-          desc: 'Iran buyers first: VEGA, Prosense, Liqui Moly and Teltonika — plus websites, marketing and software like FXGuard.',
+          desc: 'Genuine brands: VEGA, Prosense, Liqui Moly and Teltonika — plus websites, marketing and software like FXGuard.',
           ctaLive: 'Live products',
           ctaCatalog: 'Full catalog',
           ctaSupply: 'Supply brands',
@@ -441,7 +441,7 @@
         },
         geoText: 'Owned products and industrial brand supply — technical multilingual consulting and Tabriz.',
         related: [
-          { title: 'Buy VEGAPULS', desc: 'Iran level sensor' },
+          { title: 'Buy VEGAPULS', desc: 'Level sensor' },
           { title: 'Prosense supply', desc: 'Gas and flame detectors' },
           { title: 'Teltonika GPS', desc: 'Fleet telematics from $29' },
           { title: 'Contact', desc: 'Free consultation' }

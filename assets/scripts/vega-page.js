@@ -144,7 +144,7 @@
       { id: 'buy', label: t('navBuy', 'مسیر خرید'), icon: 'list' },
       { id: 'quote', label: t('navQuote', 'راهنمای استعلام'), icon: 'document' },
       ...V.categories.map(c => ({ id: c.id, label: c.title, icon: c.icon })),
-      { id: 'iran', label: t('navIran', 'صنایع ایران'), icon: 'factory' },
+      { id: 'iran', label: t('navIran', 'صنایع'), icon: 'factory' },
       { id: 'faq', label: t('navFaq', 'سوالات'), icon: 'info' }
     ];
     el.innerHTML = links.map((c, i) =>

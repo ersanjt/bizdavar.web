@@ -39,7 +39,7 @@
       blog: {
         seoTitle: 'وبلاگ بیزدوار | راهنمای خرید صنعتی، طراحی سایت و بازاریابی',
         seoDescription: 'راهنمای خرید VEGA، Prosense، Teltonika و Gamak، طراحی سایت چندزبانه، سئو و تبلیغات دیجیتال — به‌همراه ابزارهای رایگان تست سرعت سایت، لینک واتساپ و UTM.',
-        seoKeywords: 'خرید VEGA ایران, خرید Prosense, دتکتور گاز, سنسور سطح, Teltonika, طراحی سایت, سئو, بازاریابی دیجیتال, ابزار رایگان, وبلاگ بیزدوار'
+        seoKeywords: 'خرید VEGA, خرید Prosense, دتکتور گاز, سنسور سطح, Teltonika, طراحی سایت, سئو, بازاریابی دیجیتال, ابزار رایگان, وبلاگ بیزدوار'
       },
       fast: {
         seoTitle: 'Fast Web Studio | طراحی سایت حرفه‌ای در ۵ روز — بیزدوار',
@@ -62,24 +62,24 @@
         seoKeywords: 'تماس بیزدوار, مشاوره رایگان, طراحی سایت, VEGA, Liqui Moly, FXGuard'
       },
       vega: {
-        seoTitle: 'خرید سنسور VEGA در ایران | قیمت و استعلام',
-        seoDescription: 'VEGAPULS 6X، VEGAPULS C 11، VEGABAR 39 و VEGAPOINT اصل تا پروژه ایران. کد سفارش دقیق، پیش‌فاکتور شفاف و مشاوره فارسی در واتساپ.',
-        seoKeywords: 'خرید VEGA ایران, قیمت VEGAPULS 6X, VEGAPULS C 11, VEGAPULS C 23, VEGAPULS 11, VEGAPULS 21, VEGAPULS 31, VEGABAR 39, VEGASWING 51, VEGAPOINT, سنسور سطح, بیزدوار'
+        seoTitle: 'خرید سنسور VEGA | قیمت و استعلام',
+        seoDescription: 'VEGAPULS 6X، VEGAPULS C 11، VEGABAR 39 و VEGAPOINT اصل با لجستیک بین‌المللی. کد سفارش دقیق، پیش‌فاکتور شفاف و مشاوره فارسی در واتساپ.',
+        seoKeywords: 'خرید VEGA, قیمت VEGAPULS 6X, VEGAPULS C 11, VEGAPULS C 23, VEGAPULS 11, VEGAPULS 21, VEGAPULS 31, VEGABAR 39, VEGASWING 51, VEGAPOINT, سنسور سطح, بیزدوار'
       },
       uwt: {
-        seoTitle: 'خرید سنسور سطح UWT در ایران | Rotonivo و NivoRadar — بیزدوار گروپ',
-        seoDescription: 'تامین اصل سنسور سطح UWT آلمان برای سیلو و مخزن در ایران. Rotonivo، Vibranivo، NivoRadar و NivoGuide — مشاوره فارسی، پیش‌فاکتور و لجستیک — بیزدوار گروپ.',
-        seoKeywords: 'خرید UWT ایران, Rotonivo, NivoRadar, Vibranivo, سنسور سطح سیلو, بیزدوار'
+        seoTitle: 'خرید سنسور سطح UWT | Rotonivo و NivoRadar — بیزدوار گروپ',
+        seoDescription: 'تامین اصل سنسور سطح UWT آلمان برای سیلو و مخزن. Rotonivo، Vibranivo، NivoRadar و NivoGuide — مشاوره فارسی، پیش‌فاکتور و لجستیک — بیزدوار گروپ.',
+        seoKeywords: 'خرید UWT, Rotonivo, NivoRadar, Vibranivo, سنسور سطح سیلو, بیزدوار'
       },
       uwt: {
-        seoTitle: 'خرید سنسور سطح UWT در ایران | Rotonivo و NivoRadar — بیزدوار گروپ',
-        seoDescription: 'تامین اصل سنسور سطح UWT آلمان برای سیلو و مخزن در ایران. Rotonivo، Vibranivo، NivoRadar و NivoGuide — مشاوره فارسی، پیش‌فاکتور و لجستیک — بیزدوار گروپ.',
-        seoKeywords: 'خرید UWT ایران, Rotonivo, NivoRadar, Vibranivo, سنسور سطح سیلو, بیزدوار'
+        seoTitle: 'خرید سنسور سطح UWT | Rotonivo و NivoRadar — بیزدوار گروپ',
+        seoDescription: 'تامین اصل سنسور سطح UWT آلمان برای سیلو و مخزن. Rotonivo، Vibranivo، NivoRadar و NivoGuide — مشاوره فارسی، پیش‌فاکتور و لجستیک — بیزدوار گروپ.',
+        seoKeywords: 'خرید UWT, Rotonivo, NivoRadar, Vibranivo, سنسور سطح سیلو, بیزدوار'
       },
       prosense: {
-        seoTitle: 'خرید دتکتور گاز Prosense در ایران | کاتالوگ PQ و SafeVader',
+        seoTitle: 'خرید دتکتور گاز Prosense | کاتالوگ PQ و SafeVader',
         seoDescription: 'کاتالوگ دتکتور گاز و شعله اصل Prosense با گواهی SIL. استعلام PQ، SafeVader و PPS+ در واتساپ فارسی — پیش‌فاکتور شفاف از بیزدوار.',
-        seoKeywords: 'خرید Prosense ایران, دتکتور گاز, PQ Serisi, SafeVader, PPS+, بیزدوار'
+        seoKeywords: 'خرید Prosense, دتکتور گاز, PQ Serisi, SafeVader, PPS+, بیزدوار'
       },
       liquiMoly: {
         seoTitle: 'خرید روغن موتور Liqui Moly | Octane Plus و Top Tec | بیزدوار',
@@ -104,7 +104,7 @@
       teltonika: {
         seoTitle: 'خرید ردیاب Teltonika FMB920 | بهای پایه دستگاه ۲۹ دلار',
         seoDescription: 'ردیاب GPS اصل Teltonika برای ناوگان. ۲۹ دلار بهای پایه خود دستگاه FMB920 است؛ سیم‌کارت، پلتفرم و حمل جداست.',
-        seoKeywords: 'خرید Teltonika ایران, قیمت FMB920, ردیاب GPS, FMC650, بیزدوار'
+        seoKeywords: 'خرید Teltonika, قیمت FMB920, ردیاب GPS, FMC650, بیزدوار'
       },
       gamak: {
         seoTitle: 'خرید الکتروموتور Gamak | IE2/IE3 — بیزدوار گروپ',
@@ -248,18 +248,13 @@
       },
       articleIndustrialSensors: {
         seoTitle: 'کدام سنسور VEGA بخرم؟ | راهنمای انتخاب',
-        seoDescription: 'مقایسه VEGAPULS، VEGABAR و VEGAPOINT برای مخزن، فشار و نقطه سطح. مشاوره فنی و تامین اصل برای پروژه ایران.',
+        seoDescription: 'مقایسه VEGAPULS، VEGABAR و VEGAPOINT برای مخزن، فشار و نقطه سطح. مشاوره فنی و تامین اصل.',
         seoKeywords: 'انتخاب سنسور VEGA, VEGAPULS, ابزار دقیق, تامین صنعتی, بیزدوار'
       },
       articleAboutBizdavar: {
         seoTitle: 'بیزدوار گروپ چیست؟ — تاریخچه، تیم، ۱۱ کشور | راهنمای کامل',
         seoDescription: 'شناسنامه بیزدوار گروپ: بنیان‌گذار ارسان جاهد تبریزی، ۱۰۰+ پروژه، فین‌تک، طراحی وب و تامین VEGA/Prosense در ۱۱ کشور.',
         seoKeywords: 'بیزدوار گروپ, Bizdavar Group, تاریخچه, ارسان جاهد تبریزی'
-      },
-      articleVegaSupplyIran: {
-        seoTitle: 'تامین سنسور VEGA برای پروژه‌های ایران | بیزدوار',
-        seoDescription: 'تامین اصل سنسور VEGA برای پروژه‌های ایران — مشاوره فارسی، پیش‌فاکتور شفاف و لجستیک بین‌المللی. دفاتر: در سراسر جهان.',
-        seoKeywords: 'خرید VEGA ایران, تامین سنسور VEGA, VEGAPULS, بیزدوار'
       },
       articleMultilingualWeb: {
         seoTitle: 'وبسایت چندزبانه برای همه کشورها | بیزدوار',
@@ -300,8 +295,8 @@
       },
       blog: {
         seoTitle: 'Bizdavar blog | Web tasarım, dijital pazarlama ve endüstriyel rehber',
-        seoDescription: 'USD/EUR faturalı İngilizce siteler, Google/Meta kampanyaları, SEO ve İran için orijinal VEGA, Prosense tedariki — artı ücretsiz hız testi, WhatsApp ve UTM araçları.',
-        seoKeywords: 'Bizdavar blog, web tasarım ABD, dijital pazarlama AB, Fast Web Studio, VEGA İran, ücretsiz araçlar'
+        seoDescription: 'USD/EUR faturalı İngilizce siteler, Google/Meta kampanyaları, SEO ve orijinal VEGA, Prosense tedariki — artı ücretsiz hız testi, WhatsApp ve UTM araçları.',
+        seoKeywords: 'Bizdavar blog, web tasarım ABD, dijital pazarlama AB, Fast Web Studio, VEGA, ücretsiz araçlar'
       },
       fast: {
         seoTitle: 'Fast Web Studio | 5 günde profesyonel web sitesi — Bizdavar',
@@ -513,11 +508,6 @@
         seoDescription: 'Bizdavar Group profili: kurucu Ersan Jahed Tabrizi, 100+ proje, fintech, web tasarım ve VEGA/Prosense tedariki 11 ülkede.',
         seoKeywords: 'Bizdavar Group, tarihçe, Ersan Jahed Tabrizi'
       },
-      articleVegaSupplyIran: {
-        seoTitle: 'İran projeleri için VEGA sensör tedariki | Bizdavar',
-        seoDescription: 'İran projeleri için orijinal VEGA — Farsça danışmanlık, şeffaf proforma ve uluslararası lojistik. Ofisler: dünya genelinde.',
-        seoKeywords: 'VEGA İran, VEGA tedarik, VEGAPULS, Bizdavar'
-      },
       articleMultilingualWeb: {
         seoTitle: 'İran ve Türkiye için çok dilli web sitesi | Bizdavar',
         seoDescription: 'fa/tr/en site, hreflang ve yerel güven sinyalleri — çift pazar işletmeler için Bizdavar rehberi.',
@@ -547,31 +537,6 @@
         seoTitle: 'Liqui Moly tedariki | Bizdavar',
         seoDescription: 'Filo ve atölye için orijinal Liqui Moly motor yağı ve katkı teklifi — dolar fiyat ve B2B tedarik, Bizdavar.',
         seoKeywords: 'Liqui Moly, motor yağı, tedarik, Bizdavar'
-      },
-      articleBuyVegapulsIran: {
-        seoTitle: 'İran’da VEGAPULS 6X satın al | teklif',
-        seoDescription: 'Orijinal VEGAPULS 6X İran projeleri için: sipariş kodu, Farsça proforma ve sahaya lojistik — Bizdavar.',
-        seoKeywords: 'VEGAPULS 6X satın al, radar seviye sensörü, VEGA İran, Bizdavar'
-      },
-      articleVegaQuoteIran: {
-        seoTitle: 'İran’da VEGA fiyat teklifi | kontrol listesi',
-        seoDescription: 'VEGA proforması için tank, ortam, Ex/SIL ve etiket fotoğrafı gönderin — Bizdavar.',
-        seoKeywords: 'VEGA teklif, VEGABAR, Bizdavar'
-      },
-      articleBuyProsenseIran: {
-        seoTitle: 'İran’da Prosense satın alma rehberi | PQ ve SafeVader',
-        seoDescription: 'Orijinal Prosense PQ, SafeVader ve SIL — petrol ve HVAC için B2B teklif.',
-        seoKeywords: 'Prosense satın al, gaz dedektörü, PQ Series, Bizdavar'
-      },
-      articleIndustrialTradeIran: {
-        seoTitle: 'İran’da endüstriyel ticaret | VEGA ve Prosense',
-        seoDescription: 'Ölçüm, gaz güvenliği, GPS ve yağ için orijinal B2B tedarik — Bizdavar.',
-        seoKeywords: 'endüstriyel ticaret İran, VEGA, Prosense, Bizdavar'
-      },
-      articleBuyTeltonikaIran: {
-        seoTitle: 'İran’da Teltonika FMB920 | 29$’dan',
-        seoDescription: 'Orijinal Teltonika GPS: FMB920 29$’dan, FMC650 ve DualCam — Farsça teklif.',
-        seoKeywords: 'Teltonika İran, FMB920 fiyat, filo GPS, Bizdavar'
       },
       articleBuyGamakIran: {
         seoTitle: 'İran’da Gamak motor satın al | kW ve flanş',
@@ -634,8 +599,8 @@
       },
       blog: {
         seoTitle: 'Bizdavar blog | Web design, digital marketing & industrial guides',
-        seoDescription: 'English websites billed in USD or EUR, Google/Meta/LinkedIn campaigns, SEO and genuine VEGA and Prosense supply for Iran — plus free speed test, WhatsApp and UTM tools.',
-        seoKeywords: 'Bizdavar blog, web design US, digital marketing EU, Fast Web Studio, VEGA Iran, free tools'
+        seoDescription: 'English websites billed in USD or EUR, Google/Meta/LinkedIn campaigns, SEO and genuine VEGA and Prosense supply — plus free speed test, WhatsApp and UTM tools.',
+        seoKeywords: 'Bizdavar blog, web design US, digital marketing EU, Fast Web Studio, VEGA, free tools'
       },
       fast: {
         seoTitle: 'Fast Web Studio | Professional website in 5 days — Bizdavar',
@@ -851,11 +816,6 @@
         seoTitle: 'What is Bizdavar Group? — History, team, 11 countries | Full guide',
         seoDescription: 'Bizdavar Group profile: founder Ersan Jahed Tabrizi, 100+ projects, fintech, web design and VEGA/Prosense supply across 11 countries.',
         seoKeywords: 'Bizdavar Group, history, Ersan Jahed Tabrizi'
-      },
-      articleVegaSupplyIran: {
-        seoTitle: 'VEGA sensor supply for Iran projects | Bizdavar',
-        seoDescription: 'Original VEGA sensors for Iran projects — Persian consulting, transparent proforma and international logistics. Offices worldwide.',
-        seoKeywords: 'buy VEGA Iran, VEGA supply, VEGAPULS, Bizdavar'
       },
       articleMultilingualWeb: {
         seoTitle: 'Multilingual websites for Iran and Turkey | Bizdavar',
